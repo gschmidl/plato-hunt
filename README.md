@@ -54,13 +54,13 @@ You need 64-bit Windows 10 or 11. There is nothing to install.
 
 **Impediments:**
 
-- The thief robs, wounds or kills, and about 130 blows have never hurt him. Just leave the room.
+- The thief robs, wounds or kills, and about 130 blows have never hurt him. Just leave the room. Now and then he drops a stolen piece in a nearby room.
 - The parser answers unknown words and wrong ideas with the same random refusals. Try everything twice.
 - The lamp lasts about 275 commands, then about 540 more after its only refill.
 - You can carry 25 units, and many exits are random.
 - `detect` crashes the lesson, and `hint` is switched off.
 
-Not tried yet: all 21 treasures together anywhere other than in the trophy case.
+Bringing all 21 treasures together changes nothing, neither in the trophy case nor at the Curtain of light. Other places haven't been tried.
 
 ## What is here
 

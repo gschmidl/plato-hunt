@@ -189,7 +189,7 @@ These do something, but nothing depends on it:
 - **Pocket knife:** it kills the troll, but the sword does so more safely.
 - **Wrench:** the bolt also turns without it.
 - **Faint map:** it shows the way out of the maze, which wandering finds too.
-- **All 21 treasures:** they only score. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
+- **All 21 treasures:** they only score, and only in the trophy case. All 21 together at the Curtain of light do nothing either. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
 
 Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades needs, so they may belong to the part nobody has found.
 
@@ -230,7 +230,7 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 
 | Impediment | Effect | Way around it |
 | --- | --- | --- |
-| Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (17%) or kills (16%) | Leave at once; about 130 blows have never hurt him |
+| Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (17%) or kills (16%) | Leave at once; about 130 blows have never hurt him. After a robbery, look through the nearby rooms: now and then he drops a stolen piece |
 | Darkness | A grue can kill on any move without light | Keep the lamp lit: about 275 commands, then about 540 after the refill |
 | Weight limit | 25 units, too little for all the treasures at once | Two trips home |
 | Troll | Blocks every exit of his room | Sword |
