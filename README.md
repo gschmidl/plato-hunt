@@ -54,7 +54,7 @@ You need 64-bit Windows 10 or 11. There is nothing to install.
 
 **Impediments:**
 
-- The thief robs, wounds or kills, and about 130 blows have never hurt him. Just leave the room. Now and then he drops a stolen piece in a nearby room.
+- The thief robs, wounds or kills, and about 130 blows have never hurt him. Just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
 - The parser answers unknown words and wrong ideas with the same random refusals. Try everything twice.
 - The lamp lasts about 275 commands, then about 540 more after its only refill.
 - You can carry 25 units, and many exits are random.
@@ -75,7 +75,7 @@ Bringing all 21 treasures together changes nothing, neither in the trophy case n
 | [docs/vocabulary-check.txt](docs/vocabulary-check.txt) | Which words the parser knows |
 | [docs/best-game-commands.txt](docs/best-game-commands.txt) | Every command of the 457-point game |
 | [docs/play-log-condensed.md](docs/play-log-condensed.md) | Every command tried and its reply, by room |
-| [docs/play-log.zip](docs/play-log.zip) | The complete log, 97,000 commands. "L" numbers elsewhere are its line numbers. |
+| [docs/play-log.zip](docs/play-log.zip) | The complete log, 98,000 commands. "L" numbers elsewhere are its line numbers. |
 | [pterm](pterm) | Pterm for Windows, modified |
 
 Both logs leave out the pages of the game's notesfile, because other players wrote them. You can read them in the game with LAB.
