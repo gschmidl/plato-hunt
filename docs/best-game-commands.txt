@@ -1,0 +1,536 @@
+Outside building: east
+Small building: take lamp [Taken!] · east
+East forest: take sword [Taken!] · west
+Small building: west
+Outside building: west
+Fork in road: north
+Orchard: west
+Shed: take wrench [There is a candle here. Taken!] · east
+Orchard: south
+Fork in road: east
+Outside building: follow stream
+Wide stream: north
+Stream divide: north
+Foggy mist: turn on lamp [inst all of your struggling into the fog. What would you like to do? ⪢] · north
+Waterfall: [NEXT] [ The water has put your light source out. What would you like to do? ⪢] · turn on lamp
+Underground reservoir: north
+Small pit: east
+Rumbling east/west: east
+Forked path: north
+Warm walls: north
+Breath-taking view: take crown [Taken!] · south
+Warm walls: east
+Small chamber: take bell [Taken!] · west
+Warm walls: south
+Forked path: east
+Slippery room: take ruby [Taken!] · west
+Forked path: west
+Rumbling east/west: west
+Small pit: north
+25 foot n/s canyon: north
+Outer edge cavern: west
+Debris room: south
+Low window: take mirror [Taken!] · north
+Debris room: xyzzy
+Chasm: north
+Troll room: kill troll with sword [You have killed him! His body disappears in a puff of smoke.] · north
+Deep ravine: up
+Dam: west
+Waiting room: north
+Maintenance room: take gas can [Taken!] · push red button [The room is beginning to full with water.] · push brown button [Nothing happens.] · push yellow button [There is now a clight hum coming from below you.] · push blue button [t The water level is now up to your ankles. on Click.] · south
+Waiting room: east
+Dam: turn bolt with wrench [ly under your weight. From below you hear the sounds of rushing water.] · down
+Deep ravine: south
+Troll room: west
+Cellar: south
+North-south passage: south
+Curtain of light: drop bell [There is a small brass bell here.] · drop gas can [There is a small gas can sitting here.] · drop wrench [There is a wrench here.] · drop crown [There is a beautiful crown of gold here.] · drop ruby [There is a ruby lying here.] · drop mirror [There is a hand-held mirror covered with diamonds.] · north
+North-south passage: north
+Cellar: east
+Troll room: north
+Deep ravine: down
+Small crawlway: east
+West end vast hall: take painting [Taken!] · west
+Small crawlway: up
+Deep ravine: south
+Troll room: west
+Cellar: south
+North-south passage: south
+Curtain of light: drop painting [There is a masterpiece by a neglected genius here.] · north
+North-south passage: north
+Cellar: east
+Troll room: north
+Deep ravine: west
+Round room: north
+Deep ravine: west
+Round room: east
+Temple: east
+Dinosaur room: take figurine [Taken!] · west
+Temple: north
+Round room: north
+Temple: north
+Round room: east
+Chasm: south
+Round room: south
+Chasm: south
+Round room: west
+Deep canyon: east
+Round room: north
+Mine entrance: south
+Round room: east
+Deep canyon: east
+Round room: south
+Temple: north
+Round room: west
+Deep canyon: east
+Round room: north
+Deep canyon: east
+Round room: east
+Deep ravine: south
+Troll room: west
+Cellar: south
+North-south passage: south
+Curtain of light: drop figurine [There is an exquisite jade figurine here.] · north
+North-south passage: north
+Cellar: east
+Troll room: north
+Deep ravine: west
+Round room: north
+Temple: north
+Round room: east
+Chasm: south
+Round room: south
+Deep canyon: east
+Round room: west
+Deep canyon: east
+Round room: north
+Deep canyon: east
+Round room: east
+Temple: north
+Round room: south
+Chasm: south
+Round room: west
+Chasm: south
+Round room: north
+Temple: north
+Round room: east
+Mine entrance: north
+Mine shaft: north
+Coal room: take diamond [Taken!] · south
+Mine shaft: south
+Mine entrance: south
+Round room: north
+Deep canyon: east
+Round room: east
+Deep canyon: east
+Round room: south
+Deep ravine: south
+Troll room: west
+Cellar: south
+North-south passage: south
+Curtain of light: drop diamond [There is an enormous diamond (perfectly cut) here.] · north
+North-south passage: north
+Cellar: east
+Troll room: east
+Cave below mountain: east
+East-west passage: east
+Deep canyon: south
+Alike maze: s [ alike. There is a ring of skeleton keys. What would you like to do? ⪢] · take keys [Taken!] · e [twisty tiny passages that all look alike. What would you like to do? ⪢] · w [twisty tiny passages that all look alike. What would you like to do? ⪢] · u [twisty tiny passages that all look alike. What would you like to do? ⪢] · d [twisty tiny passages that all look alike. What would you like to do? ⪢] · n [twisty tiny passages that all look alike. What would you like to do? ⪢] · s [twisty tiny passages that all look alike. What would you like to do? ⪢] · e [twisty tiny passages that all look alike. What would you like to do? ⪢] · w [twisty tiny passages that all look alike. What would you like to do? ⪢] · u [twisty tiny passages that all look alike. What would you like to do? ⪢] · d [twisty tiny passages that all look alike. What would you like to do? ⪢] · n [twisty tiny passages that all look alike. What would you like to do? ⪢] · s [twisty tiny passages that all look alike. What would you like to do? ⪢] · e [twisty tiny passages that all look alike. What would you like to do? ⪢] · w [twisty tiny passages that all look alike. What would you like to do? ⪢] · u [twisty tiny passages that all look alike. What would you like to do? ⪢] · d [he wall nearby. He doesn't look friendly! What would you like to do? ⪢] · n [twisty tiny passages that all look alike. What would you like to do? ⪢] · s [twisty tiny passages that all look alike. What would you like to do? ⪢] · e [twisty tiny passages that all look alike. What would you like to do? ⪢] · w [twisty tiny passages that all look alike. What would you like to do? ⪢] · u [twisty tiny passages that all look alike. What would you like to do? ⪢] · d [twisty tiny passages that all look alike. What would you like to do? ⪢] · n [twisty tiny passages that all look alike. What would you like to do? ⪢] · s [twisty tiny passages that all look alike. What would you like to do? ⪢] · e [twisty tiny passages that all look alike. What would you like to do? ⪢] · w [twisty tiny passages that all look alike. What would you like to do? ⪢] · u [twisty tiny passages that all look alike. What would you like to do? ⪢] · d [twisty tiny passages that all look alike. What would you like to do? ⪢] · n [twisty tiny passages that all look alike. What would you like to do? ⪢] · s [twisty tiny passages that all look alike. What would you like to do? ⪢] · e
+Deep canyon: east
+Round room: north
+Chasm: south
+Round room: east
+Deep ravine: south
+Troll room: west
+Cellar: south
+North-south passage: south
+Curtain of light: drop keys [There is a ring of skeleton keys.] · score [e of 137 points (in 205 turns). This ranks you as a Novice Adventurer.] · take gas can [or covered with diamonds. There is a ruby lying here. And more! Taken!] · walk through curtain
+Featureless room: up · down · south
+Bag room: north
+Platform: fast: down / up [een several rows of chairs. What would you like to do? ⪢ [next=242517]] · fast: down / take cup / push stop button / out [the length of the corridor. What would you like to do? ⪢ [next=242555]] · (BETWEEN COMMANDS) [metal bars lying in the center of the corridor extending the length of] · south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: fast: down / take bar / up [the length of the corridor. What would you like to do? ⪢ [next=242792]] · (BETWEEN COMMANDS) [metal bars lying in the center of the corridor extending the length of] · south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: fast: down / east / east / north / north / take sphere / south / south / west / west / up [the length of the corridor. What would you like to do? ⪢ [next=243219]] · (BETWEEN COMMANDS) [metal bars lying in the center of the corridor extending the length of] · south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: fast: down / west / west / north / connect cable / south / east / east / up [the length of the corridor. What would you like to do? ⪢ [next=243441]] · (BETWEEN COMMANDS) [metal bars lying in the center of the corridor extending the length of] · south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: south
+Bag room: north
+Platform: fill lamp [ now full. Unfortunately, you spilled the remaining gas on the ground.] · turn on lamp [Your gas lamp is already lit!] · fast: down / east / east / push button / south
+Elevator: (BETWEEN COMMANDS) [ reverses travel. This motion There is an atomizer on the ground here.] · take atomizer [Taken!] · why me lord? [opens. You can now exit. (And I would do it in a hurry if I were you!)] · out
+Curtain of light: drop cup [There is a small tin cup sitting here.] · drop bar [There is a large platinum bar here.] · drop sphere [There is a shiny crystal sphere here.] · turn on lamp [Your gas lamp is already lit!] · north
+North-south passage: north
+Cellar: east
+Troll room: north
+Deep ravine: west
+Round room: north
+Deep ravine: west
+Round room: east
+Deep canyon: east
+Round room: south
+Mine entrance: south
+Round room: west
+Deep canyon: east
+Round room: north
+Deep canyon: east
+Round room: east
+Chasm: south
+Round room: south
+Mine entrance: south
+Round room: west
+Deep ravine: west
+Round room: north
+Mine entrance: south
+Round room: east
+Deep canyon: east
+Round room: south
+Deep canyon: east
+Round room: west
+Deep canyon: east
+Round room: north
+Chasm: south
+Round room: east
+Chasm: south
+Round room: south
+Deep ravine: west
+Round room: west
+Deep canyon: east
+Round room: north
+Chasm: south
+Round room: east
+Deep canyon: east
+Round room: south
+Deep canyon: east
+Round room: west
+Chasm: south
+Round room: north
+Deep canyon: east
+Round room: east
+Deep ravine: west
+Round room: south
+Mine entrance: south
+Round room: west
+Deep ravine: west
+Round room: north
+Deep canyon: east
+Round room: east
+Temple: east
+Dinosaur room: north
+Ice room: west
+Moss room: south
+East end rainbow: spray atomizer [As you watch the rainbow, it takes on a solid form.] · up
+Top of rainbow: west
+West end rainbow: take gold [Taken!] · north
+Round room: north
+Chasm: south
+Round room: east
+Chasm: south
+Round room: south
+Deep canyon: east
+Round room: west
+Deep canyon: east
+Round room: north
+Deep canyon: east
+Round room: east
+Temple: north
+Round room: south
+Mine entrance: south
+Round room: west
+Deep canyon: east
+Round room: north
+Deep canyon: east
+Round room: east
+Deep ravine: south
+Troll room: west
+Cellar: south
+North-south passage: south
+Curtain of light: drop gold [There is a pot of gold here.] · drop atomizer [There is an atomizer on the ground here.] · take cup [e. There is a hand-held mirror covered with diamonds. And more! Taken!] · south
+Riddle room: score [e of 206 points (in 412 turns). This ranks you as a Junior Adventurer.] · read inscription [Read what?] · well [With a clap of thunder, the door opens.] · west
+Echo room: echo [The acoustics of the room changes sharply.] · south
+Two pit room west: down
+West pit: fill cup with oil [The cup is now full of oil.] · up
+Two pit room west: east
+Two pit room east: south
+Echo room: east
+Riddle room: north
+Curtain of light: north
+North-south passage: north
+Cellar: east
+Troll room: south
+Chasm: west
+Large steel door: oil hinges [The oil seems to be loosening up the hinges.] · open door [The door easily swings open.] · west
+Intersecting corridors: west
+Paper room: north
+Giant room: west
+Anteroom: west
+Top steep incline: slide [Please, I have a limited vocabulary.] · slide down [I'm sure you can come up with something better.] · east
+Anteroom: east
+Giant room: take torch [Taken!] · south
+Paper room: east
+Intersecting corridors: east
+Large steel door: east
+Chasm: north
+Troll room: west
+Cellar: south
+North-south passage: south
+Curtain of light: drop torch [There is an ivory torch here.] · south
+Riddle room: south
+Magnificant cavern: take bag [There is a large emerald here. Taken!] · take emerald [Taken!] · north
+Riddle room: north
+Curtain of light: drop bag [There is an old leather bag bulging with coins here.] · drop emerald [There is a large emerald here.] · drop cup [There is a small tin cup sitting here.] · score [e of 257 points (in 456 turns). This ranks you as a Junior Adventurer.] · take bell [ with coins here. There is a large platinum bar here. And more! Taken!] · north
+North-south passage: north
+Cellar: east
+Troll room: south
+Chasm: west
+Large steel door: west
+Intersecting corridors: south
+Stalactite room: inventory
+You are carrying:: (BETWEEN COMMANDS) [t be able to reach it to climb back up. There is a path leading north.] · down
+Sedimentary rock: east
+Different mazes: w [g little maze of passages. All different. What would you like to do? ⪢] · u [g maze of little passages. All different. What would you like to do? ⪢] · d [ twisting little passages. All different. What would you like to do? ⪢] · n [ different. There is a Stradivarius here. What would you like to do? ⪢] · take violin [Taken!] · e [twisting maze of passages. All different. What would you like to do? ⪢] · w [g maze of little passages. All different. What would you like to do? ⪢] · u [ twisting little passages. All different. What would you like to do? ⪢] · d [maze of twisting passages. All different. What would you like to do? ⪢] · n [maze of twisting passages. All different. What would you like to do? ⪢] · s [g maze of little passages. All different. What would you like to do? ⪢] · e [ little twisting passages. All different. What would you like to do? ⪢] · w [g maze of little passages. All different. What would you like to do? ⪢] · u [ little twisting passages. All different. What would you like to do? ⪢] · d [ little twisting passages. All different. What would you like to do? ⪢] · n [ little twisting passages. All different. What would you like to do? ⪢] · s [twisting maze of passages. All different. What would you like to do? ⪢] · e [maze of twisting passages. All different. What would you like to do? ⪢] · w [twisting maze of passages. All different. What would you like to do? ⪢] · u [ twisting little passages. All different. What would you like to do? ⪢] · d [ little twisting passages. All different. What would you like to do? ⪢] · n [ little twisting passages. All different. What would you like to do? ⪢] · s [g little maze of passages. All different. What would you like to do? ⪢] · e [maze of twisting passages. All different. What would you like to do? ⪢] · w [maze of twisting passages. All different. What would you like to do? ⪢] · u [g maze of little passages. All different. What would you like to do? ⪢] · d [ twisting little passages. All different. What would you like to do? ⪢] · n [maze of twisting passages. All different. What would you like to do? ⪢] · s [he wall nearby. He doesn't look friendly! What would you like to do? ⪢] · e [g maze of little passages. All different. What would you like to do? ⪢] · w [ twisting little passages. All different. What would you like to do? ⪢] · u [twisting maze of passages. All different. What would you like to do? ⪢] · d [g maze of little passages. All different. What would you like to do? ⪢] · n [twisting maze of passages. All different. What would you like to do? ⪢] · s [g little maze of passages. All different. What would you like to do? ⪢] · e [twisting maze of passages. All different. What would you like to do? ⪢] · w [maze of twisting passages. All different. What would you like to do? ⪢] · u [g little maze of passages. All different. What would you like to do? ⪢] · d [twisting maze of passages. All different. What would you like to do? ⪢] · n [ twisting little passages. All different. What would you like to do? ⪢] · s [g maze of little passages. All different. What would you like to do? ⪢] · e [ little twisting passages. All different. What would you like to do? ⪢] · w [ little twisting passages. All different. What would you like to do? ⪢] · u [g maze of little passages. All different. What would you like to do? ⪢] · d [maze of twisting passages. All different. What would you like to do? ⪢] · n [he wall nearby. He doesn't look friendly! What would you like to do? ⪢] · s [ little twisting passages. All different. What would you like to do? ⪢] · e [g maze of little passages. All different. What would you like to do? ⪢] · w [twisting maze of passages. All different. What would you like to do? ⪢] · u [twisting maze of passages. All different. What would you like to do? ⪢] · d [g little maze of passages. All different. What would you like to do? ⪢] · n [ twisting little passages. All different. What would you like to do? ⪢] · s [twisting maze of passages. All different. What would you like to do? ⪢] · e [g maze of little passages. All different. What would you like to do? ⪢] · w [ little twisting passages. All different. What would you like to do? ⪢] · u [ twisting little passages. All different. What would you like to do? ⪢] · d [maze of twisting passages. All different. What would you like to do? ⪢] · n [ twisting little passages. All different. What would you like to do? ⪢] · s [g little maze of passages. All different. What would you like to do? ⪢] · e [g maze of little passages. All different. What would you like to do? ⪢] · w [twisting maze of passages. All different. What would you like to do? ⪢] · u [maze of twisting passages. All different. What would you like to do? ⪢] · d [ little twisting passages. All different. What would you like to do? ⪢] · n [g maze of little passages. All different. What would you like to do? ⪢] · s
+Brink of pit: down
+Splendid chamber: west
+Windy room: west
+Egyptian tomb: take statue [Taken!] · south
+Granite wall: take map [There is a coil of rope. Taken!] · take rope [Taken!] · inventory
+You are carrying:: (BETWEEN COMMANDS) [k. To the east is a long passage, and to the north is a small opening.] · north
+Egyptian tomb: east
+Windy room: north
+Draft-up: north-east
+Intersecting corridors: inventory
+You are carrying:: east
+Large steel door: east
+Chasm: north
+Troll room: west
+Cellar: south
+North-south passage: south
+Curtain of light: drop statue [There is a beautiful statue here.] · drop violin [There is a Stradivarius here.] · drop bell [There is a small brass bell here.] · drop map [There is a faint map.] · north
+North-south passage: north
+Cellar: east
+Troll room: north
+Deep ravine: down
+Small crawlway: west
+Above dome: tie rope to railing [ly tied to the railing and drops to within 10 feet of the floor below.] · east
+Small crawlway: east
+West end vast hall: south
+East long hall: take shovel [Taken!] · down
+West end vast hall: west
+Small crawlway: up
+Deep ravine: south
+Troll room: west
+Cellar: south
+North-south passage: south
+Curtain of light: drop shovel [There is a large shovel here.] · score [e of 268 points (in 571 turns). This ranks you as a Junior Adventurer.] · drop gas can [There is a small gas can sitting here.] · drop sword [There is a large sword here.] · drop knife [There is a small pocket knife laying here.] · drop wrench [You don't have the wrench!] · drop atomizer [You don't have the atomizer!] · drop cup [You don't have the tin cup!] · drop map [You don't have the faint map!] · drop bell [You don't have the bell!] · take shovel [ faint map. There is an exquisite jade figurine here. And more! Taken!] · take keys [e. There is an enormous diamond (perfectly cut) here. And more! Taken!] · take diamond [ There is an old leather bag bulging with coins here. And more! Taken!] · take figurine [ with coins here. There is a large platinum bar here. And more! Taken!] · take painting [ with coins here. There is a large platinum bar here. And more! Taken!] · take bar [e. There is a hand-held mirror covered with diamonds. And more! Taken!] · take sphere [e. There is a hand-held mirror covered with diamonds. And more! Taken!] · take gold [e. There is a hand-held mirror covered with diamonds. And more! Taken!] · take bag [or covered with diamonds. There is a ruby lying here. And more! Taken!] · take emerald [or covered with diamonds. There is a ruby lying here. And more! Taken!] · take statue [or covered with diamonds. There is a ruby lying here. And more! Taken!] · take torch [or covered with diamonds. There is a ruby lying here. And more! Taken!] · north
+North-south passage: north
+Cellar: east
+Troll room: north
+Deep ravine: down
+Small crawlway: west
+Above dome: down
+Pedestal room: push pedestal [fortlessly glide over the surface of the floor revealing a small hole.] · down
+Circular chamber: west · down · south
+"L" shaped room: north
+Circular chamber: south
+"L" shaped room: dig with shovel [digging, the wall caves in exposing a low sloping passage to the east.] · drop shovel [There is a large shovel here.] · east
+Surface room: take egg [Taken!] · turn off lamp [Your gas lamp is now !] · north
+Desert maze: take bracelet [Taken!] · west · north · west · south · west · east · west · north
+Oasis: rest [ing through the air. Suddenly, you feel a bump and wake up. Press NEXT] · [NEXT] [There is a small brick made of clay here. What would you like to do? ⪢] · north
+Fork in road: east
+Outside building: east
+Small building: put diamond in case [Done!] · put figurine in case [Done!] · put painting in case [Done!] · put bar in case [Done!] · put sphere in case [Done!] · put gold in case [Done!] · put bag in case [Done!] · put emerald in case [Done!] · put statue in case [Done!] · put torch in case [Done!] · put egg in case [Done!] · put bracelet in case [Done!] · score [e of 375 points (in 636 turns). This ranks you as a Master Adventurer.] · drop gas can [You don't have the gas can!] · drop knife [You don't have the pocket knife!] · west
+Outside building: follow stream
+Wide stream: north
+Stream divide: west
+Narrows: west
+Stream grate: unlock grate [The grate is unlocked and open.] · turn on lamp [ep unclimbable cliffs. The grate is open. What would you like to do? ⪢] · down
+Dining room: east
+Hissing room: north
+Flashing room: north
+Skeleton room: take canary [Taken!] · west
+Armory: take boots [Taken!] · east
+Skeleton room: south
+Flashing room: south
+Hissing room: west
+Dining room: west
+River room: west
+Carpet room: west
+Stone all: south
+Padded room: take necklace [Taken!] · south
+Hose room: take bottle [Taken!] · north
+Padded room: north
+Stone all: east
+Carpet room: south
+Glass hall: south
+Factory: take trident [Taken!] · north
+Glass hall: north
+Carpet room: east
+Brick hall: east
+Animal room: take nest [Taken!] · south
+Clay hall: south
+Library: take text [There is a computer card sitting here. Taken!] · north
+Clay hall: north
+Animal room: west
+Brick hall: west
+Carpet room: north
+River room: east
+Dining room: up
+Stream grate: turn off lamp [Your gas lamp is now !] · east
+Narrows: east
+Stream divide: south
+Wide stream: south
+Outside building: east
+Small building: put canary in case [Done!] · put necklace in case [Done!] · put nest in case [Done!] · put trident in case [Done!] · score [e of 417 points (in 693 turns). This ranks you as a Master Adventurer.] · drop text book [There is a text book on the floor here.] · drop boots [A pair of boots are laying here.] · drop keys [There is a ring of skeleton keys.] · drop candle [You don't have the candle!] · drop card [You don't have the computer card!] · move rug [orner of the room. You now see a trap door that was hidden by the rug.] · open trap door [The trap door is open!] · turn on lamp [. There is a text book on the floor here. What would you like to do? ⪢] · down
+Cellar: south
+North-south passage: south
+Curtain of light: south
+Riddle room: west
+Echo room: south
+Two pit room west: east
+Two pit room east: down
+East pit: take grail [Taken!] · water plant [spurts into furious growth for a fiew seconds to a height of six feet.] · water plant [ing the bottom of the pit. It just barely reaches the edge of the pit.] · up
+Two pit room east: south
+Echo room: east
+Riddle room: north
+Curtain of light: take crown [or covered with diamonds. There is a ruby lying here. And more! Taken!] · take ruby [ covered with diamonds. There is a Stradivarius here. And more! Taken!] · take mirror [ Stradivarius here. There is a small brass bell here. And more! Taken!] · take diamond [There is no huge diamond here.] · take figurine [There is no jade figurine here.] · take painting [There is no painting here.] · take bar [There is no platinum bar here.] · take sphere [There is no crystal sphere here.] · take gold [There is no pot of gold here.] · take bag [There is no bag of coins here.] · take emerald [There is no large emerald here.] · take statue [There is no statue here.] · take violin [e is a small brass bell here. There is a wrench here. And more! Taken!] · take torch [There is no torch here.] · take atomizer [e is a small brass bell here. There is a wrench here. And more! Taken!] · north
+North-south passage: north
+Cellar: east
+Troll room: east
+Cave below mountain: north
+Dam: down
+Deep ravine: south
+Troll room: south
+Chasm: north
+Troll room: north
+Deep ravine: down
+Small crawlway: west
+Above dome: down
+Pedestal room: push pedestal [fortlessly glide over the surface of the floor revealing a small hole.] · down
+Circular chamber: south
+"L" shaped room: take shovel [Taken!] · dig with shovel [digging, the wall caves in exposing a low sloping passage to the east.] · east
+Surface room: turn off lamp [Your gas lamp is now !] · north
+Desert maze: west · north · west · south · west · west · west · north · west · south · west · east · west · north · west · south · west · east · west · north · west · south · west · east · west · north · west · south · west · east · west · north · west · south · west · east · west · north · west · south · west · east · west · west
+Oasis: rest [ing through the air. Suddenly, you feel a bump and wake up. Press NEXT] · [NEXT] [There is a small brick made of clay here. What would you like to do? ⪢] · turn off lamp [Your gas lamp is already out!] · north
+Fork in road: east
+Outside building: east
+Small building: put grail in case [Done!] · put egg in case [You don't have the jewel-encrusted egg!] · put bracelet in case [You don't have the sapphire bracelet!] · put crown in case [Done!] · put ruby in case [Done!] · put mirror in case [Done!] · put violin in case [Done!] · score [e of 456 points (in 807 turns). This ranks you as a Master Adventurer.] · fill lamp [You don't have a gas can.] · take candle [There is no candle here.] · take matches [There is no matches here.] · turn on lamp [. There is a text book on the floor here. What would you like to do? ⪢] · score [e of 456 points (in 810 turns). This ranks you as a Master Adventurer.] · open trap door [The trap door is already open!] · down
+Cellar: east
+Troll room: north
+Deep ravine: west
+Round room: north
+Chasm: south
+Round room: east
+Deep canyon: east
+Round room: south
+Temple: east
+Dinosaur room: north
+Ice room: west
+Moss room: south
+East end rainbow: spray atomizer [Nothing happens.] · up
+Top of rainbow: south · (BETWEEN COMMANDS) [You can't go that way!] · north · light candle [You don't have the candle!] · east
+East end rainbow: up
+Top of rainbow: west
+West end rainbow: north
+Round room: north
+Mine entrance: south
+Round room: east
+Deep canyon: east
+Round room: south
+Deep canyon: east
+Round room: west
+Temple: north
+Round room: north
+Mine entrance: south
+Round room: east
+Mine entrance: south
+Round room: south
+Temple: north
+Round room: west
+Mine entrance: south
+Round room: north
+Mine entrance: south
+Round room: east
+Mine entrance: south
+Round room: south
+Chasm: south
+Round room: west
+Chasm: south
+Round room: north
+Mine entrance: south
+Round room: east
+Mine entrance: south
+Round room: south
+Deep canyon: east
+Round room: west
+Chasm: south
+Round room: north
+Deep ravine: down
+Small crawlway: west
+Above dome: down
+Pedestal room: north
+Out room: north · read sign [The sign says: EMERGENCY EXIT ONLY] · open door [The door won't open.] · north · score [e of 457 points (in 874 turns). This ranks you as a Master Adventurer.] · south
+Pedestal room: push pedestal [fortlessly glide over the surface of the floor revealing a small hole.] · down
+Circular chamber: south
+"L" shaped room: take shovel [But there is nothing to take!] · dig with shovel [digging, the wall caves in exposing a low sloping passage to the east.] · east
+Surface room: turn off lamp [Your gas lamp is now !] · north
+Desert maze: west · north · west · south · west · east · south
+Oasis: rest [ing through the air. Suddenly, you feel a bump and wake up. Press NEXT] · [NEXT] [There is a small brick made of clay here. What would you like to do? ⪢] · north
+Fork in road: east
+Outside building: look [Sorry, but I don't understand.] · east
+Small building: look [You must be kidding.] · look in case [Pardon me?] · score [e of 457 points (in 894 turns). This ranks you as a Master Adventurer.]

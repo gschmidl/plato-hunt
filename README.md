@@ -1,0 +1,85 @@
+# plato-hunt
+
+The hunt for the ending of **Adventure**, a 1979 PLATO game by Phil Seastrand, Dave Schoeller and Mark Ciskey, adapted from Zork. It still runs on [Cyber1](https://www.cyber1.org/). All 21 treasures and 142 of 148 rooms are found, but nobody has documented the way to Hades, the Tomb and VICTORY!
+
+## Start the game
+
+You need 64-bit Windows 10 or 11. There is nothing to install.
+
+1. Run `pterm\start.cmd`, then press **Enter**.
+2. Name: `demo1` (or `demo2`, `demo3` and so on), then **Enter**. If its records are "already being used", take another number.
+3. Group: `demo`, then **Alt+Shift+S**. Not Enter.
+4. Password: `demo`, then **Enter**.
+5. Press `d` for "Run any lesson by name". If the first menu shows D&D-type games instead, press **Enter** once before that.
+6. Type `adventure`, then **Enter**. You are at the title page.
+7. Press **Enter** to begin. When it asks for a common lesson and block, press **Alt+Shift+N**.
+
+**You can't save.** That takes a common block of your own, which the demo accounts don't have. Leaving the game ends it.
+
+| PLATO key | In Pterm | Used for |
+| --- | --- | --- |
+| NEXT | Enter or Alt+N | send, continue |
+| SHIFT-NEXT | Alt+Shift+N | skip the question about saving |
+| BACK | Alt+B | go back |
+| SHIFT-STOP | Alt+Shift+S | leave the game; again at the menu: sign off |
+| HELP | Alt+H | instructions, on the title page |
+| DATA | Alt+D | records and room list, on the title page |
+| LAB | Alt+L | notes by other players, on the title page |
+| ERASE | Backspace | delete a letter |
+
+## Open issues
+
+**Rooms never reached:** Entrance to hades, Hades, Tomb, Tomb sub-chamber, VICTORY! (The Lava room is only known as a death.)
+
+**Points missing:** everything known adds up to about 516 points. The two best scores on record are 661 and 571; ours is 457.
+
+**Items with no known use:** clay brick, burned-out lantern, bible, candle, matches. Bell, bible, candle and matches are what Zork's ritual at the gate of Hades needs, but no place for it has been found.
+
+**Unsolved:**
+
+- Emergency exit (Out room): "This isn't an emergency!" every time
+- Immense slab (Circular chamber by the two pits): too heavy to move
+- Ghost (Train): says "Welcome aboard" and vanishes; can't be exorcised
+- Jeweled coffin (Egyptian tomb): can't be moved or opened
+- "The unknown implementors are godlike" (ancient book on the Altar): does nothing anywhere
+- Foreign inscriptions and chanting from above (Temple)
+- Elevator full of fumes (Dingy box room): kills on the eleventh try
+- Yellow and brown button (Maintenance room)
+- Falling house (Top of rainbow): changes nothing
+- Curse on the scrap of paper (Paper room): never seen
+- Shadowy figure and hanging mirror (Low window, 25 foot n/s canyon)
+- Coal gas and old gunpowder (Coal room, Armory): fire sets off neither
+- Slimy east exit (Slippery room): lava, 22 times out of 22
+- Blocked openings: Small pit, Underground reservoir, Outer edge cavern, Debris room, Circular chamber, End of canyon
+
+**Impediments:**
+
+- The thief robs, wounds or kills, and about 130 blows have never hurt him. Just leave the room.
+- The parser answers unknown words and wrong ideas with the same random refusals. Try everything twice.
+- The lamp lasts about 275 commands, then about 540 more after its only refill.
+- You can carry 25 units, and many exits are random.
+- `detect` crashes the lesson, and `hint` is switched off.
+
+Not tried yet: all 21 treasures together anywhere other than in the trophy case.
+
+## What is here
+
+| File | Content |
+| --- | --- |
+| [docs/walkthrough.md](docs/walkthrough.md) | Short walkthrough to all 21 treasures, and the open issues in detail |
+| [docs/findings.html](docs/findings.html) | Full write-up: rooms, exits, puzzles, deaths, scoring (download it and open it in a browser) |
+| [docs/plato-adventure.trizbort](docs/plato-adventure.trizbort) | Graphical map for [Trizbort](https://www.trizbort.com/) |
+| [docs/map.md](docs/map.md), [map.json](docs/map.json) | Every exit with how often it led where |
+| [docs/room-texts.txt](docs/room-texts.txt) | Room descriptions |
+| [docs/in-game-help.txt](docs/in-game-help.txt) | The game's own help pages, with object and word lists |
+| [docs/vocabulary-check.txt](docs/vocabulary-check.txt) | Which words the parser knows |
+| [docs/best-game-commands.txt](docs/best-game-commands.txt) | Every command of the 457-point game |
+| [docs/play-log-condensed.md](docs/play-log-condensed.md) | Every command tried and its reply, by room |
+| [docs/play-log.zip](docs/play-log.zip) | The complete log, 97,000 commands. "L" numbers elsewhere are its line numbers. |
+| [pterm](pterm) | Pterm for Windows, modified |
+
+Both logs leave out the pages of the game's notesfile, because other players wrote them. You can read them in the game with LAB.
+
+## About this Pterm
+
+Pterm 6.0.4 is © 2005–2018 Paul Koning, Joe Stanton and Dale Sinder. The original, with source code, is at [cyber1.org](https://www.cyber1.org/pterm.asp). This unofficial build runs from its own folder and adds session logs and optional control by an AI agent, which is off until you turn it on; see [README-AI-AGENT.txt](pterm/README-AI-AGENT.txt).

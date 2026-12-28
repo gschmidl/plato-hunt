@@ -1,0 +1,1041 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trizbort version="1.7.4.1">
+	<info>
+		<title>PLATO Adventure (Cyber1)</title>
+		<author>Seastrand, Schoeller, Ciskey (1979)</author>
+		<description>Map reconstructed from play logs, December 2026. Dashed lines are random exits.</description>
+	</info>
+	<map>
+		<room id="1" name="Debris room" x="-352" y="-448" w="136" h="56" region="Waterfall" description="You are in a debris room field with stuff washed in from the surface.  A low wide passage with cobbles becomes plugged with mud and debris here, but an awkward canyon leads south and west.  There is a note on the wall. There is a candle here." roomFill="#E1EEF9">
+			<objects>note (magic word xyzzy)</objects>
+		</room>
+		<room id="2" name="Outer edge cavern" x="-176" y="-448" w="136" h="56" region="Waterfall" description="You are following a wide path around the outer edge of a large cavern.  Far below, through a heavy mist, strange splashing noises can be heard.  The mist rises up through a fissure in the ceiling.  The path exits to the south and west." roomFill="#E1EEF9" />
+		<room id="3" name="Breath-taking view" x="176" y="-448" w="136" h="56" region="Waterfall" description="You are on the edge of a breath-taking view.  Far below you in an active volcano, from which great gouts of molten lava come surging out, cascading back down into the depths.  The glowing rock fills the farthest reaches of the cavern with blood-red glare, giving everything an errie, macabre appearance.  The air is filled with flickering sparks of ash and a heavy smell of brimestone.  The walls are hot to the touch, and the thundering of the volcano drowns out all other sounds.  A dark, foreboding passage exits to the south. There is a beautiful crown of gold here." roomFill="#E1EEF9">
+			<objects>crown of gold</objects>
+		</room>
+		<room id="4" name="Low window" x="-352" y="-336" w="136" h="56" region="Waterfall" description="You are at a low window overlooking a huge pit, which extends up out of sight.  A floor is distinctly visible over 50 feet below.  Traces of white mist cover the floor of the pit, becoming thicker to the right.  Marks in the dust around the window suggest that someone has been here recently. Directly across the pit from you and 25 feet away there is a similar window looking into a lighted room.  A shadowy figure can be seen there peering at you.  The only obvious exit is to the north. There is a hand-held mirror covered with diamonds." roomFill="#E1EEF9">
+			<objects>hand mirror</objects>
+		</room>
+		<room id="5" name="25 foot n/s canyon" x="-176" y="-336" w="136" h="56" region="Waterfall" description="You are in a north/south canyon about 25 feet across.  The floor is covered by a white mist seeping in from the north.  The walls extend upward for well over 100 feet.  Suspended from some unseen point far above you, an enormous two-sided mirror is hanging parallel to and midway between the canyon walls (the mirror is obviously provided for the use of the dwarves, whom as you know, are extremely vain).  A small window can be seen in either wall, some fifty feet up." roomFill="#E1EEF9" />
+		<room id="6" name="Warm walls" x="176" y="-336" w="136" h="56" region="Waterfall" description="" roomFill="#E1EEF9" />
+		<room id="7" name="Small chamber" x="352" y="-336" w="136" h="56" region="Waterfall" description="You are in a small chamber filled with large boulders.  The walls are very warm, causing the air in the room to be almost stifling from the heat. The only exit is the crawl heading west, through which is coming a low rumbling. There is a small brass bell here." roomFill="#E1EEF9">
+			<objects>small brass bell</objects>
+		</room>
+		<room id="8" name="Small pit" x="-176" y="-224" w="136" h="56" region="Waterfall" description="" roomFill="#E1EEF9" />
+		<room id="9" name="Rumbling east/west" x="0" y="-224" w="136" h="56" region="Waterfall" description="You are in a long east/west corridor.  A faint rumbling noise can be heard in the distance." roomFill="#E1EEF9" />
+		<room id="10" name="Forked path" x="176" y="-224" w="136" h="56" region="Waterfall" description="" roomFill="#E1EEF9" />
+		<room id="11" name="Slippery room" x="352" y="-224" w="136" h="56" region="Waterfall" description="You are in a room with a long very slippery walkway. The path leads to the edge of a hole and there are exits off to the east and west.  But, you may not be able to stop at these exits because of the slime that is on the path. There is a ruby lying here." roomFill="#E1EEF9">
+			<objects>ruby</objects>
+		</room>
+		<room id="12" name="Lava room" x="528" y="-224" w="136" h="56" region="Waterfall" description="You have slid into a room full of molten lava. Better luck next time." roomFill="#F4C7C3" />
+		<room id="13" name="Underground reservoir" x="-176" y="-112" w="136" h="56" region="Waterfall" description="You are at the edge of a large underground reservoir.  An opaque cloud of white mist fills the room and rises rapidly upward.  The lake is fed by a stream, which tumbles out of a hole in the wall about 10 feet overhead and splashes noisely into the water somewhere in the mist.  The only passage goes to the north." roomFill="#E1EEF9" />
+		<room id="14" name="Waterfall" x="-176" y="0" w="136" h="56" region="Surface" description="" roomFill="#E8F5E1" />
+		<room id="15" name="Foggy mist" x="-176" y="112" w="136" h="56" region="Surface" description="" roomFill="#E8F5E1" />
+		<room id="16" name="Shed" x="0" y="112" w="136" h="56" region="Surface" description="You are inside a small tool shed.  Unfortunately, some previous adventurer has taken most if not all of the valuable items.  There doesn't seem to be any exit other than the door to the east. There is a candle here. There is a wrench here." roomFill="#E8F5E1">
+			<objects>wrench|candle</objects>
+		</room>
+		<room id="17" name="Orchard" x="176" y="112" w="136" h="56" region="Surface" description="You have entered an orchard of trees.  The trees have some strange type of fruit on them,  A shed can be seen to the west.  A road leads to the south and the mountains loom in the east." roomFill="#E8F5E1" />
+		<room id="18" name="Mountain" x="352" y="112" w="136" h="56" region="Surface" description="You are standing on the slope of a very steep mountain.  To the west you see a group of trees. There is an opening down into the depths of the mountain." roomFill="#E8F5E1" />
+		<room id="19" name="North forest" x="528" y="112" w="136" h="56" region="Surface" description="You are in a dense forest.  You have tried to continue onward, but there doesn't seem to be anyway you can continue.  I would suggest going back where you came !" roomFill="#E8F5E1" />
+		<room id="20" name="Stream grate" x="-528" y="224" w="136" h="56" region="Surface" description="" roomFill="#E8F5E1">
+			<objects>locked grate</objects>
+		</room>
+		<room id="21" name="Narrows" x="-352" y="224" w="136" h="56" region="Surface" description="" roomFill="#E8F5E1" />
+		<room id="22" name="Stream divide" x="-176" y="224" w="136" h="56" region="Surface" description="" roomFill="#E8F5E1" />
+		<room id="23" name="Fork in road" x="176" y="224" w="136" h="56" region="Surface" description="" roomFill="#E8F5E1">
+			<objects>blank sign</objects>
+		</room>
+		<room id="24" name="Outside building" x="352" y="224" w="136" h="56" region="Surface" description="You are standing west of a small building in a forest.  There is a small stream flowing out of the building and down a little gulley.  There is a road leading off to the west." roomFill="#E8F5E1" />
+		<room id="25" name="Small building" x="528" y="224" w="136" h="56" region="Surface" description="You are inside the small building.  You discover that this is a one room house.  There are broken windows in all four walls.  There is debris spread over the entire floor and it is obvious that there hasn't been anyone here for a long time.  Over in the corner there is a large open trophy case. There is a rug heaped in the corner, and an open trap door in the middle of the floor." roomFill="#E8F5E1">
+			<objects>trophy case|rug|trap door|gas lamp</objects>
+		</room>
+		<room id="26" name="East forest" x="704" y="224" w="136" h="56" region="Surface" description="" roomFill="#E8F5E1">
+			<objects>large sword</objects>
+		</room>
+		<room id="27" name="Wide stream" x="-176" y="336" w="136" h="56" region="Surface" description="" roomFill="#E8F5E1" />
+		<room id="28" name="Desert" x="176" y="336" w="136" h="56" region="Surface" description="" roomFill="#E8F5E1">
+			<objects>clay brick|bones|cactus</objects>
+		</room>
+		<room id="29" name="South forest" x="352" y="336" w="136" h="56" region="Surface" description="You are in a dense forest.  You have tried to continue onward, but there doesn't seem to be anyway you can continue.  I would suggest going back where you came !" roomFill="#E8F5E1" />
+		<room id="30" name="Maintenance room" x="1056" y="336" w="136" h="56" region="Underground" description="You are in what appears to have been the maintenance room for the dam, judging by the assortment of tool chests around the room.  Apparently, this room has been ransacked recently, for most of the valuable equipment is gone.  On the wall in front of you is a panel of buttons, which are unlabeled.  They are of different colors: blue, yellow, brown and red.  The only exit to this room is to the south. There is a small gas can sitting here." roomFill="#F3EEE4">
+			<objects>red, brown, yellow, blue buttons|gas can</objects>
+		</room>
+		<room id="31" name="West long hall" x="1760" y="336" w="136" h="56" region="Underground" description="You are at the west end of a very long featureless hall.  The hall joins up with a narrow north/south passage at this end." roomFill="#F3EEE4" />
+		<room id="32" name="Waiting room" x="1056" y="448" w="136" h="56" region="Underground" description="" roomFill="#F3EEE4" />
+		<room id="33" name="Dam" x="1232" y="448" w="136" h="56" region="Underground" description="You are on top of flood control dam #3.  To the west is an exit to what appears to be a vistors waiting room; to the south, a path leads back into the mountain.  There is also a path leading down. There is a bolt and a green bubble on a control panel.  The bubble is glowing softly. There is a wrench here." roomFill="#F3EEE4">
+			<objects>bolt|green bubble|control panel</objects>
+		</room>
+		<room id="34" name="Above dome" x="1408" y="448" w="136" h="56" region="Underground" description="You are at the periphery of a large dome, which forms the ceiling of another room below.  Protecting you from a precipitous drop is a wooden railing which circles the dome." roomFill="#F3EEE4">
+			<objects>railing (tie rope here)</objects>
+		</room>
+		<room id="35" name="Small crawlway" x="1584" y="448" w="136" h="56" region="Underground" description="You are in a small crawlway going east to west. There is a spiral staircase going up in the north end of the room." roomFill="#F3EEE4" />
+		<room id="36" name="West end vast hall" x="1760" y="448" w="136" h="56" region="Underground" description="You are at one end of a vast hall stretching forward out of sight to the east.  There are openings to either side and to the west.  The hall is filled with wisps of white mist swaying to and fro almost as if alive. There is a masterpiece by a neglected genius here." roomFill="#F3EEE4">
+			<objects>painting</objects>
+		</room>
+		<room id="37" name="East end vast hall" x="1936" y="448" w="136" h="56" region="Underground" description="You are at one end of a vast hall stretchin forward out of sight to the west.  There are openings to either side.  The hall is filled with wisps of white mist swaying to and fro almost as if alive." roomFill="#F3EEE4" />
+		<room id="38" name="Dingy box room" x="2288" y="448" w="136" h="56" region="Underground" description="You are in a large dingy room filled with small brown and yellow boxes.  There is a square window on the front of each box, and a typewriter like panel laying in front.  One of the keys says 'NEXT' on it.  The rest are illegible.  There is a large amount of food refuse laying all over the floor. An elevator can be seen in the corner, but the stench is too strong to go near it. There is a rusty rod laying here with a star on it. There is an atomizer on the ground here." roomFill="#F3EEE4">
+			<objects>rusty rod|terminals|elevator (fumes)</objects>
+		</room>
+		<room id="39" name="West end rainbow" x="-176" y="560" w="136" h="56" region="Underground" description="" roomFill="#F3EEE4">
+			<objects>pot of gold</objects>
+		</room>
+		<room id="40" name="Top of rainbow" x="0" y="560" w="136" h="56" region="Underground" description="" roomFill="#F3EEE4" />
+		<room id="41" name="East end rainbow" x="176" y="560" w="136" h="56" region="Underground" description="You are standing at the east end of a rainbow. The rainbow is shimmering before your eyes.  There is an exit to the south." roomFill="#F3EEE4" />
+		<room id="42" name="Moss room" x="352" y="560" w="136" h="56" region="Underground" description="You are in a small chamber that has moss hanging from the ceiling.  There are exits leading to the east and south." roomFill="#F3EEE4" />
+		<room id="43" name="Ice room" x="528" y="560" w="136" h="56" region="Underground" description="You are in a small chamber about 10x10x10 feet.  The walls, ceiling and floor are made of ice.  It is very cold here.  I would advise spending as little time as possible in this room.  There are exits to the south and west. There is an ivory torch here." roomFill="#F3EEE4" />
+		<room id="44" name="Round room" x="880" y="560" w="136" h="56" region="Underground" description="You are in a round room where your compass doesn't seem to work properly.  There are exits in all directions but you can't be sure where they will lead!" roomFill="#F3EEE4" />
+		<room id="45" name="Deep ravine" x="1056" y="560" w="136" h="56" region="Underground" description="You are in a deep ravine at the base of a dam. There are pathways going up, south and west. There is a spiral staircase going down here." roomFill="#F3EEE4" />
+		<room id="46" name="East long hall" x="1760" y="560" w="136" h="56" region="Underground" description="You are at the east end of a very long hall.  There are exits going down, north and south. There is a large shovel here." roomFill="#F3EEE4">
+			<objects>shovel</objects>
+		</room>
+		<room id="47" name="Bottom of shaft" x="2288" y="560" w="136" h="56" region="Underground" description="You are in a small square room which is at the bottom of a long shaft.  Passages lead north and south from here. There is a small gas can sitting here." roomFill="#F3EEE4" />
+		<room id="48" name="Altar" x="176" y="672" w="136" h="56" region="Underground" description="You are standing in front of an altar.  There is an ancient book sitting on the altar open to page 361. The singing heard before is louder here.  Each time you approach the book, the singing increases to the point that your head feels like it will crack.  You can't get close enough to read the words on the page.  Your only exit is to the east. There is a small brass bell here." roomFill="#F3EEE4">
+			<objects>ancient book (fastened)</objects>
+		</room>
+		<room id="49" name="Temple" x="352" y="672" w="136" h="56" region="Underground" description="You are in what appears to be a holy temple.  On three walls there are fine inscriptions in some language that is unfamiliar to you.  The fourth wall (west) leads into the darkness.  There are doors in the east and north walls.You can hear soft chanting from above. There is a small brass bell here." roomFill="#F3EEE4" />
+		<room id="50" name="Dinosaur room" x="528" y="672" w="136" h="56" region="Underground" description="You are in what appears to have been the lair of a dinosaur.  Large bones (some as long as 50 feet) line the floor here.  There are obviously too heavy to carry.  You can see two exits from this room, one is west, and the other is to the north. There is an exquisite jade figurine here." roomFill="#F3EEE4">
+			<objects>jade figurine</objects>
+		</room>
+		<room id="51" name="Cellar" x="880" y="672" w="136" h="56" region="Underground" description="You are in the wine cellar below the house.  There is a open trap door in the ceiling, but it is too far up to reach.  There is an opening in the east wall, and a path leads to the south. There is a burned out lantern here." roomFill="#F3EEE4">
+			<objects>burned-out lantern</objects>
+		</room>
+		<room id="52" name="Troll room" x="1056" y="672" w="136" h="56" region="Underground" description="You are in a room with passages leading in all directions.  There are large scratches in the walls." roomFill="#F3EEE4">
+			<objects>troll</objects>
+		</room>
+		<room id="53" name="Cave below mountain" x="1232" y="672" w="136" h="56" region="Underground" description="You are in a cave strewn with the bones of many previous unlucky visitors.  The path forks off to the north and east.  And there is a low passage heading west with scratches near the opening. The door to the cave slams shut behind you as you enter." roomFill="#F3EEE4" />
+		<room id="54" name="East-west passage" x="1408" y="672" w="136" h="56" region="Underground" description="You are in a narrow passage leading east and west. There is a small hole in the ground just large enough for you to crawl into." roomFill="#F3EEE4" />
+		<room id="55" name="Deep canyon" x="1584" y="672" w="136" h="56" region="Underground" description="You are on the south edge of a deep canyon. Passages lead off to the east, south and west. You can hear the sound of flowing water below." roomFill="#F3EEE4" />
+		<room id="56" name="Coal room" x="2112" y="672" w="136" h="56" region="Underground" description="You are in a small plain room which smells strongly of coal gas.  There are passages leading south and east. There is an enormous diamond (perfectly cut) here." roomFill="#F3EEE4">
+			<objects>diamond</objects>
+		</room>
+		<room id="57" name="Broken timbers" x="2288" y="672" w="136" h="56" region="Underground" description="You are in a long and narrow passage, which is cluttered with broken timbers.  A wide passage comes from the north and turns to the east.  You can see that it gets quite small as it goes west." roomFill="#F3EEE4" />
+		<room id="58" name="North-south passage" x="704" y="784" w="136" h="56" region="Underground" description="You are standing in a north-south passage.  The floor is covered with small rocks which makes your walking very dangerous.  Caution is recommended." roomFill="#F3EEE4" />
+		<room id="59" name="Chasm" x="1056" y="784" w="136" h="56" region="Underground" description="You are on the west edge of a great chasm.  Below is the sound of running water.  The opposite side of the chasm is not visible.  There are pathways leading north, south and west." roomFill="#F3EEE4" />
+		<room id="60" name="Alike maze" x="1584" y="784" w="136" h="56" region="Underground" description="You are in a series of twisty tiny passages that all look alike. There is a ring of skeleton keys." roomFill="#F3EEE4">
+			<objects>skeleton keys</objects>
+		</room>
+		<room id="61" name="Mine shaft" x="2112" y="784" w="136" h="56" region="Underground" description="You are in a narrow tunnel with large wooden beams running across the ceiling and around the walls.  A path from the south splits into paths running east and north." roomFill="#F3EEE4" />
+		<room id="62" name="Wide room" x="2288" y="784" w="136" h="56" region="Underground" description="You are in a rather wide room.  To the west and north are passages leaving the room." roomFill="#F3EEE4" />
+		<room id="63" name="East pit" x="352" y="896" w="136" h="56" region="Underground" description='You are at the bottom of the eastern pit. There is a tiny little plant in the pit, murmuring "water, water, ..." There is an extremely valuable grail here.' roomFill="#F3EEE4">
+			<objects>grail|tiny plant</objects>
+		</room>
+		<room id="64" name="Two pit room east" x="528" y="896" w="136" h="56" region="Underground" description="You are at the east end of a two pit room.  Below you is a deep pit.  If you climb down, it is doubtful that you will be able to climb back up. There are also openings in the east and west walls and a passage leading off to the south." roomFill="#F3EEE4" />
+		<room id="65" name="Curtain of light" x="704" y="896" w="136" h="56" region="Underground" description="You are in an elongated room with a curtain of light covering the west wall.  There are exits to the north and south.  The room is filled with the light from the curtain." roomFill="#F3EEE4" />
+		<room id="66" name="Giant room" x="1056" y="896" w="136" h="56" region="SteelWing" description="You are in a giant room where the ceiling is too far up to see with the light available.  There is nothing of interest here other then the openings in the south and west walls. There is an ivory torch here." roomFill="#FBF1D9">
+			<objects>ivory torch</objects>
+		</room>
+		<room id="67" name="Pretty room" x="1232" y="896" w="136" h="56" region="SteelWing" description="You are in a fabulously furnished room.  The walls are coated with velvet, which the floor is smothered with plush white carpet.  There are exits to the north and to the south." roomFill="#FBF1D9" />
+		<room id="68" name="Mine room" x="1936" y="896" w="136" h="56" region="Underground" description="You are in a large room, in the middle of which is a darkness below.To the east and south are exits from this room." roomFill="#F3EEE4" />
+		<room id="69" name="Mine entrance" x="2112" y="896" w="136" h="56" region="Underground" description="You are standing at the entrance of what might have been a coal mine.  To the north and west are entrances to the mine, and there is another exit at the south end of the room." roomFill="#F3EEE4" />
+		<room id="70" name="Circular chamber" x="352" y="1008" w="136" h="56" region="Underground" description="You are in a large low circular chamber whose floor is an immense slab fallen from the ceiling.  North and south there once were large passages, but they are now filled with boulders.  Low small passages go east and west, and the east one quickly bends north around the boulders." roomFill="#F3EEE4" />
+		<room id="71" name="Echo room" x="528" y="1008" w="136" h="56" region="Underground" description="You are in a large room with a ceiling which cannot be detected from the ground.  There is a narrow passage from north to south and a small passage leading east.  The room is extremely noisy.  In fact, it is impossible to hear yourself think." roomFill="#F3EEE4" />
+		<room id="72" name="Riddle room" x="704" y="1008" w="136" h="56" region="Underground" description="You are in a square room with exits to the south and north.  On one wall is an inscription that reads: No one may pass through this door unless they can solve this riddle: The beginning of eternity, The end of time and space, The beginning of every end, And the end of every race. In the west wall is a wooden door which is locked." roomFill="#F3EEE4">
+			<objects>riddle|locked door</objects>
+		</room>
+		<room id="73" name="Anteroom" x="880" y="896" w="136" h="56" region="SteelWing" description='You are in an anteroom leading to a large passage to the east.  A small passage goes west.  The remnents of recent diggings are evident.  A sign in midair here says "Cave under construction beyond this point. Proceed at your own risk." There is a large shovel here.' roomFill="#FBF1D9">
+			<objects>sign</objects>
+		</room>
+		<room id="74" name="Top steep incline" x="880" y="1008" w="136" h="56" region="SteelWing" description="You are at the top of a steep incline above a large room.  You could climb down here, but you would not be able to climb back up.  There is a passage leading back to the east." roomFill="#FBF1D9" />
+		<room id="75" name="Paper room" x="1056" y="1008" w="136" h="56" region="SteelWing" description="" roomFill="#FBF1D9" />
+		<room id="76" name="Intersecting corridors" x="1232" y="1008" w="136" h="56" region="SteelWing" description="You are at an interscention of corridors leading in all directions." roomFill="#FBF1D9" />
+		<room id="77" name="Large steel door" x="1408" y="1008" w="136" h="56" region="SteelWing" description="You are in a large room where all the walls are made of steel.  In the east wall is a hole. There is a closed door in the west wall." roomFill="#FBF1D9" />
+		<room id="78" name="Deep hole" x="1936" y="1008" w="136" h="56" region="Underground" description="You are in a vertial shaft which seems to stretch for as far as you can see above and below you.  You can hear the sound of what may be water flowing below." roomFill="#F3EEE4" />
+		<room id="79" name="Two pit room west" x="528" y="1120" w="136" h="56" region="Underground" description="You are in the west end of a two pit room.  Below you is a small pit which you shouldn't have any trouble jumping out of.  There are also passages leading west and east." roomFill="#F3EEE4" />
+		<room id="80" name="Magnificant cavern" x="704" y="1120" w="136" h="56" region="Underground" description="You are in a magnificent cavern with a rushing stream, which cascades over a sparkling waterfall into a roaring whirlpool which disappears through a hole in the floor.  A lone passage exits to the north. There is an old leather bag bulging with coins here. There is a large emerald here." roomFill="#F3EEE4">
+			<objects>bag of coins|large emerald</objects>
+		</room>
+		<room id="81" name="Draft-up" x="1056" y="1120" w="136" h="56" region="Tomb" description="You are in a large open chamber shaped like a bell. The ceiling is too far above you to be seen with the light you have.  There is an open passage going south.  In the north-east corner, there is a strong up-draft that seems to be carrying everything that goes near it up beyond sight.  It looks VERY dangerous! There is a coil of rope." roomFill="#ECE6F7" />
+		<room id="82" name="Stalactite room" x="1232" y="1120" w="136" h="56" region="SteelWing" description="" roomFill="#FBF1D9" />
+		<room id="83" name="West pit" x="528" y="1232" w="136" h="56" region="Underground" description="You are in the bottom of the west pit of the two pit room.  In one corner, there is a small pool of oil." roomFill="#F3EEE4">
+			<objects>pool of oil</objects>
+		</room>
+		<room id="84" name="Egyptian tomb" x="880" y="1232" w="136" h="56" region="Tomb" description="You are in a room which looks like an egyptian tomb. There are passages leading south and east.  In one corner is a coffin covered with rich jewels.  It is obvious that it is unmoveable and the jewels are there to stay. There is a beautiful statue here." roomFill="#ECE6F7">
+			<objects>statue|coffin</objects>
+		</room>
+		<room id="85" name="Windy room" x="1056" y="1232" w="136" h="56" region="Tomb" description="You are in a very windy passage.  The force of the wind almost knocks you over.  Exits are north, east and west." roomFill="#ECE6F7" />
+		<room id="86" name="Splendid chamber" x="1232" y="1232" w="136" h="56" region="Tomb" description="You are in a splendid chamber thirty feet high.  The walls are frozen rivers of orange stone.  A good passage exists from the east." roomFill="#ECE6F7" />
+		<room id="87" name="Featureless room" x="0" y="1344" w="136" h="56" region="Train" description="You are in a small featureless room.  There are no apparent exits." roomFill="#F6E9F4" />
+		<room id="88" name="Granite wall" x="880" y="1344" w="136" h="56" region="Tomb" description='You are in a small chamber, which appears to have been part of a coal mine.  On the south wall of the chamber the letters "GRANITE WALL" are etched in the rock.  To the east is a long passage, and to the north is a small opening. There is a faint map. There is a coil of rope.' roomFill="#ECE6F7">
+			<objects>faint map|coil of rope</objects>
+		</room>
+		<room id="89" name="Different mazes" x="1056" y="1344" w="136" h="56" region="Tomb" description="You are in a twisting little maze of passages. All different. There is a Stradivarius here." roomFill="#ECE6F7">
+			<objects>Stradivarius</objects>
+		</room>
+		<room id="90" name="Brink of pit" x="1232" y="1344" w="136" h="56" region="Tomb" description="You are on the brink of a thirty foot pit with a massive orange column down one wall.  You could climb down here, but it is very unlikely that would be able to climb back up.  The maze continues at this level." roomFill="#ECE6F7" />
+		<room id="91" name="Sedimentary rock" x="1056" y="1456" w="136" h="56" region="Tomb" description="You are in a large room carved out of sedimentary rock.  The floor and walls are littered with bits of shells embedded in the stone.  A low hands-and-knees passage enters from the east." roomFill="#ECE6F7" />
+		<room id="92" name="Corridor room 7" x="-176" y="1456" w="136" h="56" region="Train" description="" roomFill="#F6E9F4">
+			<objects>spliced cable</objects>
+		</room>
+		<room id="93" name="Corridor room 6" x="176" y="1456" w="136" h="56" region="Train" description="" roomFill="#F6E9F4" />
+		<room id="94" name="Corridor room 5" x="352" y="1456" w="136" h="56" region="Train" description="" roomFill="#F6E9F4" />
+		<room id="95" name="Corridor room 4" x="528" y="1456" w="136" h="56" region="Train" description="" roomFill="#F6E9F4">
+			<objects>crystal sphere</objects>
+		</room>
+		<room id="96" name="Bag room" x="0" y="1568" w="136" h="56" region="Train" description="" roomFill="#F6E9F4" />
+		<room id="97" name="Platform" x="176" y="1568" w="136" h="56" region="Train" description="You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see.  There are two metal bars lying in the center of the corridor extending the length of the corridor. There is a small brick made of clay here." roomFill="#F6E9F4" />
+		<room id="98" name="Train" x="352" y="1568" w="136" h="56" region="Train" description='You are in an oblong room with two rows of chairs along the full length of the room.  In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is marked "STOP". There is a small tin cup sitting here.' roomFill="#F6E9F4">
+			<objects>tin cup|stop button</objects>
+		</room>
+		<room id="99" name="Corridor room 3" x="528" y="1568" w="136" h="56" region="Train" description="" roomFill="#F6E9F4" />
+		<room id="100" name="Corridor room 8" x="-176" y="1680" w="136" h="56" region="Train" description="" roomFill="#F6E9F4" />
+		<room id="101" name="Corridor room 9" x="0" y="1680" w="136" h="56" region="Train" description="" roomFill="#F6E9F4" />
+		<room id="102" name="Corridor room 0" x="176" y="1680" w="136" h="56" region="Train" description="You are in a east-west corridor with long metal bars lying parallel along the corridor.  Above you is the platform.  On the wall is a sign. There is a small brick made of clay here." roomFill="#F6E9F4">
+			<objects>platinum bar|sign</objects>
+		</room>
+		<room id="103" name="Corridor room 1" x="352" y="1680" w="136" h="56" region="Train" description="You are in an east-west corridor with no obvious features.  The bars can still be seen following the corridor." roomFill="#F6E9F4" />
+		<room id="104" name="Corridor room 2" x="528" y="1680" w="136" h="56" region="Train" description="You are in a room which curves from the west to the north.  There is a large door in the south wall here with a sign over the top.  Next to the door is an unmarked button." roomFill="#F6E9F4">
+			<objects>service elevator door|button</objects>
+		</room>
+		<room id="105" name="Elevator" x="528" y="1792" w="136" h="56" region="Train" description="You are in what appears to be an elevator.  To your left is the remains of a control panel.  Some previous adventurer must have smashed the panel with his sword.  As you turn to look around you, the door that you entered through closes, and the elevator starts to move down.  Almost as sudden as it started to move, it stops and reverses travel.  This motion continues. There is a small brick made of clay here." roomFill="#F6E9F4">
+			<objects>atomizer</objects>
+		</room>
+		<room id="106" name="Dark-room" x="1936" y="1120" w="136" h="56" region="BelowDome" description="You are in a dark room.  A corridor leads back south to the eerie light. There is a sign written on the wall in here. There is a book of matches." roomFill="#FBE3D3">
+			<objects>matches|sign (woof)</objects>
+		</room>
+		<room id="107" name="Alcove" x="1760" y="1232" w="136" h="56" region="BelowDome" description="You are in an alcove.  A small passage seems to widen after a short distance and go up.  An extremely tight tunnel leads east.  It looks like a very tight squeeze. An eerie light can be seen at the other end." roomFill="#FBE3D3" />
+		<room id="108" name="Eerie light room" x="1936" y="1232" w="136" h="56" region="BelowDome" description="You're in a small chamber lit by an eerie green light.  An extremely narrow tunnel exits to the west.  A dark corridor leads north." roomFill="#FBE3D3" />
+		<room id="109" name="Out room" x="2464" y="1232" w="136" h="56" region="BelowDome" description="You are in a small chamber with a door leading north with a sign over it.  There is an exit going back south." roomFill="#FBE3D3">
+			<objects>emergency exit</objects>
+		</room>
+		<room id="110" name="End of canyon" x="1584" y="1344" w="136" h="56" region="BelowDome" description="The canyon runs into a mass of boulders -- Dead end! There is a bible laying here." roomFill="#FBE3D3">
+			<objects>bible</objects>
+		</room>
+		<room id="111" name="Tall e/w canyon" x="1760" y="1344" w="136" h="56" region="BelowDome" description="You are in a tall east/west canyon.  A low tight crawl goes 3 feet north and drops straight down." roomFill="#FBE3D3" />
+		<room id="112" name="Secret canyon" x="1936" y="1344" w="136" h="56" region="BelowDome" description="You are in a secret canyon which here runs east to west." roomFill="#FBE3D3" />
+		<room id="113" name="West bank fissure" x="2112" y="1344" w="136" h="56" region="BelowDome" description="You are on the west bank of a fissure slicing clear across the hall.  The mist is quite thick here, and the fissure is two wide to jump.  There is a passage going west.  There is a crystal bridge spanning the fissure." roomFill="#FBE3D3" />
+		<room id="114" name="East bank fissure" x="2288" y="1344" w="136" h="56" region="BelowDome" description="You are on the east band of a fissure slicing clear across the hall.  The mist is quite thick here, and the fissure is too wide to jump." roomFill="#FBE3D3" />
+		<room id="115" name="Pedestal room" x="2464" y="1344" w="136" h="56" region="BelowDome" description="You are in a large room.  In the center of the room is a large pedestal of some sort.  To the west is a narrow twisting tunnel.  Above you is a large dome painted with the scenes depicting elvish hacking rites.  Up around the edge of the dome (20 feet up) is a wooden railing.  A rope dangles about 2 feet above your head.  An opening leads to the north." roomFill="#FBE3D3">
+			<objects>pedestal</objects>
+		</room>
+		<room id="116" name="Circular chamber (below the dome)" x="2464" y="1456" w="136" h="56" region="BelowDome" description="You are in a small circular chamber with a exit to the south and a hole in the ceiling." roomFill="#FBE3D3" />
+		<room id="117" name='"L" shaped room' x="2464" y="1568" w="136" h="56" region="BelowDome" description='You are in an "L" shaped room with branches east and north.  The dirt in the east wall is somewhat loose. The only exits seems to be to the north.' roomFill="#FBE3D3">
+			<objects>loose dirt</objects>
+		</room>
+		<room id="118" name="Surface room" x="2640" y="1568" w="136" h="56" region="DesertMaze" description="You have emerged on the surface.  To the north is a vast desert.  As you turn to look behind you, the opening you just came through closes shut as if by magic.  It is obvious that you won't be returning that direction. There is a jewel-encrusted egg here." roomFill="#FAF6C8">
+			<objects>jewel-encrusted egg</objects>
+		</room>
+		<room id="119" name="Desert maze" x="2640" y="1456" w="136" h="56" region="DesertMaze" description="You are walking in a vast desert." roomFill="#FAF6C8">
+			<objects>sapphire bracelet</objects>
+		</room>
+		<room id="120" name="Oasis" x="2816" y="1456" w="136" h="56" region="DesertMaze" description="You are at an oasis.  It might be a good idea to rest here and recover from the heat.  The only directions you can travel lead back into the desert." roomFill="#FAF6C8" />
+		<room id="121" name="Armory" x="-528" y="560" w="136" h="56" region="UnderGrate" description="There are rusted items in the walls all around the room. Heavy lead objects lie immoveable in the dirt. The room smells of old gunpowder.  There is an exit to the east. A pair of boots are laying here." roomFill="#D9F1EE">
+			<objects>pair of boots</objects>
+		</room>
+		<room id="122" name="Skeleton room" x="-352" y="560" w="136" h="56" region="UnderGrate" description="There are skeletons embeded in the walls of this room.  It seems that they have been here for ages. There is a door in the west wall and an opening to the south. There is a golden clockwork canary here." roomFill="#D9F1EE">
+			<objects>clockwork canary</objects>
+		</room>
+		<room id="123" name="Flashing room" x="-352" y="672" w="136" h="56" region="UnderGrate" description="The room is filled with brilliant flashing lights. If is hard to see the openings in the north, south and east walls." roomFill="#D9F1EE" />
+		<room id="124" name="Dining room" x="-704" y="784" w="136" h="56" region="UnderGrate" description="There is light coming in from a grate above your head.  In front of you is a large table with six places set up for a meal. The food on the table has rotted and is of no use to you.  There are exits to the east and west." roomFill="#D9F1EE" />
+		<room id="125" name="Hissing room" x="-352" y="784" w="136" h="56" region="UnderGrate" description="There is a groove running from one end of this room to the other.  There are exits to the north, east, and to the west.  Yuo can hear a loud hissing sound that seems to come closer and then back away." roomFill="#D9F1EE" />
+		<room id="126" name="Aura room" x="-176" y="784" w="136" h="56" region="UnderGrate" description="The room is filled with an aura of light of unknown origin.  A door is in the east wall and there is a hole in the west." roomFill="#D9F1EE" />
+		<room id="127" name="Computer room" x="0" y="784" w="136" h="56" region="UnderGrate" description="There is a large machine here with a slot and a viewing screen.  You can see doors to the south and east." roomFill="#D9F1EE">
+			<objects>machine (slot, screen)</objects>
+		</room>
+		<room id="128" name="Bat room" x="0" y="896" w="136" h="56" region="UnderGrate" description="There are many furry creatures flying around in this room.  Piles of a smelly substance is all over the floor.  There are exits in the north and west walls." roomFill="#D9F1EE" />
+		<room id="129" name="River room" x="-880" y="784" w="136" h="56" region="UnderGrate" description="There is a shallow river in the center of the room which blocks any exit other than the way you came in.  There are doors in the east and west walls." roomFill="#D9F1EE" />
+		<room id="130" name="Stone all" x="-1232" y="896" w="136" h="56" region="UnderGrate" description="You are in a hallway of stone which exits to the east and south." roomFill="#D9F1EE" />
+		<room id="131" name="Carpet room" x="-1056" y="896" w="136" h="56" region="UnderGrate" description="You are in a room with carpeting on all of the walls.  There are exits in all four walls." roomFill="#D9F1EE" />
+		<room id="132" name="Brick hall" x="-880" y="896" w="136" h="56" region="UnderGrate" description="You are in a hallway of brick which runs east to west." roomFill="#D9F1EE" />
+		<room id="133" name="Animal room" x="-704" y="896" w="136" h="56" region="UnderGrate" description="There are bones of many animals here but all are partially buried in the dirt.  There was probably an ancient watering hole.  Exits lead to the west and south. There is a small birds nest here." roomFill="#D9F1EE">
+			<objects>birds nest</objects>
+		</room>
+		<room id="134" name="Padded room" x="-1232" y="1008" w="136" h="56" region="UnderGrate" description="This room has a soft padding on all of the walls evidently to keep the adventurer from harming him or herself.  You see a door in the north wall and also one in the south. There is a pearl necklace here." roomFill="#D9F1EE">
+			<objects>pearl necklace</objects>
+		</room>
+		<room id="135" name="Glass hall" x="-1056" y="1008" w="136" h="56" region="UnderGrate" description="You are in a hallway of opaque glass which runs north to south." roomFill="#D9F1EE" />
+		<room id="136" name="Clay hall" x="-704" y="1008" w="136" h="56" region="UnderGrate" description="You are in a hallway of clay running north to south." roomFill="#D9F1EE" />
+		<room id="137" name="Hose room" x="-1232" y="1120" w="136" h="56" region="UnderGrate" description="There is a hose which emerges from the center of this room.  There are exits to the north and south. There is a bottle of water here." roomFill="#D9F1EE">
+			<objects>hose|bottle of water</objects>
+		</room>
+		<room id="138" name="Factory" x="-1056" y="1120" w="136" h="56" region="UnderGrate" description="There are many old machines here of unknown uses. The only exit is to the north. Neptune's own crystal trident is here." roomFill="#D9F1EE">
+			<objects>crystal trident|old machines</objects>
+		</room>
+		<room id="139" name="Library" x="-704" y="1120" w="136" h="56" region="UnderGrate" description="You have entered what appears to be a library. There are stacks of books laying all over the room.  Most of the books crumble at your touch.  You see a door leading to the north and there is a drain in the floor. There is a computer card sitting here. There is a text book on the floor here." roomFill="#D9F1EE">
+			<objects>computer card|text book|drain</objects>
+		</room>
+		<room id="140" name="Spiral room" x="-1232" y="1232" w="136" h="56" region="UnderGrate" description="The room spirals to an exit to the north.  There is a pole in the center of the room going down." roomFill="#D9F1EE" />
+		<room id="141" name="Fire station" x="-1232" y="1344" w="136" h="56" region="UnderGrate" description="There is a large red truck here that is old and inoperable.  There is a manhole in the floor and a pole leading up.  The manhole is closed." roomFill="#D9F1EE">
+			<objects>red truck|manhole</objects>
+		</room>
+		<room id="142" name="Manhole" x="-1232" y="1456" w="136" h="56" region="UnderGrate" description="There is a damp passage leading to the east.  A manhole is above you.  The manhole is open." roomFill="#D9F1EE" />
+		<room id="143" name="Under drain" x="-1056" y="1456" w="136" h="56" region="UnderGrate" description="A passage leads west from here.  There is a drain above you.  The drain is closed." roomFill="#D9F1EE">
+			<objects>drain</objects>
+		</room>
+		<line id="144" flow="twoWay">
+			<dock index="0" id="24" port="n" />
+			<dock index="1" id="19" port="s" />
+		</line>
+		<line id="145" flow="twoWay">
+			<dock index="0" id="24" port="s" />
+			<dock index="1" id="29" port="n" />
+		</line>
+		<line id="146" flow="twoWay">
+			<dock index="0" id="24" port="e" />
+			<dock index="1" id="25" port="w" />
+		</line>
+		<line id="147" flow="twoWay">
+			<dock index="0" id="24" port="w" />
+			<dock index="1" id="23" port="e" />
+		</line>
+		<line id="148" flow="oneWay" midText="follow stream">
+			<dock index="0" id="24" port="w" />
+			<dock index="1" id="27" port="e" />
+		</line>
+		<line id="149" flow="twoWay">
+			<dock index="0" id="25" port="e" />
+			<dock index="1" id="26" port="w" />
+		</line>
+		<line id="150" flow="twoWay">
+			<dock index="0" id="25" port="n" />
+			<dock index="1" id="19" port="s" />
+		</line>
+		<line id="151" flow="twoWay">
+			<dock index="0" id="25" port="s" />
+			<dock index="1" id="29" port="n" />
+		</line>
+		<line id="152" flow="oneWay" startText="down" midText="trap door">
+			<dock index="0" id="25" port="se" />
+			<dock index="1" id="51" port="nw" />
+		</line>
+		<line id="153" flow="twoWay">
+			<dock index="0" id="23" port="n" />
+			<dock index="1" id="17" port="s" />
+		</line>
+		<line id="154" flow="twoWay">
+			<dock index="0" id="23" port="s" />
+			<dock index="1" id="28" port="n" />
+		</line>
+		<line id="155" flow="twoWay">
+			<dock index="0" id="17" port="w" />
+			<dock index="1" id="16" port="e" />
+		</line>
+		<line id="156" flow="twoWay">
+			<dock index="0" id="17" port="e" />
+			<dock index="1" id="18" port="w" />
+		</line>
+		<line id="157" flow="oneWay" startText="down" midText="door slams">
+			<dock index="0" id="18" port="se" />
+			<dock index="1" id="53" port="nw" />
+		</line>
+		<line id="158" flow="oneWay">
+			<dock index="0" id="27" port="s" />
+			<dock index="1" id="24" port="w" />
+		</line>
+		<line id="159" flow="twoWay">
+			<dock index="0" id="27" port="n" />
+			<dock index="1" id="22" port="s" />
+		</line>
+		<line id="160" flow="oneWay">
+			<dock index="0" id="22" port="n" />
+			<dock index="1" id="15" port="s" />
+		</line>
+		<line id="161" flow="twoWay">
+			<dock index="0" id="22" port="w" />
+			<dock index="1" id="21" port="e" />
+		</line>
+		<line id="162" flow="twoWay">
+			<dock index="0" id="21" port="w" />
+			<dock index="1" id="20" port="e" />
+		</line>
+		<line id="163" flow="oneWay" midText="all six directions">
+			<dock index="0" id="15" port="n" />
+			<dock index="1" id="14" port="s" />
+		</line>
+		<line id="164" flow="oneWay" startText="down" midText="falls (relight lamp)">
+			<dock index="0" id="14" port="n" />
+			<dock index="1" id="13" port="s" />
+		</line>
+		<line id="165" flow="twoWay">
+			<dock index="0" id="13" port="n" />
+			<dock index="1" id="8" port="s" />
+		</line>
+		<line id="166" flow="twoWay">
+			<dock index="0" id="8" port="n" />
+			<dock index="1" id="5" port="s" />
+		</line>
+		<line id="167" flow="twoWay">
+			<dock index="0" id="8" port="e" />
+			<dock index="1" id="9" port="w" />
+		</line>
+		<line id="168" flow="twoWay">
+			<dock index="0" id="5" port="n" />
+			<dock index="1" id="2" port="s" />
+		</line>
+		<line id="169" flow="twoWay">
+			<dock index="0" id="2" port="w" />
+			<dock index="1" id="1" port="e" />
+		</line>
+		<line id="170" flow="twoWay">
+			<dock index="0" id="1" port="s" />
+			<dock index="1" id="4" port="n" />
+		</line>
+		<line id="171" flow="oneWay" midText="xyzzy (about half)" style="dashed">
+			<dock index="0" id="1" port="se" />
+			<dock index="1" id="25" port="nw" />
+		</line>
+		<line id="172" flow="oneWay" midText="xyzzy (about half)" style="dashed">
+			<dock index="0" id="1" port="se" />
+			<dock index="1" id="59" port="nw" />
+		</line>
+		<line id="173" flow="twoWay">
+			<dock index="0" id="9" port="e" />
+			<dock index="1" id="10" port="w" />
+		</line>
+		<line id="174" flow="twoWay">
+			<dock index="0" id="10" port="n" />
+			<dock index="1" id="6" port="s" />
+		</line>
+		<line id="175" flow="twoWay">
+			<dock index="0" id="10" port="e" />
+			<dock index="1" id="11" port="w" />
+		</line>
+		<line id="176" flow="twoWay">
+			<dock index="0" id="6" port="n" />
+			<dock index="1" id="3" port="s" />
+		</line>
+		<line id="177" flow="twoWay">
+			<dock index="0" id="6" port="e" />
+			<dock index="1" id="7" port="w" />
+		</line>
+		<line id="178" flow="oneWay" midText="death">
+			<dock index="0" id="11" port="e" />
+			<dock index="1" id="12" port="w" />
+		</line>
+		<line id="179" flow="twoWay">
+			<dock index="0" id="51" port="e" />
+			<dock index="1" id="52" port="w" />
+		</line>
+		<line id="180" flow="twoWay">
+			<dock index="0" id="51" port="s" />
+			<dock index="1" id="58" port="n" />
+		</line>
+		<line id="181" flow="twoWay">
+			<dock index="0" id="52" port="n" />
+			<dock index="1" id="45" port="s" />
+		</line>
+		<line id="182" flow="twoWay">
+			<dock index="0" id="52" port="e" />
+			<dock index="1" id="53" port="w" />
+		</line>
+		<line id="183" flow="twoWay">
+			<dock index="0" id="52" port="s" />
+			<dock index="1" id="59" port="n" />
+		</line>
+		<line id="184" flow="twoWay">
+			<dock index="0" id="53" port="n" />
+			<dock index="1" id="33" port="s" />
+		</line>
+		<line id="185" flow="twoWay">
+			<dock index="0" id="53" port="e" />
+			<dock index="1" id="54" port="w" />
+		</line>
+		<line id="186" flow="twoWay">
+			<dock index="0" id="33" port="w" />
+			<dock index="1" id="32" port="e" />
+		</line>
+		<line id="187" flow="twoWay" startText="down" endText="up">
+			<dock index="0" id="33" port="sw" />
+			<dock index="1" id="45" port="ne" />
+		</line>
+		<line id="188" flow="twoWay">
+			<dock index="0" id="32" port="n" />
+			<dock index="1" id="30" port="s" />
+		</line>
+		<line id="189" flow="oneWay">
+			<dock index="0" id="45" port="w" />
+			<dock index="1" id="44" port="e" />
+		</line>
+		<line id="190" flow="twoWay" startText="down" endText="up" midText="after the drain">
+			<dock index="0" id="45" port="e" />
+			<dock index="1" id="35" port="w" />
+		</line>
+		<line id="191" flow="twoWay">
+			<dock index="0" id="35" port="e" />
+			<dock index="1" id="36" port="w" />
+		</line>
+		<line id="192" flow="twoWay">
+			<dock index="0" id="35" port="w" />
+			<dock index="1" id="34" port="e" />
+		</line>
+		<line id="193" flow="twoWay">
+			<dock index="0" id="36" port="e" />
+			<dock index="1" id="37" port="w" />
+		</line>
+		<line id="194" flow="twoWay">
+			<dock index="0" id="36" port="n" />
+			<dock index="1" id="31" port="s" />
+		</line>
+		<line id="195" flow="twoWay">
+			<dock index="0" id="36" port="s" />
+			<dock index="1" id="46" port="n" />
+		</line>
+		<line id="196" flow="twoWay">
+			<dock index="0" id="37" port="n" />
+			<dock index="1" id="46" port="s" />
+		</line>
+		<line id="197" flow="twoWay">
+			<dock index="0" id="37" port="s" />
+			<dock index="1" id="31" port="n" />
+		</line>
+		<line id="198" flow="twoWay">
+			<dock index="0" id="31" port="e" />
+			<dock index="1" id="46" port="w" />
+		</line>
+		<line id="199" flow="oneWay" startText="down">
+			<dock index="0" id="46" port="n" />
+			<dock index="1" id="36" port="s" />
+		</line>
+		<line id="200" flow="twoWay">
+			<dock index="0" id="54" port="e" />
+			<dock index="1" id="55" port="w" />
+		</line>
+		<line id="201" flow="oneWay" startText="down">
+			<dock index="0" id="54" port="w" />
+			<dock index="1" id="59" port="e" />
+		</line>
+		<line id="202" flow="oneWay">
+			<dock index="0" id="55" port="e" />
+			<dock index="1" id="44" port="e" />
+		</line>
+		<line id="203" flow="oneWay">
+			<dock index="0" id="55" port="s" />
+			<dock index="1" id="60" port="n" />
+		</line>
+		<line id="204" flow="oneWay" midText="random" style="dashed">
+			<dock index="0" id="60" port="n" />
+			<dock index="1" id="55" port="s" />
+		</line>
+		<line id="205" flow="oneWay">
+			<dock index="0" id="59" port="s" />
+			<dock index="1" id="44" port="se" />
+		</line>
+		<line id="206" flow="twoWay">
+			<dock index="0" id="59" port="w" />
+			<dock index="1" id="77" port="e" />
+		</line>
+		<line id="207" flow="twoWay" midText="oiled door">
+			<dock index="0" id="77" port="w" />
+			<dock index="1" id="76" port="e" />
+		</line>
+		<line id="208" flow="oneWay" midText="random" style="dashed">
+			<dock index="0" id="44" port="e" />
+			<dock index="1" id="55" port="w" />
+		</line>
+		<line id="209" flow="oneWay" midText="random" style="dashed">
+			<dock index="0" id="44" port="se" />
+			<dock index="1" id="59" port="nw" />
+		</line>
+		<line id="210" flow="oneWay" midText="random" style="dashed">
+			<dock index="0" id="44" port="e" />
+			<dock index="1" id="69" port="w" />
+		</line>
+		<line id="211" flow="oneWay" midText="random" style="dashed">
+			<dock index="0" id="44" port="w" />
+			<dock index="1" id="49" port="e" />
+		</line>
+		<line id="212" flow="oneWay" midText="random" style="dashed">
+			<dock index="0" id="44" port="e" />
+			<dock index="1" id="45" port="w" />
+		</line>
+		<line id="213" flow="oneWay">
+			<dock index="0" id="49" port="n" />
+			<dock index="1" id="44" port="w" />
+		</line>
+		<line id="214" flow="twoWay">
+			<dock index="0" id="49" port="e" />
+			<dock index="1" id="50" port="w" />
+		</line>
+		<line id="215" flow="twoWay">
+			<dock index="0" id="49" port="w" />
+			<dock index="1" id="48" port="e" />
+		</line>
+		<line id="216" flow="twoWay">
+			<dock index="0" id="50" port="n" />
+			<dock index="1" id="43" port="s" />
+		</line>
+		<line id="217" flow="twoWay">
+			<dock index="0" id="43" port="w" />
+			<dock index="1" id="42" port="e" />
+		</line>
+		<line id="218" flow="oneWay">
+			<dock index="0" id="42" port="s" />
+			<dock index="1" id="41" port="e" />
+		</line>
+		<line id="219" flow="oneWay">
+			<dock index="0" id="41" port="s" />
+			<dock index="1" id="42" port="w" />
+		</line>
+		<line id="220" flow="oneWay" startText="up" midText="spray atomizer">
+			<dock index="0" id="41" port="w" />
+			<dock index="1" id="40" port="e" />
+		</line>
+		<line id="221" flow="oneWay">
+			<dock index="0" id="40" port="e" />
+			<dock index="1" id="41" port="w" />
+		</line>
+		<line id="222" flow="oneWay">
+			<dock index="0" id="40" port="w" />
+			<dock index="1" id="39" port="e" />
+		</line>
+		<line id="223" flow="oneWay">
+			<dock index="0" id="39" port="n" />
+			<dock index="1" id="44" port="w" />
+		</line>
+		<line id="224" flow="twoWay">
+			<dock index="0" id="69" port="n" />
+			<dock index="1" id="61" port="s" />
+		</line>
+		<line id="225" flow="twoWay">
+			<dock index="0" id="69" port="w" />
+			<dock index="1" id="68" port="e" />
+		</line>
+		<line id="226" flow="oneWay">
+			<dock index="0" id="69" port="s" />
+			<dock index="1" id="44" port="e" />
+		</line>
+		<line id="227" flow="twoWay">
+			<dock index="0" id="61" port="n" />
+			<dock index="1" id="56" port="s" />
+		</line>
+		<line id="228" flow="twoWay">
+			<dock index="0" id="61" port="e" />
+			<dock index="1" id="62" port="w" />
+		</line>
+		<line id="229" flow="twoWay">
+			<dock index="0" id="62" port="n" />
+			<dock index="1" id="68" port="s" />
+		</line>
+		<line id="230" flow="oneWay" startText="down">
+			<dock index="0" id="68" port="s" />
+			<dock index="1" id="78" port="n" />
+		</line>
+		<line id="231" flow="oneWay" startText="down">
+			<dock index="0" id="78" port="ne" />
+			<dock index="1" id="47" port="sw" />
+		</line>
+		<line id="232" flow="twoWay">
+			<dock index="0" id="56" port="e" />
+			<dock index="1" id="57" port="w" />
+		</line>
+		<line id="233" flow="twoWay">
+			<dock index="0" id="57" port="n" />
+			<dock index="1" id="47" port="s" />
+		</line>
+		<line id="234" flow="twoWay">
+			<dock index="0" id="47" port="n" />
+			<dock index="1" id="38" port="s" />
+		</line>
+		<line id="235" flow="twoWay">
+			<dock index="0" id="58" port="s" />
+			<dock index="1" id="65" port="n" />
+		</line>
+		<line id="236" flow="twoWay">
+			<dock index="0" id="65" port="s" />
+			<dock index="1" id="72" port="n" />
+		</line>
+		<line id="237" flow="oneWay" midText="walk through curtain">
+			<dock index="0" id="65" port="w" />
+			<dock index="1" id="87" port="ne" />
+		</line>
+		<line id="238" flow="twoWay">
+			<dock index="0" id="72" port="s" />
+			<dock index="1" id="80" port="n" />
+		</line>
+		<line id="239" flow="twoWay" midText="riddle">
+			<dock index="0" id="72" port="w" />
+			<dock index="1" id="71" port="e" />
+		</line>
+		<line id="240" flow="twoWay">
+			<dock index="0" id="71" port="n" />
+			<dock index="1" id="64" port="s" />
+		</line>
+		<line id="241" flow="oneWay">
+			<dock index="0" id="71" port="s" />
+			<dock index="1" id="79" port="n" />
+		</line>
+		<line id="242" flow="twoWay">
+			<dock index="0" id="64" port="w" />
+			<dock index="1" id="79" port="e" />
+		</line>
+		<line id="243" flow="twoWay">
+			<dock index="0" id="64" port="e" />
+			<dock index="1" id="70" port="w" />
+		</line>
+		<line id="244" flow="twoWay" startText="down" endText="up" midText="water plant twice">
+			<dock index="0" id="64" port="w" />
+			<dock index="1" id="63" port="e" />
+		</line>
+		<line id="245" flow="twoWay">
+			<dock index="0" id="79" port="w" />
+			<dock index="1" id="70" port="e" />
+		</line>
+		<line id="246" flow="twoWay" startText="down" endText="up">
+			<dock index="0" id="79" port="s" />
+			<dock index="1" id="83" port="n" />
+		</line>
+		<line id="247" flow="oneWay" midText="random wall" style="dashed">
+			<dock index="0" id="87" port="s" />
+			<dock index="1" id="96" port="n" />
+		</line>
+		<line id="248" flow="twoWay">
+			<dock index="0" id="96" port="n" />
+			<dock index="1" id="97" port="s" />
+		</line>
+		<line id="249" flow="twoWay" startText="down" endText="up">
+			<dock index="0" id="97" port="s" />
+			<dock index="1" id="102" port="n" />
+		</line>
+		<line id="250" flow="twoWay" midText="down when parked">
+			<dock index="0" id="97" port="n" />
+			<dock index="1" id="98" port="s" />
+		</line>
+		<line id="251" flow="twoWay">
+			<dock index="0" id="102" port="e" />
+			<dock index="1" id="103" port="w" />
+		</line>
+		<line id="252" flow="twoWay">
+			<dock index="0" id="102" port="w" />
+			<dock index="1" id="101" port="e" />
+		</line>
+		<line id="253" flow="twoWay">
+			<dock index="0" id="103" port="e" />
+			<dock index="1" id="104" port="w" />
+		</line>
+		<line id="254" flow="twoWay">
+			<dock index="0" id="104" port="n" />
+			<dock index="1" id="99" port="s" />
+		</line>
+		<line id="255" flow="oneWay" midText="after the cable">
+			<dock index="0" id="104" port="s" />
+			<dock index="1" id="105" port="n" />
+		</line>
+		<line id="256" flow="twoWay">
+			<dock index="0" id="99" port="n" />
+			<dock index="1" id="95" port="s" />
+		</line>
+		<line id="257" flow="twoWay">
+			<dock index="0" id="95" port="w" />
+			<dock index="1" id="94" port="e" />
+		</line>
+		<line id="258" flow="twoWay">
+			<dock index="0" id="94" port="w" />
+			<dock index="1" id="93" port="e" />
+		</line>
+		<line id="259" flow="twoWay">
+			<dock index="0" id="93" port="w" />
+			<dock index="1" id="92" port="e" />
+		</line>
+		<line id="260" flow="twoWay">
+			<dock index="0" id="92" port="s" />
+			<dock index="1" id="100" port="n" />
+		</line>
+		<line id="261" flow="twoWay">
+			<dock index="0" id="100" port="e" />
+			<dock index="1" id="101" port="w" />
+		</line>
+		<line id="262" flow="oneWay" startText="out" midText="why me lord?, out">
+			<dock index="0" id="105" port="n" />
+			<dock index="1" id="65" port="s" />
+		</line>
+		<line id="263" flow="twoWay">
+			<dock index="0" id="76" port="n" />
+			<dock index="1" id="67" port="s" />
+		</line>
+		<line id="264" flow="twoWay">
+			<dock index="0" id="76" port="s" />
+			<dock index="1" id="82" port="n" />
+		</line>
+		<line id="265" flow="twoWay">
+			<dock index="0" id="76" port="w" />
+			<dock index="1" id="75" port="e" />
+		</line>
+		<line id="266" flow="twoWay">
+			<dock index="0" id="67" port="n" />
+			<dock index="1" id="75" port="s" />
+		</line>
+		<line id="267" flow="twoWay">
+			<dock index="0" id="75" port="n" />
+			<dock index="1" id="66" port="s" />
+		</line>
+		<line id="268" flow="twoWay">
+			<dock index="0" id="66" port="w" />
+			<dock index="1" id="73" port="e" />
+		</line>
+		<line id="269" flow="twoWay">
+			<dock index="0" id="73" port="w" />
+			<dock index="1" id="74" port="e" />
+		</line>
+		<line id="270" flow="oneWay" startText="down">
+			<dock index="0" id="74" port="s" />
+			<dock index="1" id="84" port="n" />
+		</line>
+		<line id="271" flow="oneWay" startText="down">
+			<dock index="0" id="82" port="sw" />
+			<dock index="1" id="91" port="ne" />
+		</line>
+		<line id="272" flow="twoWay">
+			<dock index="0" id="84" port="e" />
+			<dock index="1" id="85" port="w" />
+		</line>
+		<line id="273" flow="twoWay">
+			<dock index="0" id="84" port="s" />
+			<dock index="1" id="88" port="n" />
+		</line>
+		<line id="274" flow="twoWay">
+			<dock index="0" id="85" port="e" />
+			<dock index="1" id="86" port="w" />
+		</line>
+		<line id="275" flow="twoWay">
+			<dock index="0" id="85" port="n" />
+			<dock index="1" id="81" port="s" />
+		</line>
+		<line id="276" flow="oneWay">
+			<dock index="0" id="88" port="e" />
+			<dock index="1" id="89" port="w" />
+		</line>
+		<line id="277" flow="oneWay" midText="random" style="dashed">
+			<dock index="0" id="89" port="w" />
+			<dock index="1" id="88" port="e" />
+		</line>
+		<line id="278" flow="oneWay" midText="random" style="dashed">
+			<dock index="0" id="89" port="e" />
+			<dock index="1" id="90" port="w" />
+		</line>
+		<line id="279" flow="oneWay" style="dashed">
+			<dock index="0" id="90" port="w" />
+			<dock index="1" id="89" port="e" />
+		</line>
+		<line id="280" flow="oneWay" startText="down">
+			<dock index="0" id="90" port="n" />
+			<dock index="1" id="86" port="s" />
+		</line>
+		<line id="281" flow="oneWay">
+			<dock index="0" id="91" port="e" />
+			<dock index="1" id="89" port="s" />
+		</line>
+		<line id="282" flow="twoWay" startText="down" endText="up" midText="tie rope to railing">
+			<dock index="0" id="34" port="se" />
+			<dock index="1" id="115" port="nw" />
+		</line>
+		<line id="283" flow="twoWay">
+			<dock index="0" id="115" port="n" />
+			<dock index="1" id="109" port="s" />
+		</line>
+		<line id="284" flow="twoWay">
+			<dock index="0" id="115" port="w" />
+			<dock index="1" id="114" port="e" />
+		</line>
+		<line id="285" flow="twoWay" midText="wave rod">
+			<dock index="0" id="114" port="w" />
+			<dock index="1" id="113" port="e" />
+		</line>
+		<line id="286" flow="twoWay">
+			<dock index="0" id="113" port="w" />
+			<dock index="1" id="112" port="e" />
+		</line>
+		<line id="287" flow="twoWay">
+			<dock index="0" id="112" port="w" />
+			<dock index="1" id="111" port="e" />
+		</line>
+		<line id="288" flow="twoWay">
+			<dock index="0" id="111" port="w" />
+			<dock index="1" id="110" port="e" />
+		</line>
+		<line id="289" flow="twoWay" startText="down" endText="up" midText="north or down">
+			<dock index="0" id="111" port="n" />
+			<dock index="1" id="107" port="s" />
+		</line>
+		<line id="290" flow="twoWay" midText="one item only, or woof">
+			<dock index="0" id="107" port="e" />
+			<dock index="1" id="108" port="w" />
+		</line>
+		<line id="291" flow="twoWay">
+			<dock index="0" id="108" port="n" />
+			<dock index="1" id="106" port="s" />
+		</line>
+		<line id="292" flow="twoWay" startText="down" endText="up" midText="push pedestal">
+			<dock index="0" id="115" port="s" />
+			<dock index="1" id="116" port="n" />
+		</line>
+		<line id="293" flow="twoWay">
+			<dock index="0" id="116" port="s" />
+			<dock index="1" id="117" port="n" />
+		</line>
+		<line id="294" flow="oneWay" midText="dig with shovel">
+			<dock index="0" id="117" port="e" />
+			<dock index="1" id="118" port="w" />
+		</line>
+		<line id="295" flow="oneWay" midText="north-east with the bell">
+			<dock index="0" id="81" port="ne" />
+			<dock index="1" id="76" port="sw" />
+		</line>
+		<line id="296" flow="oneWay">
+			<dock index="0" id="118" port="n" />
+			<dock index="1" id="119" port="s" />
+		</line>
+		<line id="297" flow="oneWay" midText="random" style="dashed">
+			<dock index="0" id="119" port="e" />
+			<dock index="1" id="120" port="w" />
+		</line>
+		<line id="298" flow="oneWay" midText="rest">
+			<dock index="0" id="120" port="nw" />
+			<dock index="1" id="28" port="se" />
+		</line>
+		<line id="299" flow="oneWay" midText="s, w, up, down" style="dashed">
+			<dock index="0" id="120" port="w" />
+			<dock index="1" id="119" port="e" />
+		</line>
+		<line id="300" flow="twoWay" startText="down" endText="up" midText="skeleton keys">
+			<dock index="0" id="20" port="s" />
+			<dock index="1" id="124" port="n" />
+		</line>
+		<line id="301" flow="twoWay">
+			<dock index="0" id="124" port="e" />
+			<dock index="1" id="125" port="w" />
+		</line>
+		<line id="302" flow="twoWay">
+			<dock index="0" id="125" port="n" />
+			<dock index="1" id="123" port="s" />
+		</line>
+		<line id="303" flow="twoWay">
+			<dock index="0" id="125" port="e" />
+			<dock index="1" id="126" port="w" />
+		</line>
+		<line id="304" flow="oneWay">
+			<dock index="0" id="126" port="e" />
+			<dock index="1" id="127" port="w" />
+		</line>
+		<line id="305" flow="oneWay">
+			<dock index="0" id="127" port="e" />
+			<dock index="1" id="126" port="e" />
+		</line>
+		<line id="306" flow="twoWay">
+			<dock index="0" id="127" port="s" />
+			<dock index="1" id="128" port="n" />
+		</line>
+		<line id="307" flow="twoWay">
+			<dock index="0" id="123" port="e" />
+			<dock index="1" id="128" port="w" />
+		</line>
+		<line id="308" flow="twoWay">
+			<dock index="0" id="123" port="n" />
+			<dock index="1" id="122" port="s" />
+		</line>
+		<line id="309" flow="twoWay">
+			<dock index="0" id="122" port="w" />
+			<dock index="1" id="121" port="e" />
+		</line>
+		<line id="310" flow="twoWay">
+			<dock index="0" id="124" port="w" />
+			<dock index="1" id="129" port="e" />
+		</line>
+		<line id="311" flow="oneWay" midText="with the boots: any way but back">
+			<dock index="0" id="129" port="w" />
+			<dock index="1" id="131" port="ne" />
+		</line>
+		<line id="312" flow="oneWay">
+			<dock index="0" id="131" port="n" />
+			<dock index="1" id="129" port="sw" />
+		</line>
+		<line id="313" flow="twoWay">
+			<dock index="0" id="131" port="w" />
+			<dock index="1" id="130" port="e" />
+		</line>
+		<line id="314" flow="twoWay">
+			<dock index="0" id="130" port="s" />
+			<dock index="1" id="134" port="n" />
+		</line>
+		<line id="315" flow="twoWay">
+			<dock index="0" id="134" port="s" />
+			<dock index="1" id="137" port="n" />
+		</line>
+		<line id="316" flow="twoWay">
+			<dock index="0" id="137" port="s" />
+			<dock index="1" id="140" port="n" />
+		</line>
+		<line id="317" flow="oneWay" startText="down" midText="pole">
+			<dock index="0" id="140" port="s" />
+			<dock index="1" id="141" port="n" />
+		</line>
+		<line id="318" flow="twoWay" startText="down" endText="up" midText="open manhole">
+			<dock index="0" id="141" port="s" />
+			<dock index="1" id="142" port="n" />
+		</line>
+		<line id="319" flow="twoWay">
+			<dock index="0" id="142" port="e" />
+			<dock index="1" id="143" port="w" />
+		</line>
+		<line id="320" flow="twoWay" startText="up" endText="down" midText="open drain">
+			<dock index="0" id="143" port="ne" />
+			<dock index="1" id="139" port="sw" />
+		</line>
+		<line id="321" flow="twoWay">
+			<dock index="0" id="139" port="n" />
+			<dock index="1" id="136" port="s" />
+		</line>
+		<line id="322" flow="twoWay">
+			<dock index="0" id="136" port="n" />
+			<dock index="1" id="133" port="s" />
+		</line>
+		<line id="323" flow="twoWay">
+			<dock index="0" id="133" port="w" />
+			<dock index="1" id="132" port="e" />
+		</line>
+		<line id="324" flow="twoWay">
+			<dock index="0" id="132" port="w" />
+			<dock index="1" id="131" port="e" />
+		</line>
+		<line id="325" flow="twoWay">
+			<dock index="0" id="131" port="s" />
+			<dock index="1" id="135" port="n" />
+		</line>
+		<line id="326" flow="twoWay">
+			<dock index="0" id="135" port="s" />
+			<dock index="1" id="138" port="n" />
+		</line>
+	</map>
+	<settings>
+		<colors>
+			<canvas>White</canvas>
+			<border>Black</border>
+			<line>DimGray</line>
+			<selectedLine>SteelBlue</selectedLine>
+			<hoverLine>DarkOrange</hoverLine>
+			<subTitle>MidnightBlue</subTitle>
+			<smallText>Black</smallText>
+			<lineText>Black</lineText>
+			<grid>WhiteSmoke</grid>
+			<startRoom>GreenYellow</startRoom>
+			<endRoom>Red</endRoom>
+		</colors>
+		<regions>
+			<NoRegion Name="NoRegion" TextColor="Blue">White</NoRegion>
+			<Surface Name="Surface" TextColor="Black">#E8F5E1</Surface>
+			<Waterfall Name="Waterfall" TextColor="Black">#E1EEF9</Waterfall>
+			<Underground Name="Underground" TextColor="Black">#F3EEE4</Underground>
+			<Train Name="Train" TextColor="Black">#F6E9F4</Train>
+			<SteelWing Name="SteelWing" TextColor="Black">#FBF1D9</SteelWing>
+			<Tomb Name="Tomb" TextColor="Black">#ECE6F7</Tomb>
+			<BelowDome Name="BelowDome" TextColor="Black">#FBE3D3</BelowDome>
+			<DesertMaze Name="DesertMaze" TextColor="Black">#FAF6C8</DesertMaze>
+			<UnderGrate Name="UnderGrate" TextColor="Black">#D9F1EE</UnderGrate>
+		</regions>
+		<fonts>
+			<room size="10" bold="yes">Segoe UI</room>
+			<object size="8" bold="no">Segoe UI</object>
+			<subTitle size="8">Segoe UI</subTitle>
+			<line size="8">Segoe UI</line>
+		</fonts>
+		<grid>
+			<snapTo>yes</snapTo>
+			<visible>no</visible>
+			<showOrigin>no</showOrigin>
+			<size>16</size>
+		</grid>
+		<lines>
+			<width>1.5</width>
+			<arrowSize>8</arrowSize>
+			<textOffset>4</textOffset>
+		</lines>
+	</settings>
+</trizbort>

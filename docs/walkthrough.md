@@ -1,0 +1,260 @@
+# PLATO Adventure: Walkthrough and Loose Ends
+
+Dec 28, 2026
+
+This route puts all 21 treasures in the trophy case for 456 points, but it doesn’t win the game: the way to Hades, the Tomb and VICTORY! is still unknown. It follows the best game played, which took 807 turns to get there. Only wandering, dead ends and three unneeded steps are left out.
+
+## Before you start
+
+- **The store** is the Curtain of light. The thief steals what you carry, but he never enters this lit room. “Store it” below means: walk back there and drop it. It is only a halfway stop; treasures score in the trophy case alone.
+- **Way back to the store:** reach the Troll room (north from the Chasm, south from the Deep ravine, west from the Cave below mountain), then go west, south, south.
+- **Thief:** if he is in the room, just leave. Anything else you type gives him a turn.
+- **Round room:** every exit is random. If you land in the wrong place, step back in and try again: east from the Deep canyon, west from the Deep ravine, south from the Chasm or the Mine entrance, north from the Temple.
+- **Lamp:** type `fill lamp` when it gets dim. The gas can is good for one refill.
+- **Never type `detect`:** it crashes the lesson.
+
+## Walkthrough
+
+### 1. Surface and waterfall
+
+| Go | Type | Why |
+| --- | --- | --- |
+| east to the Small building | `take lamp` | It is the only steady light underground. |
+| east to the East forest | `take sword` | It kills the troll. |
+| west, west, follow stream, north, north to the Foggy mist | `turn on lamp` | The current is about to carry you into the dark. |
+| north, over the waterfall, NEXT | `turn on lamp` | The water puts the lamp out, and a grue can strike in the dark. |
+| north, east, east, north, north to the Breath-taking view | `take crown` | Treasure. |
+| south, east to the Small chamber | `take bell` | Later the wind rings it, which makes the only way out of the tomb area safe. |
+| west, south, east to the Slippery room | `take ruby` | Treasure; going east from here slides you into lava. |
+| west, west, west, north, north, west, south to the Low window | `take mirror` | Treasure. |
+| north to the Debris room | `xyzzy` | The magic word from the note on the wall takes you to the Chasm or the Small building, at random. |
+
+### 2. Troll and dam
+
+| Go | Type | Why |
+| --- | --- | --- |
+| Only if you landed in the Small building | `put crown in case`, `put ruby in case`, `put mirror in case` | Three treasures are home already. |
+| Same place | `move rug`, `open trap door` | The rug hides the way down to the Cellar. |
+| down, east (or north from the Chasm) to the Troll room | `kill troll with sword` | He lets nobody leave, so repeat it until he is dead. |
+| north, up, west, north to the Maintenance room | `take gas can` | It refills the lamp once. |
+| Same place | `push red button` | It has to come before blue; it also floods the room, so leave within six turns. |
+| Same place | `push blue button` | It frees the bolt on the dam, and the green bubble there starts to glow. |
+| south, east to the Dam | `turn bolt with wrench` | It drains the dam and opens the way down from the Deep ravine, even if you have no wrench. |
+| down, south, west, south, south to the Curtain of light | `drop bell`, `drop gas can`, `drop crown`, `drop ruby`, `drop mirror` | Everything is safe from the thief here. |
+
+### 3. First treasures
+
+Each trip starts and ends at the store.
+
+| Go | Type | Why |
+| --- | --- | --- |
+| north, north, east, north, down, east to the West end vast hall | `take painting` | Treasure; store it. |
+| north, north, east, north, west, Round room to the Temple, east to the Dinosaur room | `take figurine` | Treasure; store it. |
+| north, north, east, north, west, Round room to the Mine entrance, north, north to the Coal room | `take diamond` | Treasure; store it. |
+| north, north, east, east, east, east, south to the Alike maze | `take keys` | They unlock the stream grate; wander until you see them, then until you are back in the Deep canyon, and store them. |
+
+### 4. Train
+
+The train runs in real time and kills anyone in the corridor. Type each run below quickly and without a pause, and start it only when the train has just left. To wait, walk south and north between the Bag room and the Platform.
+
+| Go | Type | Why |
+| --- | --- | --- |
+| From the store | `take gas can`, `walk through curtain` | The curtain is a one-way door to the Featureless room. |
+| Any direction until a wall opens, then north to the Platform | `down`, `up` | Setting foot in the corridor calls the train. |
+| Platform, once an open sliding door is described | `down`, `take cup`, `push stop button`, `out` | The cup carries oil later, and stopping the train lets you off. |
+| Platform | `down`, `take bar`, `up` | Treasure. |
+| Platform | `down`, `east`, `east`, `north`, `north`, `take sphere`, `south`, `south`, `west`, `west`, `up` | Treasure. |
+| Platform | `down`, `west`, `west`, `north`, `connect cable`, `south`, `east`, `east`, `up` | It turns on the lights and the power for the elevator. |
+| Platform | `down`, `east`, `east`, `push button`, `south` | The button opens the elevator door. |
+| Elevator | `take atomizer` | Its freon makes the rainbow solid. |
+| Same place | `why me lord?`, `out` | The sentence from the sign in the corridor stops the bouncing elevator, which lets you out at the store. |
+| Store | `drop cup`, `drop bar`, `drop sphere` | The thief can’t get them here. |
+
+### 5. Rainbow
+
+| Go | Type | Why |
+| --- | --- | --- |
+| north, north, east, north, west, Round room to the Temple, east, north, west, south to the East end rainbow | `spray atomizer` | The rainbow turns solid, so you can walk on it. |
+| up, west to the West end rainbow | `take gold` | Treasure. |
+| north to the Round room, then back to the store | `drop gold` | The atomizer has done its job and can stay here too. |
+
+### 6. Riddle, oil and steel door
+
+| Go | Type | Why |
+| --- | --- | --- |
+| From the store | `take cup` | You need it for the oil. |
+| south to the Riddle room | `shadow`, `letter e`, `cow` or `well` | The right answer opens the west door; the riddle changes from game to game. |
+| west to the Echo room | `echo` | Until you say it, the room only repeats whatever you type. |
+| south, down to the West pit | `fill cup with oil` | The steel door’s hinges are stuck. |
+| up, east, south, east, north to the store, then north, north, east, south, west to the Large steel door | `oil hinges`, `open door` | The oil loosens the hinges. |
+| west, west, north to the Giant room | `take torch` | Treasure, not a light. |
+| south, east, east, east, north, west, south, south to the store | `drop torch`, `drop cup` | The cup isn’t needed any more. |
+| south, south to the Magnificant cavern | `take bag`, `take emerald` | Two treasures; store them, and don’t go down, because the whirlpool kills. |
+
+Riddle answers: land and sea without a trace = shadow; the beginning of eternity = letter e; four stiff standers = cow; deep as a house and round as a bowl = well.
+
+### 7. Tomb area
+
+Check that you have the bell: without it, the only way out is deadly.
+
+| Go | Type | Why |
+| --- | --- | --- |
+| From the store | `take bell` | The up-draft at the end is only safe with it. |
+| north, north, east, south, west, west, south, down, east to the maze (“all different”) | `take violin` | Treasure; wander until you find it, then on until you leave the maze. |
+| From the Brink of pit: down, west, west to the Egyptian tomb | `take statue` | Treasure; the coffin next to it can’t be moved. |
+| south to the Granite wall | `take rope` | It lets you climb down at the dome. |
+| north, east, north to the Draft-up | `north-east` | The up-draft carries you out; type it only if the text says the bell rang once from the wind. |
+| east, east, north, west, south, south to the store | `drop statue`, `drop violin`, `drop bell` | The thief can’t get them here; keep the rope. |
+
+If the maze lets you out at the Granite wall instead, take the rope first and the statue on the way north.
+
+### 8. Dome
+
+| Go | Type | Why |
+| --- | --- | --- |
+| north, north, east, north, down, west to Above dome | `tie rope to railing` | It hangs down into the Pedestal room, and you can climb it both ways. |
+| east, east, south to the East long hall | `take shovel` | You need it to dig your way to the surface. |
+| down, west, up, south, west, south, south to the store | `drop sword`, `drop knife`, `drop gas can` | You can carry 25 units, and the next load needs all of them. |
+
+### 9. First trip home
+
+| Go | Type | Why |
+| --- | --- | --- |
+| Store | Take the keys, diamond, figurine, painting, bar, sphere, gold, bag, emerald, statue and torch | With lamp and shovel, that is as much as you can bring and still have room for two more treasures. |
+| north, north, east, north, down, west, down to the Pedestal room | `push pedestal` | It slides aside and shows a hole in the floor. |
+| down, south to the “L” shaped room | `dig with shovel` | The loose east wall caves in and opens a passage. |
+| Same place | `drop shovel` | You need it here again on the last trip. |
+| east to the Surface room | `take egg`, `turn off lamp` | Treasure; the hole closes behind you, and it is light outside. |
+| north into the desert | `take bracelet`, if you see it | Treasure; it turns up at random, about once in eight screens. |
+| Desert | Any direction, following the hints below | Only the trees mentioned now and then show the way, and the heat kills at step 50. |
+| Oasis | `rest`, NEXT | You dream of flying and wake up near the house. |
+| north, east, east to the Small building | `put diamond in case`, and so on for each treasure | Each one scores 6 points here, and nothing anywhere else. |
+
+Desert hints: trees to the west, go west (works about every second time); trees to the south, go north; trees to the east, go south.
+
+### 10. Under the stream grate
+
+| Go | Type | Why |
+| --- | --- | --- |
+| With lamp and keys: west, follow stream, north, west, west to the Stream grate | `unlock grate`, `turn on lamp` | Only the skeleton keys open it. |
+| down, east, north, north to the Skeleton room | `take canary` | Treasure; walk straight through the Hissing room, where a pendulum kills after ten seconds. |
+| west to the Armory | `take boots` | You can only cross the freezing river with them. |
+| east, south, south, west, west, west, west, south to the Padded room | `take necklace` | Treasure. |
+| south to the Hose room | `take bottle` | It never runs empty, and a plant needs water on the last trip. |
+| north, north, east, south, south to the Factory | `take trident` | Treasure, not a weapon. |
+| north, north, east, east to the Animal room | `take nest` | Treasure. |
+| west, west, north, east, up, then east, east, south, south, east to the Small building | `put canary in case`, then necklace, trident and nest | Sixteen treasures are home, or nineteen if the magic word took you here at the start. |
+
+### 11. Last trip
+
+| Go | Type | Why |
+| --- | --- | --- |
+| With lamp and bottle, in the Small building | `move rug`, `open trap door` | Needed if you haven’t come this way before. |
+| down, south, south, south, west, north, down to the East pit | `take grail` | Treasure. |
+| Same place | `water plant`, `water plant` | It grows until you can climb out; the rope doesn’t help here. |
+| up, south, east, north to the store | `take crown`, `take ruby`, `take mirror`, `take violin` | The last treasures in the store. |
+| north, north, east, north, down, west, down to the Pedestal room | `push pedestal` | It has to be pushed again on every trip. |
+| down, south | `take shovel`, `dig with shovel` | The passage has to be dug again too. |
+| east, north through the desert (take the bracelet if you still need it), `rest`, NEXT, north, east, east | `put grail in case`, and so on | All 21 treasures are home at 456 points, and nothing more happens. |
+
+### Side puzzles
+
+These are solved, but the treasures don’t need them.
+
+| Where | Type | Result |
+| --- | --- | --- |
+| Temple, then Aura room (east, east from the Dining room under the grate) | `read wall`, then `I see the light` | The words on the Temple wall heal all wounds in the Aura room. |
+| Altar | `pray`, `read ancient book` | The singing stops, and the book says “The unknown implementors are godlike.” |
+| Dingy box room (east, north, north from the Coal room) | `take rod`, `push next` | The key on the keyboard opens the door again, so you can leave with the rod. |
+| East bank fissure (west from the Pedestal room) | `wave rod` | A crystal bridge leads to the bible (west, west, west, west) and the matches. |
+| Alcove (west, west, west, north from the East bank fissure) | `drop` all but the lamp, east, north, `take matches`, south, `woof` | The tunnel is too tight for two items, and “woof” takes you back out with the matches. |
+| Computer room (east from the Aura room) | `put card in slot`, `read screen` | The screen says “Every adventurer should have boots.” |
+| Anywhere, with the text book | `open text book`, `turn page 361`, `read text book` | It gives the formula for freon, which is the label on the atomizer. |
+
+## Items with no known use
+
+| Item | Found in | What is known |
+| --- | --- | --- |
+| Clay brick | Desert | An explosive in Zork, but fire and throwing do nothing here. |
+| Burned-out lantern | Cellar | It can’t be lit, filled or repaired. |
+| Bible | End of canyon | It is “written in an unfamiliar language”, and nothing makes it readable. |
+| Candle | Shed | It burns and gives light, but the lamp does that better. |
+| Matches | Dark-room | They only light the candle. |
+
+These do something, but nothing depends on it:
+
+- **Rusty rod:** its bridge only leads to the bible and the matches.
+- **Computer card:** it only gets the hint about the boots.
+- **Text book:** it only explains the atomizer’s label.
+- **Pocket knife:** it kills the troll, but the sword does so more safely.
+- **Wrench:** the bolt also turns without it.
+- **Faint map:** it shows the way out of the maze, which wandering finds too.
+- **All 21 treasures:** they only score. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
+
+Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades needs, so they may belong to the part nobody has found.
+
+## Objects and rooms with no known use or solution
+
+### Unsolved
+
+| What | Where | What happens |
+| --- | --- | --- |
+| Emergency exit | Out room | “This isn’t an emergency!” every time. |
+| Immense slab | Circular chamber by the two pits | “The slab is far to heavy to be moved.” |
+| Ghost | Train | He says “Welcome aboard” and vanishes; exorcising him is always refused. |
+| Jeweled coffin | Egyptian tomb | It can’t be moved or opened. |
+| “The unknown implementors are godlike” | Ancient book on the Altar | Saying it does nothing anywhere. |
+| Foreign inscriptions, chanting from above | Temple | They can’t be read, and nothing leads up. |
+| Elevator in the corner | Dingy box room | Fumes drive you out, and the eleventh try kills. |
+| Yellow and brown button | Maintenance room | A slight hum, and nothing at all. |
+| Falling house | Top of rainbow | It falls about ten seconds after you arrive, and no room changes. |
+| Curse on the scrap of paper | Paper room | No curse has ever shown. |
+| Shadowy figure, high windows, hanging mirror | Low window, 25 foot n/s canyon | The figure mimics you and is probably your reflection. |
+| Coal gas and old gunpowder | Coal room, Armory | An open flame sets off neither. |
+| Slimy east exit | Slippery room | It ended in lava 22 times out of 22. |
+| Blocked openings | Small pit (crack), Underground reservoir (hole overhead), Outer edge cavern (ceiling fissure), Debris room (plugged passage), Circular chamber and End of canyon (boulders) | No way through has been found. |
+
+### Scenery that never reacts usefully
+
+- **Surface:** blank sign (Fork in road), strange fruit (Orchard), cactus and cemented bones (Desert)
+- **Underground:** tool chests (Maintenance room), dinosaur bones (Dinosaur room), moss (Moss room), volcano (Breath-taking view), orange column (Brink of pit), painted dome (Pedestal room), construction sign (Anteroom)
+- **Under the grate:** rotted meal (Dining room), skeletons (Skeleton room), rusted items (Armory), furry creatures (Bat room), hose (Hose room), red truck (Fire station), old machines (Factory)
+
+### Rooms nothing needs
+
+- **Dead ends:** North forest, South forest, Out room
+- **Side loops and second ways:** Mountain, Wide room, Mine room, Deep hole, East end vast hall, West long hall, Pretty room, Anteroom, Top steep incline, Circular chamber by the two pits, Corridor rooms 5 and 6, Bat room, Spiral room, Fire station, Manhole, Under drain
+- **Only for side puzzles:** Orchard, Shed, Altar, Broken timbers, Bottom of shaft, Dingy box room, Aura room, Computer room, Clay hall, Library, and everything beyond the fissure
+
+## Impediments
+
+| Impediment | Effect | Way around it |
+| --- | --- | --- |
+| Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (17%) or kills (16%) | Leave at once; about 130 blows have never hurt him |
+| Darkness | A grue can kill on any move without light | Keep the lamp lit: about 275 commands, then about 540 after the refill |
+| Weight limit | 25 units, too little for all the treasures at once | Two trips home |
+| Troll | Blocks every exit of his room | Sword |
+| Dam buttons | Each works once; blue before red locks the dam and the dome for the whole game | Red first, then blue |
+| Flood in the Maintenance room | Drowns you about six turns after the red button | Leave quickly |
+| Waterfall | Can kill at random and puts out the lamp | Relight at once |
+| Train | Kills in real time in the corridor | Go right after it has left |
+| Tomb area | One way in; the way out kills without the bell | Carry the bell |
+| Freezing river | Damages your legs | Carry the boots |
+| Pendulum in the Hissing room | Kills after about ten seconds | Walk straight through |
+| Desert heat | Kills at step 50 | Follow the tree hints |
+| Deadly spots | Lava (Slippery room, east), whirlpool (Magnificant cavern, down), cold (Ice room), jumping off any edge, a rainbow sprayed long ago | Avoid them |
+| Random exits | Round room, both mazes, desert, “xyzzy” | Keep trying |
+| Parser | Its refusals are random, so a wrong word and a wrong place look the same | Try twice before giving up on a phrase |
+| Faults | `detect` crashes the lesson, and `hint` is switched off | None |
+
+## Undiscovered rooms
+
+The game’s own list names 148 rooms, and 142 have been visited. No exit, word or object found so far leads to these five:
+
+- Entrance to hades
+- Hades
+- Tomb
+- Tomb sub-chamber
+- VICTORY!
+
+The sixth is the Lava room, which has only been seen as a death.

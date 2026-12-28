@@ -1,0 +1,191 @@
+
+----- page 2
+      Fighting:
+           There are a number of creatures within the
+      dungeon that you will encounter in your travels!
+           The troll sits in one room waiting for his prey
+      to come along.  Once you enter the room of the
+      troll, you can not leave until he is dead.
+           The thief wanders around the dungeon looking
+      for valuable objects to steal.  He will not appear
+      in places that are well lit since it is harder to
+      steal there.  The thief will not bar your exits, but
+      will consider taking a swing at you at any time.
+           To fight any of these, you say something like
+      "<attack> <villain> with <weapon>" where <attack>
+      could be some verb meaning to attack, kill, fight,
+      etc., <villain> is the villain you have encountered,
+      and <weapon> is some weapon you are carrying.
+  NEXT → next page -- BACK → last page -- SHIFT/BACK → return
+----- page 3
+      Moving around the dungeon:
+           To move from one location to another, type the
+      compass direction you wish to travel.  Each location
+      will tell you where you can go from there, however,
+      not all directions are given in every case.  It is
+      advisable, then, to try different directions in each
+      room.  The primary directions are north, south,
+      east, west, up and down.  Ocassionally, some
+      combination will be valid also, i.e., north-west,
+      but these will be rare and are documented.  Other
+      commands will be meaningful in different locations.
+      The Lamp:
+           The lamp is useful in finding your way through
+      the perils of the dungeon.  Since most locations are
+      inherently dark, the lamp is used to "light the
+      way".  The problem is that the lamp can and will run
+      out of gas.  It is important, then, to move about
+      your tasks as fast as possible.
+  NEXT → next page -- BACK → last page -- SHIFT/BACK → return
+----- page 4
+      Here is a list of the objects found in Adventure:
+      (weight of item is in ( ), total weight you can carry=25)
+         pocket knife(1)               wrench(1)
+         large sword(2)                painting(2)
+         skeleton keys(1)              pot of gold(2)
+         gas lamp(1)                   large emerald(2)
+         matches(1)                    shovel(1)
+         faint map(1)                  crown(2)
+         coil or rope(1)               brick(1)
+         jade figurine(2)              crystal sphere(2)
+         huge diamond(2)               birds nest(2)
+         burned-out lantern(1)         jewel-encrusted egg(2)
+         bag of coins(2)               clockwork canary(2)
+         platinum bar(2)               statue(2)
+         pearl necklace(2)             gas can(1)
+         hand mirror(2)                tin cup(1)
+         ruby(1)                       bottle of water(1)
+         crystal trident(1)            rusty rod(1)
+         torch(1)                      bible(1)
+         sapphire bracelet(2)          atomizer(1)
+         fancy violin(2)               pair of boots(1)
+         grail(1)                      computer card(1)
+         bell(1)                       text book(1)
+         candle(1)
+  NEXT → next page -- BACK → last page -- SHIFT/BACK → return
+----- page 5
+    This is the list of SOME of the vocabulary used:
+    Movement:
+      up, u, climb
+      down, d, descend
+      north, n
+      south, s
+      west, w
+      east, e
+    Take something:
+      get, take, pick up, grab, remove, keep
+    Put something:
+      put, drop, set down, dump
+    Turn on or turn off:
+      on, turn on, light, off, turn off, put out
+    Miscellaneous:
+      exit, leave, return, out, outside
+      move, push, lift, press
+      fill, load, replenish, pour
+      jump, dive, leap
+    and more...
+  NEXT → next page -- BACK → last page -- SHIFT/BACK → return
+----- page 6
+    Rooms in Adventure:
+   1)  iddle room                 26)  asis
+   2)  added room                 27)  agnificant cavern
+   3) East forest                 28)  bove dome
+   4)  est bank fissure           29)  rain
+   5)  ose room                   30)  mall building
+   6)  omb                        31)  mall crawlway
+   7)  uter edge cavern           32)  ountain
+   8)  umbling east/west          33) East end vast hall
+   9)  lcove                      34)  ce room
+  10)  est end rainbow            35)  ifferent mazes
+  11) Egyptian tomb               36)  esert
+  12)  wo pit room east           37)  ottom of shaft
+  13)  urtain of light            38)  orridor room 6
+  14)  tone all                   39)  hasm
+  15)  orth forest                40)  ide room
+  16)  est pit                    41)  lashing room
+  17)  all e/w canyon             42)  orridor room 1
+  18)  am                         43)  plendid chamber
+  19)  rmory                      44)  orridor room 7
+  20)  nteroom                    45)  mall pit
+  21) Elevator                    46)  ut room
+  22)  oggy mist                  47)  reath-taking view
+  23) East bank fissure           48)  latform
+  24) East end rainbow            49)  ibrary
+  25)  ine entrance               50) Entrance to hades
+NEXT for more
+----- page 7
+    Rooms in Adventure:
+  51)  urface room                76)  ave below mountain
+  52)  at room                    77)  emple
+  53)  edestal room               78)  ades
+  54)  orridor room 9             79)  orridor room 8
+  55)  inosaur room               80)  aiting room
+  56)  ine shaft                  81) End of canyon
+  57)  tream grate                82)  outh forest
+  58)  esert maze                 83)  ebris room
+  59)  eatureless room            84)  mall chamber
+  60)  orth-south passage         85)  ag room
+  61)  ura room                   86)  ide stream
+  62)  roken timbers              87)  orridor room 0
+  63)  omb sub-chamber            88)  tream divide
+  64)  ntersecting corridors      89)  arm walls
+  65)  eep canyon                 90)  ltar
+  66)  ire station                91)  aintenance room
+  67)  aper room                  92)  op steep incline
+  68)  iant room                  93)  rick hall
+  69)  nder drain                 94)  L" shaped room
+  70)  rchard                     95)  raft-up
+  71) East long hall              96)  utside building
+  72)  op of rainbow              97)  orridor room 5
+  73)  ine room                   98)  omputer room
+  74)  arrows                     99)  nimal room
+  75)  piral room                100)  ircular chamber
+NEXT for more
+----- page 8
+    Rooms in Adventure:
+ 101)  rink of pit               126)  lass hall
+ 102)  est long hall             127)  aterfall
+ 103)  ork in road               128)  eep hole
+ 104)  oss room                  129)  orked path
+ 105)  lippery room              130) Eerie light room
+ 106)  indy room                 131)  ava room
+ 107)  issing room               132)  ound room
+ 108)  5 foot n/s canyon         133)  arge steel door
+ 109) East pit                   134)  ircular chamber
+ 110)  talactite room            135)  anhole
+ 111)  ining room                136)  retty room
+ 112)  lay hall                  137)  ictory!
+ 113)  ecret canyon              138)  ark-room
+ 114) Echo room                  139)  like maze
+ 115)  actory                    140) East-west passage
+ 116)  ingy box room             141)  roll room
+ 117)  edimentary rock           142)  ellar
+ 118)  keleton room              143)  ow window
+ 119)  ranite wall               144)  arpet room
+ 120)  hed                       145)  iver room
+ 121)  orridor room 4            146)  est end vast hall
+ 122)  oal room                  147)  eep ravine
+ 123)  wo pit room west          148)  orridor room 3
+ 124)  orridor room 2
+ 125)  nderground reservoir
+                   Press NEXT to return
+----- page 9
+            An adventure game adapted from <zork>
+          Last Dungeon Master was:   /
+            At on
+                  Total adventurers    = 2483
+                  Total games played   = 1629
+                  Total deaths         = 1249
+                  Current adventurers  = 2
+                 NEXT     to begin play
+                 HELP     to learn how to play
+                 LAB      for lesson notesfile
+                 DATA     to see records
+              SHIFT/HELP to restore from a common
+                    © copyright  1979
+         Phil Seastrand, Dave Schoeller & Mark Ciskey
+----- page 10
+         If you are going to be saving your character, you
+         have to define the common lesson and block here.
+         If not, then press SHIFT/NEXT to continue anyway.
+         Lesson

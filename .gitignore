@@ -1,0 +1,4 @@
+# written by Pterm while it runs; agent.txt and pterm.ini can hold a private access token
+pterm/agent.txt
+pterm/pterm.ini
+pterm/logs/
