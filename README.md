@@ -46,7 +46,7 @@ You need 64-bit Windows 10 or 11. There is nothing to install.
 - Elevator full of fumes (Dingy box room): kills on the eleventh try
 - Yellow and brown button (Maintenance room)
 - Falling house (Top of rainbow): changes nothing
-- Curse on the scrap of paper (Paper room): never seen
+- Scrap of paper (Paper room): it warns "BEWARE - if yo ucontinue, you will be cursed!!", but nothing noticeable happens if you go on
 - Shadowy figure and hanging mirror (Low window, 25 foot n/s canyon)
 - Coal gas and old gunpowder (Coal room, Armory): fire sets off neither
 - Slimy east exit (Slippery room): lava, 22 times out of 22

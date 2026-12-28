@@ -208,7 +208,7 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 | Elevator in the corner | Dingy box room | Fumes drive you out, and the eleventh try kills. |
 | Yellow and brown button | Maintenance room | A slight hum, and nothing at all. |
 | Falling house | Top of rainbow | It falls about ten seconds after you arrive, and no room changes. |
-| Curse on the scrap of paper | Paper room | No curse has ever shown. |
+| Warning on the scrap of paper: “BEWARE - if yo ucontinue, you will be cursed!!” | Paper room | Nothing noticeable happens if you go on, in 82 games. |
 | Shadowy figure, high windows, hanging mirror | Low window, 25 foot n/s canyon | The figure mimics you and is probably your reflection. |
 | Coal gas and old gunpowder | Coal room, Armory | An open flame sets off neither. |
 | Slimy east exit | Slippery room | It ended in lava 22 times out of 22. |
