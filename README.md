@@ -6,6 +6,8 @@ The hunt for the ending of **Adventure**, a 1979 PLATO game by Phil Seastrand, D
 
 You need 64-bit Windows 10 or 11. There is nothing to install.
 
+On 32-bit Windows, or on Windows 7 or 8: download [pterm-6.0.4-win7-32.zip](https://github.com/gschmidl/plato-hunt/raw/main/pterm-6.0.4-win7-32.zip), unzip it and run the `start.cmd` in it instead. So far it has only been tested on Windows 11, not on a real Windows 7.
+
 1. Run `pterm\start.cmd`, then press **Enter**.
 2. Name: `demo1` (or `demo2`, `demo3` and so on), then **Enter**. If its records are "already being used", take another number.
 3. Group: `demo`, then **Alt+Shift+S**. Not Enter.
@@ -77,6 +79,7 @@ Bringing all 21 treasures together changes nothing, neither in the trophy case n
 | [docs/play-log-condensed.md](docs/play-log-condensed.md) | Every command tried and its reply, by room |
 | [docs/play-log.zip](docs/play-log.zip) | The complete log, 98,000 commands. "L" numbers elsewhere are its line numbers. |
 | [pterm](pterm) | Pterm for Windows, modified |
+| [pterm-6.0.4-win7-32.zip](pterm-6.0.4-win7-32.zip) | The same for 32-bit Windows 7 and later |
 
 Both logs leave out the pages of the game's notesfile, because other players wrote them. You can read them in the game with LAB.
 
