@@ -77,7 +77,7 @@ Bringing all 21 treasures together changes nothing, neither in the trophy case n
 | [docs/vocabulary-check.txt](docs/vocabulary-check.txt) | Which words the parser knows |
 | [docs/best-game-commands.txt](docs/best-game-commands.txt) | Every command of the 457-point game |
 | [docs/play-log-condensed.md](docs/play-log-condensed.md) | Every command tried and its reply, by room |
-| [docs/play-log.zip](docs/play-log.zip) | The complete log, 98,000 commands. "L" numbers elsewhere are its line numbers. |
+| [docs/play-log.zip](docs/play-log.zip) | The complete log, 99,000 commands. "L" numbers elsewhere are its line numbers. |
 | [pterm](pterm) | Pterm for Windows, modified |
 | [pterm-6.0.4-win7-32.zip](pterm-6.0.4-win7-32.zip) | The same for 32-bit Windows 7 and later |
 

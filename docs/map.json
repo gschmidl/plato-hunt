@@ -8,10 +8,10 @@
   ],
   "exits": {
    "east": {
-    "Surface room": 46
+    "Surface room": 82
    },
    "north": {
-    "Circular chamber (below the dome)": 15
+    "Circular chamber (below the dome)": 21
    }
   }
  },
@@ -24,10 +24,10 @@
   ],
   "exits": {
    "north": {
-    "Outer edge cavern": 89
+    "Outer edge cavern": 209
    },
    "south": {
-    "Small pit": 12
+    "Small pit": 18
    }
   }
  },
@@ -40,10 +40,10 @@
   ],
   "exits": {
    "down": {
-    "Pedestal room": 82
+    "Pedestal room": 162
    },
    "east": {
-    "Small crawlway": 65
+    "Small crawlway": 110
    },
    "jump": {
     "*DEATH: fall*": 1
@@ -62,10 +62,10 @@
   ],
   "exits": {
    "east": {
-    "Eerie light room": 24
+    "Eerie light room": 58
    },
    "up": {
-    "Tall e/w canyon": 25
+    "Tall e/w canyon": 57
    },
    "woof": {
     "Eerie light room": 1
@@ -76,48 +76,48 @@
   "blocked": [],
   "exits": {
    "d": {
-    "Alike maze": 230,
-    "Deep canyon": 14
+    "Alike maze": 350,
+    "Deep canyon": 17
    },
    "down": {
     "Alike maze": 144,
     "Deep canyon": 2
    },
    "e": {
-    "Alike maze": 267,
-    "Deep canyon": 4
+    "Alike maze": 404,
+    "Deep canyon": 13
    },
    "east": {
     "Alike maze": 168,
     "Deep canyon": 11
    },
    "n": {
-    "Alike maze": 234,
-    "Deep canyon": 9
+    "Alike maze": 353,
+    "Deep canyon": 13
    },
    "north": {
     "Alike maze": 221,
     "Deep canyon": 13
    },
    "s": {
-    "Alike maze": 264,
-    "Deep canyon": 9
+    "Alike maze": 405,
+    "Deep canyon": 15
    },
    "south": {
-    "Alike maze": 260,
+    "Alike maze": 268,
     "Deep canyon": 6
    },
    "u": {
-    "Alike maze": 253,
-    "Deep canyon": 10
+    "Alike maze": 376,
+    "Deep canyon": 20
    },
    "up": {
     "Alike maze": 151,
     "Deep canyon": 8
    },
    "w": {
-    "Alike maze": 264,
-    "Deep canyon": 6
+    "Alike maze": 395,
+    "Deep canyon": 14
    },
    "west": {
     "Alike maze": 155,
@@ -134,8 +134,14 @@
    "up"
   ],
   "exits": {
+   "abandon every hope": {
+    "*DEATH*": 1
+   },
    "east": {
-    "Temple": 18
+    "Temple": 31
+   },
+   "kill me": {
+    "*DEATH*": 1
    }
   }
  },
@@ -148,10 +154,10 @@
   ],
   "exits": {
    "south": {
-    "Clay hall": 10
+    "Clay hall": 24
    },
    "west": {
-    "Brick hall": 14
+    "Brick hall": 31
    }
   }
  },
@@ -164,10 +170,10 @@
   ],
   "exits": {
    "east": {
-    "Giant room": 68
+    "Giant room": 119
    },
    "west": {
-    "Top steep incline": 81
+    "Top steep incline": 140
    }
   }
  },
@@ -181,7 +187,10 @@
   ],
   "exits": {
    "east": {
-    "Skeleton room": 14
+    "Skeleton room": 113
+   },
+   "kill thief with sword": {
+    "*DEATH: thief*": 1
    }
   }
  },
@@ -194,10 +203,10 @@
   ],
   "exits": {
    "east": {
-    "Computer room": 6
+    "Computer room": 13
    },
    "west": {
-    "Hissing room": 8
+    "Hissing room": 63
    }
   }
  },
@@ -206,12 +215,15 @@
    "west",
    "up",
    "down",
-   "south",
    "east"
   ],
   "exits": {
    "north": {
-    "Platform": 2370
+    "Bag room": 3,
+    "Platform": 4028
+   },
+   "south": {
+    "Bag room": 3
    }
   }
  },
@@ -224,10 +236,10 @@
   ],
   "exits": {
    "north": {
-    "Computer room": 3
+    "Computer room": 12
    },
    "west": {
-    "Flashing room": 1
+    "Flashing room": 5
    }
   }
  },
@@ -243,10 +255,10 @@
     "*DEATH: thief*": 1
    },
    "north": {
-    "Dingy box room": 71
+    "Dingy box room": 126
    },
    "south": {
-    "Broken timbers": 74
+    "Broken timbers": 132
    }
   }
  },
@@ -259,8 +271,11 @@
    "down"
   ],
   "exits": {
+   "leap": {
+    "*DEATH: fall*": 1
+   },
    "south": {
-    "Warm walls": 42
+    "Warm walls": 54
    }
   }
  },
@@ -273,10 +288,10 @@
   ],
   "exits": {
    "east": {
-    "Animal room": 14
+    "Animal room": 27
    },
    "west": {
-    "Carpet room": 15
+    "Carpet room": 32
    }
   }
  },
@@ -286,7 +301,7 @@
   ],
   "exits": {
    "down": {
-    "Splendid chamber": 68
+    "Splendid chamber": 120
    },
    "e": {
     "Different mazes": 5
@@ -294,8 +309,11 @@
    "east": {
     "Different mazes": 6
    },
+   "jump": {
+    "*DEATH: fall*": 1
+   },
    "north": {
-    "Different mazes": 5
+    "Different mazes": 6
    },
    "read bell": {
     "*DEATH: thief*": 1
@@ -317,10 +335,10 @@
   ],
   "exits": {
    "north": {
-    "Bottom of shaft": 76
+    "Bottom of shaft": 131
    },
    "west": {
-    "Coal room": 80
+    "Coal room": 138
    }
   }
  },
@@ -331,16 +349,16 @@
   ],
   "exits": {
    "east": {
-    "Brick hall": 15
+    "Brick hall": 30
    },
    "north": {
-    "River room": 13
+    "River room": 24
    },
    "south": {
-    "Glass hall": 12
+    "Glass hall": 26
    },
    "west": {
-    "Stone all": 11
+    "Stone all": 27
    }
   }
  },
@@ -351,14 +369,21 @@
    "down"
   ],
   "exits": {
+   "abandon every hope": {
+    "*DEATH*": 1
+   },
    "east": {
-    "East-west passage": 50
+    "East-west passage": 71
    },
    "north": {
-    "Dam": 18
+    "Dam": 22,
+    "North forest": 1
    },
    "out": {
     "Cave below mountain": 1
+   },
+   "put card in case": {
+    "Outside building": 1
    },
    "west": {
     "Troll room": 23
@@ -373,15 +398,21 @@
    "down"
   ],
   "exits": {
+   "abandon every hope": {
+    "*DEATH*": 1
+   },
    "east": {
-    "Troll room": 522
+    "Troll room": 857
+   },
+   "kill me": {
+    "*DEATH*": 1
    },
    "score": {
     "Troll room": 1
    },
    "south": {
     "*DEATH: grue*": 1,
-    "North-south passage": 436
+    "North-south passage": 698
    }
   }
  },
@@ -392,20 +423,29 @@
    "down"
   ],
   "exits": {
+   "barf": {
+    "*DEATH*": 1
+   },
+   "fill lamp": {
+    "*DEATH: thief*": 1
+   },
    "jump": {
     "*DEATH: fall*": 2
    },
-   "kill thief with sword": {
+   "kill thief with knife": {
     "*DEATH: thief*": 1
    },
+   "kill thief with sword": {
+    "*DEATH: thief*": 4
+   },
    "north": {
-    "Troll room": 163
+    "Troll room": 299
    },
    "south": {
-    "Round room": 591
+    "Round room": 1077
    },
    "west": {
-    "Large steel door": 149
+    "Large steel door": 316
    }
   }
  },
@@ -421,7 +461,7 @@
     "Two pit room west": 7
    },
    "west": {
-    "Two pit room east": 18
+    "Two pit room east": 21
    }
   }
  },
@@ -433,11 +473,14 @@
    "down"
   ],
   "exits": {
+   "out": {
+    "Pedestal room": 1
+   },
    "south": {
-    "\"L\" shaped room": 63
+    "\"L\" shaped room": 104
    },
    "up": {
-    "Pedestal room": 2
+    "Pedestal room": 3
    }
   }
  },
@@ -450,11 +493,11 @@
   ],
   "exits": {
    "north": {
-    "Animal room": 11
+    "Animal room": 28
    },
    "south": {
     "*DEATH: grue*": 1,
-    "Library": 8
+    "Library": 19
    }
   }
  },
@@ -467,10 +510,10 @@
   ],
   "exits": {
    "east": {
-    "Broken timbers": 83
+    "Broken timbers": 138
    },
    "south": {
-    "Mine shaft": 96
+    "Mine shaft": 159
    }
   }
  },
@@ -483,10 +526,10 @@
   ],
   "exits": {
    "east": {
-    "Aura room": 8
+    "Aura room": 19
    },
    "south": {
-    "Bat room": 1
+    "Bat room": 5
    }
   }
  },
@@ -498,13 +541,21 @@
   ],
   "exits": {
    "east": {
-    "Corridor room 1": 142
+    "Corridor room 1": 230,
+    "Corridor room 2": 1
+   },
+   "ght": {
+    "Corridor room 1": 1
+   },
+   "light": {
+    "Corridor room 1": 1
    },
    "up": {
-    "Platform": 279
+    "Platform": 470
    },
    "west": {
-    "Corridor room 9": 115
+    "Corridor room 8": 1,
+    "Corridor room 9": 205
    }
   }
  },
@@ -516,11 +567,14 @@
    "down"
   ],
   "exits": {
+   "I see the light": {
+    "Corridor room 2": 1
+   },
    "east": {
-    "Corridor room 2": 139
+    "Corridor room 2": 231
    },
    "west": {
-    "Corridor room 0": 33
+    "Corridor room 0": 64
    }
   }
  },
@@ -531,32 +585,40 @@
    "down"
   ],
   "exits": {
+   "light": {
+    "Corridor room 3": 1
+   },
    "north": {
-    "Corridor room 3": 30
+    "Corridor room 3": 59
    },
    "south": {
     "*DEATH: train*": 1,
     "Corridor room 2": 1,
-    "Elevator": 106
+    "Elevator": 171
    },
    "west": {
-    "Corridor room 1": 33
+    "Corridor room 1": 64
    }
   }
  },
  "Corridor room 3": {
   "blocked": [
    "east",
-   "west",
    "up",
    "down"
   ],
   "exits": {
+   "I see the light": {
+    "Corridor room 4": 1
+   },
    "north": {
-    "Corridor room 4": 28
+    "Corridor room 4": 54
    },
    "south": {
-    "Corridor room 2": 32
+    "Corridor room 2": 59
+   },
+   "west": {
+    "Platform": 2
    }
   }
  },
@@ -569,10 +631,11 @@
   ],
   "exits": {
    "south": {
-    "Corridor room 3": 30
+    "Corridor room 3": 56
    },
    "west": {
-    "Corridor room 5": 1
+    "Corridor room 3": 1,
+    "Corridor room 5": 3
    }
   }
  },
@@ -585,26 +648,33 @@
   ],
   "exits": {
    "east": {
-    "Corridor room 4": 1
+    "Corridor room 4": 3,
+    "Corridor room 7": 1,
+    "Platform": 1
    },
    "west": {
-    "Corridor room 6": 5
+    "Corridor room 6": 18,
+    "Corridor room 7": 2
    }
   }
  },
  "Corridor room 6": {
   "blocked": [
    "north",
-   "south",
    "up",
    "down"
   ],
   "exits": {
    "east": {
-    "Corridor room 5": 5
+    "Corridor room 5": 19
+   },
+   "south": {
+    "Bag room": 1,
+    "Corridor room 5": 2
    },
    "west": {
-    "Corridor room 7": 7
+    "Corridor room 5": 1,
+    "Corridor room 7": 22
    }
   }
  },
@@ -616,27 +686,41 @@
    "down"
   ],
   "exits": {
+   "I see the light": {
+    "Corridor room 6": 2
+   },
    "east": {
-    "Corridor room 6": 7
+    "Corridor room 0": 1,
+    "Corridor room 6": 25,
+    "Platform": 1
+   },
+   "light": {
+    "Corridor room 6": 1
    },
    "south": {
-    "Corridor room 8": 112
+    "Corridor room 8": 196
    }
   }
  },
  "Corridor room 8": {
   "blocked": [
-   "south",
    "west",
    "up",
    "down"
   ],
   "exits": {
+   "I see the light": {
+    "Corridor room 7": 1
+   },
    "east": {
-    "Corridor room 9": 114
+    "Corridor room 7": 1,
+    "Corridor room 9": 197
    },
    "north": {
-    "Corridor room 7": 110
+    "Corridor room 7": 193
+   },
+   "south": {
+    "Bag room": 1
    }
   }
  },
@@ -648,11 +732,19 @@
    "down"
   ],
   "exits": {
+   "I see the light": {
+    "Corridor room 7": 3
+   },
    "east": {
-    "Corridor room 0": 114
+    "Corridor room 0": 201,
+    "Corridor room 7": 1,
+    "Platform": 1
+   },
+   "ght": {
+    "Corridor room 8": 1
    },
    "west": {
-    "Corridor room 8": 114
+    "Corridor room 8": 196
    }
   }
  },
@@ -666,13 +758,13 @@
   "exits": {
    "north": {
     "Curtain of light": 2,
-    "North-south passage": 401
+    "North-south passage": 632
    },
    "south": {
-    "Riddle room": 161
+    "Riddle room": 255
    },
    "walk through curtain": {
-    "Featureless room": 120
+    "Featureless room": 191
    },
    "walk through light": {
     "Featureless room": 1
@@ -687,16 +779,16 @@
   ],
   "exits": {
    "down": {
-    "Deep ravine": 150
+    "Deep ravine": 222
    },
    "jump": {
     "*DEATH: fall*": 1
    },
    "south": {
-    "Cave below mountain": 20
+    "Cave below mountain": 22
    },
    "west": {
-    "Waiting room": 190
+    "Waiting room": 261
    }
   }
  },
@@ -710,7 +802,10 @@
   ],
   "exits": {
    "south": {
-    "Eerie light room": 24
+    "Eerie light room": 53
+   },
+   "take matches": {
+    "*DEATH: thief*": 1
    }
   }
  },
@@ -723,14 +818,15 @@
   ],
   "exits": {
    "east": {
-    "Outer edge cavern": 13
+    "Outer edge cavern": 69,
+    "Small building": 2
    },
    "south": {
-    "Low window": 48
+    "Low window": 108
    },
    "xyzzy": {
-    "Chasm": 33,
-    "Small building": 41
+    "Chasm": 66,
+    "Small building": 69
    }
   }
  },
@@ -743,25 +839,31 @@
   "exits": {
    "east": {
     "*DEATH: grue*": 1,
-    "Round room": 1115
+    "Round room": 2124
    },
    "jump": {
     "*DEATH: fall*": 1
    },
    "kill thief with knife": {
-    "*DEATH: thief*": 1
+    "*DEATH: thief*": 3
    },
    "kill thief with sword": {
+    "*DEATH: thief*": 5
+   },
+   "push him": {
+    "*DEATH: thief*": 1
+   },
+   "push man": {
     "*DEATH: thief*": 1
    },
    "score": {
-    "*DEATH: thief*": 1
+    "*DEATH: thief*": 2
    },
    "south": {
-    "Alike maze": 103
+    "Alike maze": 143
    },
    "west": {
-    "East-west passage": 13
+    "East-west passage": 325
    }
   }
  },
@@ -775,7 +877,7 @@
   ],
   "exits": {
    "down": {
-    "Bottom of shaft": 4
+    "Bottom of shaft": 8
    }
   }
  },
@@ -785,21 +887,30 @@
    "east"
   ],
   "exits": {
-   "down": {
-    "Small crawlway": 126
+   "I see the light": {
+    "Troll room": 1
    },
-   "kill thief with sword": {
+   "down": {
+    "Small crawlway": 196
+   },
+   "kill thief with knife": {
     "*DEATH: thief*": 1
    },
+   "kill thief with sword": {
+    "*DEATH: thief*": 2
+   },
+   "score": {
+    "Outside building": 1
+   },
    "south": {
-    "Troll room": 330
+    "Troll room": 496
    },
    "up": {
-    "Dam": 160,
+    "Dam": 230,
     "Deep ravine": 1
    },
    "west": {
-    "Round room": 518
+    "Round room": 1066
    }
   }
  },
@@ -812,7 +923,7 @@
   ],
   "exits": {
    "north": {
-    "Fork in road": 84
+    "Fork in road": 116
    },
    "south": {
     "Desert": 3,
@@ -834,24 +945,24 @@
    },
    "east": {
     "*DEATH*": 1,
-    "Desert maze": 196
+    "Desert maze": 297
    },
    "north": {
-    "*DEATH*": 3,
-    "Desert maze": 203,
-    "Oasis": 2
+    "*DEATH*": 8,
+    "Desert maze": 317,
+    "Oasis": 10
    },
    "south": {
-    "Desert maze": 217,
-    "Oasis": 1
+    "Desert maze": 327,
+    "Oasis": 6
    },
    "up": {
     "Desert maze": 3
    },
    "west": {
     "*DEATH*": 8,
-    "Desert maze": 540,
-    "Oasis": 33
+    "Desert maze": 907,
+    "Oasis": 51
    }
   }
  },
@@ -859,31 +970,31 @@
   "blocked": [],
   "exits": {
    "d": {
-    "Brink of pit": 14,
-    "Different mazes": 240
+    "Brink of pit": 25,
+    "Different mazes": 466
    },
    "down": {
-    "Brink of pit": 5,
-    "Different mazes": 63
+    "Brink of pit": 6,
+    "Different mazes": 74
    },
    "e": {
-    "Brink of pit": 9,
-    "Different mazes": 216
+    "Brink of pit": 13,
+    "Different mazes": 421
    },
    "east": {
-    "Brink of pit": 4,
-    "Different mazes": 92
+    "Brink of pit": 5,
+    "Different mazes": 104
    },
    "kill thief with sword": {
     "*DEATH: thief*": 1
    },
    "n": {
-    "Brink of pit": 7,
-    "Different mazes": 230
+    "Brink of pit": 18,
+    "Different mazes": 447
    },
    "north": {
     "Brink of pit": 6,
-    "Different mazes": 108
+    "Different mazes": 119
    },
    "northeast": {
     "Different mazes": 3
@@ -895,12 +1006,12 @@
     "*DEATH: thief*": 2
    },
    "s": {
-    "Brink of pit": 14,
-    "Different mazes": 224
+    "Brink of pit": 25,
+    "Different mazes": 430
    },
    "south": {
     "Brink of pit": 2,
-    "Different mazes": 97
+    "Different mazes": 110
    },
    "southeast": {
     "Different mazes": 3
@@ -909,20 +1020,20 @@
     "Different mazes": 3
    },
    "u": {
-    "Brink of pit": 8,
-    "Different mazes": 247
+    "Brink of pit": 13,
+    "Different mazes": 483
    },
    "up": {
     "Brink of pit": 4,
-    "Different mazes": 89
+    "Different mazes": 101
    },
    "w": {
-    "Brink of pit": 14,
-    "Different mazes": 357
+    "Brink of pit": 24,
+    "Different mazes": 582
    },
    "west": {
     "Brink of pit": 4,
-    "Different mazes": 141
+    "Different mazes": 153
    }
   }
  },
@@ -939,10 +1050,10 @@
     "*DEATH: fumes*": 1
    },
    "push next": {
-    "*DEATH: thief*": 1
+    "*DEATH: thief*": 2
    },
    "south": {
-    "Bottom of shaft": 64,
+    "Bottom of shaft": 118,
     "Broken timbers": 1
    },
    "take rod": {
@@ -958,13 +1069,13 @@
   ],
   "exits": {
    "east": {
-    "Hissing room": 23
+    "Hissing room": 98
    },
    "up": {
-    "Stream grate": 13
+    "Stream grate": 25
    },
    "west": {
-    "River room": 17
+    "River room": 34
    }
   }
  },
@@ -977,10 +1088,10 @@
   ],
   "exits": {
    "north": {
-    "Ice room": 59
+    "Ice room": 77
    },
    "west": {
-    "Temple": 47
+    "Temple": 73
    }
   }
  },
@@ -998,7 +1109,7 @@
    },
    "north-east": {
     "*DEATH*": 1,
-    "Intersecting corridors": 46
+    "Intersecting corridors": 101
    },
    "northeast": {
     "*DEATH*": 3
@@ -1007,7 +1118,7 @@
     "Windy room": 1
    },
    "south": {
-    "Windy room": 24
+    "Windy room": 25
    }
   }
  },
@@ -1020,13 +1131,16 @@
   ],
   "exits": {
    "east": {
-    "Pedestal room": 29
+    "Pedestal room": 70
+   },
+   "jump": {
+    "*DEATH: fall*": 1
    },
    "wave rod": {
     "*DEATH: thief*": 1
    },
    "west": {
-    "West bank fissure": 25
+    "West bank fissure": 62
    }
   }
  },
@@ -1042,10 +1156,10 @@
     "Top of rainbow": 2
    },
    "south": {
-    "Moss room": 18
+    "Moss room": 23
    },
    "up": {
-    "Top of rainbow": 41
+    "Top of rainbow": 54
    }
   }
  },
@@ -1057,31 +1171,33 @@
   ],
   "exits": {
    "north": {
-    "East long hall": 14
+    "East long hall": 17
    },
    "south": {
-    "West long hall": 9
+    "West long hall": 11
    },
    "west": {
-    "West end vast hall": 9
+    "West end vast hall": 10
    }
   }
  },
  "East forest": {
   "blocked": [
    "north",
-   "east",
    "up",
    "down"
   ],
   "exits": {
+   "east": {
+    "Small building": 3
+   },
    "south": {
     "East forest": 1,
     "South forest": 1
    },
    "west": {
     "North forest": 1,
-    "Small building": 166,
+    "Small building": 358,
     "South forest": 1
    }
   }
@@ -1093,7 +1209,7 @@
   ],
   "exits": {
    "down": {
-    "West end vast hall": 46
+    "West end vast hall": 81
    },
    "north": {
     "West end vast hall": 5
@@ -1102,7 +1218,7 @@
     "East end vast hall": 9
    },
    "west": {
-    "West long hall": 12
+    "West long hall": 16
    }
   }
  },
@@ -1116,7 +1232,7 @@
   ],
   "exits": {
    "up": {
-    "Two pit room east": 6
+    "Two pit room east": 11
    }
   }
  },
@@ -1131,13 +1247,19 @@
     "Chasm": 1
    },
    "down": {
-    "Chasm": 11
+    "Chasm": 17
    },
    "east": {
-    "Deep canyon": 42
+    "Deep canyon": 361
+   },
+   "kill thief with sword": {
+    "*DEATH: thief*": 4
+   },
+   "look": {
+    "Chasm": 1
    },
    "west": {
-    "Cave below mountain": 9
+    "Cave below mountain": 10
    }
   }
  },
@@ -1149,7 +1271,7 @@
   ],
   "exits": {
    "east": {
-    "Riddle room": 101
+    "Riddle room": 168
    },
    "north": {
     "Echo room": 1,
@@ -1157,7 +1279,7 @@
    },
    "south": {
     "Echo room": 1,
-    "Two pit room west": 102
+    "Two pit room west": 177
    }
   }
  },
@@ -1170,13 +1292,13 @@
   ],
   "exits": {
    "north": {
-    "Dark-room": 24
+    "Dark-room": 55
    },
    "west": {
-    "Alcove": 1
+    "Alcove": 4
    },
    "woof": {
-    "Alcove": 24
+    "Alcove": 54
    }
   }
  },
@@ -1188,14 +1310,20 @@
    "north"
   ],
   "exits": {
+   "abandon every hope": {
+    "*DEATH*": 1
+   },
    "e": {
     "Windy room": 1
    },
    "east": {
-    "Windy room": 69
+    "Windy room": 125
+   },
+   "kill me": {
+    "*DEATH*": 1
    },
    "south": {
-    "Granite wall": 81
+    "Granite wall": 132
    }
   }
  },
@@ -1210,7 +1338,7 @@
   ],
   "exits": {
    "out": {
-    "Curtain of light": 106
+    "Curtain of light": 170
    }
   }
  },
@@ -1224,7 +1352,7 @@
   ],
   "exits": {
    "east": {
-    "Tall e/w canyon": 24
+    "Tall e/w canyon": 63
    }
   }
  },
@@ -1238,7 +1366,7 @@
   ],
   "exits": {
    "north": {
-    "Glass hall": 11
+    "Glass hall": 25
    }
   }
  },
@@ -1249,16 +1377,16 @@
   ],
   "exits": {
    "east": {
-    "Bag room": 35
+    "Bag room": 54
    },
    "north": {
-    "Bag room": 23
+    "Bag room": 38
    },
    "south": {
-    "Bag room": 28
+    "Bag room": 44
    },
    "west": {
-    "Bag room": 35
+    "Bag room": 53
    }
   }
  },
@@ -1272,7 +1400,7 @@
   ],
   "exits": {
    "down": {
-    "Manhole": 3
+    "Manhole": 13
    }
   }
  },
@@ -1284,13 +1412,15 @@
   ],
   "exits": {
    "east": {
-    "Bat room": 3
+    "Bat room": 13
    },
    "north": {
-    "Skeleton room": 13
+    "*DEATH: grue*": 1,
+    "Skeleton room": 74
    },
    "south": {
-    "Hissing room": 12
+    "*DEATH: grue*": 1,
+    "Hissing room": 68
    }
   }
  },
@@ -1304,9 +1434,9 @@
     "Waterfall": 1
    },
    "north": {
-    "*DEATH*": 12,
+    "*DEATH*": 31,
     "Foggy mist": 1,
-    "Waterfall": 105
+    "Waterfall": 213
    },
    "south": {
     "Waterfall": 1
@@ -1327,14 +1457,14 @@
   ],
   "exits": {
    "east": {
-    "Outside building": 154
+    "Outside building": 285
    },
    "north": {
     "Fork in road": 6,
-    "Orchard": 162
+    "Orchard": 289
    },
    "south": {
-    "Desert": 57,
+    "Desert": 60,
     "Fork in road": 5
    },
    "take gas can": {
@@ -1342,6 +1472,9 @@
    },
    "turn off lamp": {
     "Desert": 1
+   },
+   "vomit": {
+    "*DEATH*": 1
    }
   }
  },
@@ -1353,13 +1486,13 @@
   ],
   "exits": {
    "east": {
-    "Slippery room": 46
+    "Slippery room": 80
    },
    "north": {
-    "Warm walls": 81
+    "Warm walls": 152
    },
    "west": {
-    "Rumbling east/west": 81
+    "Rumbling east/west": 150
    }
   }
  },
@@ -1372,10 +1505,10 @@
   ],
   "exits": {
    "south": {
-    "Paper room": 68
+    "Paper room": 119
    },
    "west": {
-    "Anteroom": 84
+    "Anteroom": 144
    }
   }
  },
@@ -1388,10 +1521,10 @@
   ],
   "exits": {
    "north": {
-    "Carpet room": 12
+    "Carpet room": 26
    },
    "south": {
-    "Factory": 11
+    "Factory": 25
    }
   }
  },
@@ -1404,10 +1537,10 @@
   ],
   "exits": {
    "east": {
-    "Different mazes": 20
+    "Different mazes": 23
    },
    "north": {
-    "Egyptian tomb": 60
+    "Egyptian tomb": 108
    }
   }
  },
@@ -1419,16 +1552,16 @@
   ],
   "exits": {
    "east": {
-    "Aura room": 6
+    "Aura room": 57
    },
    "north": {
-    "Flashing room": 14
+    "Flashing room": 79
    },
    "wave atomizer": {
     "*DEATH*": 1
    },
    "west": {
-    "Dining room": 22
+    "Dining room": 92
    }
   }
  },
@@ -1441,10 +1574,10 @@
   ],
   "exits": {
    "north": {
-    "Padded room": 9
+    "Padded room": 18
    },
    "south": {
-    "Spiral room": 3
+    "Spiral room": 14
    }
   }
  },
@@ -1462,10 +1595,10 @@
     "Ice room": 1
    },
    "south": {
-    "Dinosaur room": 20
+    "Dinosaur room": 27
    },
    "west": {
-    "Moss room": 55
+    "Moss room": 74
    }
   }
  },
@@ -1476,13 +1609,13 @@
   ],
   "exits": {
    "east": {
-    "Large steel door": 106
+    "Large steel door": 213
    },
    "ne": {
     "Intersecting corridors": 1
    },
    "north": {
-    "Pretty room": 18
+    "Pretty room": 19
    },
    "nw": {
     "Intersecting corridors": 1
@@ -1491,13 +1624,13 @@
     "Intersecting corridors": 1
    },
    "south": {
-    "Stalactite room": 67
+    "Stalactite room": 121
    },
    "sw": {
     "Intersecting corridors": 1
    },
    "west": {
-    "Paper room": 68
+    "Paper room": 129
    }
   }
  },
@@ -1510,10 +1643,10 @@
   ],
   "exits": {
    "east": {
-    "Chasm": 118
+    "Chasm": 280
    },
    "west": {
-    "Intersecting corridors": 135
+    "Intersecting corridors": 246
    }
   }
  },
@@ -1526,10 +1659,10 @@
   ],
   "exits": {
    "down": {
-    "Under drain": 1
+    "Under drain": 3
    },
    "north": {
-    "Clay hall": 10
+    "Clay hall": 25
    }
   }
  },
@@ -1542,8 +1675,11 @@
    "down"
   ],
   "exits": {
+   "kill me": {
+    "*DEATH*": 1
+   },
    "north": {
-    "Debris room": 48
+    "Debris room": 107
    }
   }
  },
@@ -1555,11 +1691,17 @@
    "up"
   ],
   "exits": {
+   "(BETWEEN COMMANDS)": {
+    "*DEATH*": 3
+   },
    "down": {
     "*DEATH*": 2
    },
+   "jump": {
+    "*DEATH*": 1
+   },
    "north": {
-    "Riddle room": 43
+    "Riddle room": 53
    }
   }
  },
@@ -1579,7 +1721,7 @@
     "*DEATH: drowned*": 1
    },
    "south": {
-    "Waiting room": 189
+    "Waiting room": 261
    }
   }
  },
@@ -1592,10 +1734,10 @@
   ],
   "exits": {
    "east": {
-    "Under drain": 4
+    "Under drain": 12
    },
    "up": {
-    "Fire station": 1
+    "Fire station": 4
    }
   }
  },
@@ -1606,17 +1748,20 @@
    "up"
   ],
   "exits": {
+   "abandon every hope": {
+    "*DEATH*": 1
+   },
    "north": {
-    "Mine shaft": 108
+    "Mine shaft": 169
    },
    "score": {
-    "*DEATH: thief*": 2
+    "*DEATH: thief*": 3
    },
    "south": {
-    "Round room": 540
+    "Round room": 1033
    },
    "west": {
-    "Mine room": 6
+    "Mine room": 16
    }
   }
  },
@@ -1628,13 +1773,13 @@
   ],
   "exits": {
    "down": {
-    "Deep hole": 5
+    "Deep hole": 11
    },
    "east": {
-    "Mine entrance": 10
+    "Mine entrance": 13
    },
    "south": {
-    "Wide room": 4
+    "Wide room": 7
    }
   }
  },
@@ -1646,13 +1791,13 @@
   ],
   "exits": {
    "east": {
-    "Wide room": 15
+    "Wide room": 18
    },
    "north": {
-    "Coal room": 102
+    "Coal room": 162
    },
    "south": {
-    "Mine entrance": 92
+    "Mine entrance": 154
    }
   }
  },
@@ -1665,10 +1810,10 @@
   ],
   "exits": {
    "east": {
-    "Ice room": 19
+    "Ice room": 27
    },
    "south": {
-    "East end rainbow": 55
+    "East end rainbow": 71
    }
   }
  },
@@ -1682,13 +1827,17 @@
   "exits": {
    "down": {
     "*DEATH: grue*": 1,
-    "Cave below mountain": 15
+    "Cave below mountain": 17
+   },
+   "enter": {
+    "*DEATH: grue*": 1,
+    "Cave below mountain": 1
    },
    "jump": {
     "*DEATH: fall*": 1
    },
    "west": {
-    "Orchard": 8
+    "Orchard": 10
    }
   }
  },
@@ -1701,20 +1850,25 @@
   ],
   "exits": {
    "east": {
-    "Stream divide": 20
+    "Stream divide": 35
    },
    "west": {
-    "Stream grate": 33
+    "Stream grate": 59
    }
   }
  },
  "North forest": {
   "blocked": [
-   "east",
    "west",
-   "down"
+   "down",
+   "e",
+   "n",
+   "d"
   ],
   "exits": {
+   "east": {
+    "Small building": 2
+   },
    "move rug": {
     "Small building": 1
    },
@@ -1725,7 +1879,7 @@
     "South forest": 1
    },
    "south": {
-    "Outside building": 25,
+    "Outside building": 32,
     "Small building": 15,
     "South forest": 2
    },
@@ -1750,10 +1904,10 @@
   ],
   "exits": {
    "north": {
-    "Cellar": 397
+    "Cellar": 628
    },
    "south": {
-    "Curtain of light": 440
+    "Curtain of light": 702
    }
   }
  },
@@ -1766,7 +1920,7 @@
     "Desert maze": 1
    },
    "north": {
-    "Fork in road": 1
+    "Fork in road": 2
    },
    "south": {
     "Desert maze": 1
@@ -1782,11 +1936,16 @@
  "Orchard": {
   "blocked": [
    "up",
-   "down"
+   "down",
+   "n",
+   "d"
   ],
   "exits": {
+   "e": {
+    "Mountain": 17
+   },
    "east": {
-    "Mountain": 28
+    "Mountain": 34
    },
    "enter": {
     "Shed": 1
@@ -1800,10 +1959,10 @@
    },
    "south": {
     "Desert": 1,
-    "Fork in road": 141
+    "Fork in road": 243
    },
    "west": {
-    "Shed": 129
+    "Shed": 249
    }
   }
  },
@@ -1816,7 +1975,7 @@
   ],
   "exits": {
    "south": {
-    "Pedestal room": 16
+    "Pedestal room": 25
    }
   }
  },
@@ -1832,10 +1991,10 @@
     "*DEATH: fall*": 1
    },
    "south": {
-    "25 foot n/s canyon": 13
+    "25 foot n/s canyon": 69
    },
    "west": {
-    "Debris room": 86
+    "Debris room": 206
    }
   }
  },
@@ -1846,7 +2005,7 @@
   ],
   "exits": {
    "east": {
-    "Small building": 69,
+    "Small building": 124,
     "South forest": 3
    },
    "enter": {
@@ -1856,7 +2015,7 @@
     "Small building": 10
    },
    "follow stream": {
-    "Wide stream": 152
+    "Wide stream": 310
    },
    "in": {
     "Small building": 1
@@ -1865,7 +2024,7 @@
     "South forest": 1
    },
    "north": {
-    "North forest": 27,
+    "North forest": 33,
     "Outside building": 7
    },
    "open trap door": {
@@ -1874,10 +2033,10 @@
    "south": {
     "North forest": 1,
     "Outside building": 2,
-    "South forest": 32
+    "South forest": 36
    },
    "west": {
-    "Fork in road": 138,
+    "Fork in road": 265,
     "Orchard": 1
    }
   }
@@ -1891,10 +2050,10 @@
   ],
   "exits": {
    "north": {
-    "Stone all": 10
+    "Stone all": 19
    },
    "south": {
-    "Hose room": 11
+    "Hose room": 27
    }
   }
  },
@@ -1906,13 +2065,13 @@
   ],
   "exits": {
    "east": {
-    "Intersecting corridors": 67
+    "Intersecting corridors": 114
    },
    "north": {
-    "Giant room": 84
+    "Giant room": 144
    },
    "south": {
-    "Pretty room": 3
+    "Pretty room": 8
    }
   }
  },
@@ -1923,43 +2082,54 @@
   ],
   "exits": {
    "down": {
-    "Circular chamber (below the dome)": 51
+    "Circular chamber (below the dome)": 92
    },
    "north": {
-    "Out room": 17
+    "Out room": 27
    },
    "up": {
-    "Above dome": 29
+    "Above dome": 62
    },
    "west": {
-    "East bank fissure": 30
+    "East bank fissure": 75
    }
   }
  },
  "Platform": {
   "blocked": [
-   "north",
    "up"
   ],
   "exits": {
+   "I see the light": {
+    "Corridor room 9": 2
+   },
    "down": {
-    "Corridor room 0": 397,
-    "Train": 115
+    "Corridor room 0": 663,
+    "Corridor room 9": 2,
+    "Train": 183
    },
    "east": {
+    "Corridor room 0": 1,
     "Platform": 1
    },
    "fast: down / west / west / north / connect cable / south / east / east / up": {
     "*DEATH: grue*": 1
+   },
+   "north": {
+    "Bag room": 2,
+    "Platform": 4
    },
    "out": {
     "Platform": 2
    },
    "south": {
     "*DEATH: grue*": 1,
-    "Bag room": 2254
+    "Bag room": 3837,
+    "Platform": 4
    },
    "west": {
+    "Corridor room 0": 1,
+    "Corridor room 9": 1,
     "Platform": 2
    }
   }
@@ -1976,7 +2146,7 @@
     "Paper room": 19
    },
    "south": {
-    "Intersecting corridors": 3
+    "Intersecting corridors": 9
    }
   }
  },
@@ -1989,27 +2159,33 @@
   ],
   "exits": {
    "north": {
-    "Curtain of light": 141
+    "Curtain of light": 216
+   },
+   "read inscription": {
+    "*DEATH: thief*": 1
    },
    "score": {
     "*DEATH: thief*": 2
    },
    "south": {
-    "Magnificant cavern": 57
+    "Magnificant cavern": 73
    },
    "west": {
-    "Echo room": 109
+    "Echo room": 188
    }
   }
  },
  "River room": {
   "blocked": [],
   "exits": {
+   "down": {
+    "Carpet room": 1
+   },
    "east": {
-    "Dining room": 13
+    "Dining room": 22
    },
    "north": {
-    "Dining room": 1
+    "Dining room": 3
    },
    "south": {
     "Carpet room": 1
@@ -2018,7 +2194,7 @@
     "Dining room": 1
    },
    "west": {
-    "Carpet room": 14
+    "Carpet room": 30
    }
   }
  },
@@ -2032,25 +2208,25 @@
     "Temple": 1
    },
    "east": {
-    "Chasm": 207,
-    "Deep canyon": 332,
-    "Deep ravine": 167,
-    "Mine entrance": 173,
-    "Temple": 195
+    "Chasm": 395,
+    "Deep canyon": 730,
+    "Deep ravine": 371,
+    "Mine entrance": 381,
+    "Temple": 401
    },
    "north": {
-    "Chasm": 134,
-    "Deep canyon": 258,
-    "Deep ravine": 139,
-    "Mine entrance": 134,
-    "Temple": 122
+    "Chasm": 218,
+    "Deep canyon": 409,
+    "Deep ravine": 213,
+    "Mine entrance": 210,
+    "Temple": 196
    },
    "south": {
-    "Chasm": 78,
-    "Deep canyon": 206,
-    "Deep ravine": 86,
-    "Mine entrance": 100,
-    "Temple": 92
+    "Chasm": 127,
+    "Deep canyon": 312,
+    "Deep ravine": 142,
+    "Mine entrance": 155,
+    "Temple": 138
    },
    "up": {
     "Deep canyon": 1,
@@ -2059,11 +2235,11 @@
     "Temple": 1
    },
    "west": {
-    "Chasm": 149,
-    "Deep canyon": 295,
-    "Deep ravine": 136,
-    "Mine entrance": 144,
-    "Temple": 144
+    "Chasm": 309,
+    "Deep canyon": 657,
+    "Deep ravine": 321,
+    "Mine entrance": 308,
+    "Temple": 330
    }
   }
  },
@@ -2076,13 +2252,13 @@
   ],
   "exits": {
    "east": {
-    "Forked path": 86
+    "Forked path": 177
    },
    "score": {
     "*DEATH: thief*": 1
    },
    "west": {
-    "Small pit": 79
+    "Small pit": 147
    }
   }
  },
@@ -2095,10 +2271,10 @@
   ],
   "exits": {
    "east": {
-    "West bank fissure": 24
+    "West bank fissure": 58
    },
    "west": {
-    "Tall e/w canyon": 24
+    "Tall e/w canyon": 61
    }
   }
  },
@@ -2112,7 +2288,7 @@
   ],
   "exits": {
    "east": {
-    "Different mazes": 55
+    "Different mazes": 105
    }
   }
  },
@@ -2125,8 +2301,11 @@
    "down"
   ],
   "exits": {
+   "e": {
+    "Orchard": 17
+   },
    "east": {
-    "Orchard": 130
+    "Orchard": 233
    },
    "out": {
     "Orchard": 1
@@ -2136,16 +2315,18 @@
  "Skeleton room": {
   "blocked": [
    "north",
-   "east",
    "up",
    "down"
   ],
   "exits": {
+   "east": {
+    "Skeleton room": 1
+   },
    "south": {
-    "Flashing room": 13
+    "Flashing room": 74
    },
    "west": {
-    "Armory": 14
+    "Armory": 113
    }
   }
  },
@@ -2158,6 +2339,9 @@
   ],
   "exits": {
    "east": {
+    "*DEATH: lava*": 18
+   },
+   "run east": {
     "*DEATH: lava*": 2
    },
    "walk east": {
@@ -2167,7 +2351,7 @@
     "*DEATH: lava*": 1
    },
    "west": {
-    "Forked path": 40
+    "Forked path": 55
    }
   }
  },
@@ -2176,16 +2360,34 @@
    "up"
   ],
   "exits": {
+   "abandon every hope": {
+    "*DEATH*": 2
+   },
+   "commit suicide": {
+    "*DEATH*": 1
+   },
+   "cough": {
+    "South forest": 1
+   },
    "down": {
-    "Cellar": 143,
+    "Cellar": 256,
     "North forest": 1,
     "South forest": 1
    },
+   "ears": {
+    "East forest": 1
+   },
    "east": {
-    "East forest": 167,
-    "Small building": 1
+    "East forest": 361,
+    "Small building": 13
+   },
+   "exist": {
+    "Outside building": 1
    },
    "exit flimble": {
+    "Outside building": 1
+   },
+   "exits": {
     "Outside building": 1
    },
    "inventory": {
@@ -2195,8 +2397,14 @@
     "North forest": 1,
     "South forest": 1
    },
+   "leaves": {
+    "Outside building": 1
+   },
+   "mouth": {
+    "South forest": 1
+   },
    "north": {
-    "North forest": 17,
+    "North forest": 18,
     "Small building": 52
    },
    "open trap door": {
@@ -2204,6 +2412,12 @@
     "South forest": 1
    },
    "out": {
+    "Outside building": 3
+   },
+   "return": {
+    "Outside building": 1
+   },
+   "rotten": {
     "Outside building": 1
    },
    "south": {
@@ -2216,11 +2430,17 @@
    "take lantern": {
     "North forest": 1
    },
+   "wart": {
+    "Outside building": 1
+   },
    "west": {
     "North forest": 1,
-    "Outside building": 178,
+    "Outside building": 360,
     "Small building": 1,
     "South forest": 1
+   },
+   "wet": {
+    "Outside building": 1
    },
    "why me lord?": {
     "South forest": 1
@@ -2237,7 +2457,7 @@
   ],
   "exits": {
    "west": {
-    "Warm walls": 79
+    "Warm walls": 149
    }
   }
  },
@@ -2249,13 +2469,13 @@
   ],
   "exits": {
    "east": {
-    "West end vast hall": 92
+    "West end vast hall": 136
    },
    "up": {
-    "Deep ravine": 69
+    "Deep ravine": 92
    },
    "west": {
-    "Above dome": 125
+    "Above dome": 217
    }
   }
  },
@@ -2267,16 +2487,16 @@
   ],
   "exits": {
    "east": {
-    "Rumbling east/west": 87
+    "Rumbling east/west": 178
    },
    "north": {
-    "25 foot n/s canyon": 87
+    "25 foot n/s canyon": 158
    },
    "score": {
     "*DEATH: thief*": 1
    },
    "south": {
-    "Underground reservoir": 9
+    "Underground reservoir": 12
    }
   }
  },
@@ -2289,7 +2509,7 @@
    "east": {
     "East forest": 1,
     "Outside building": 1,
-    "Small building": 1
+    "Small building": 3
    },
    "move rug": {
     "Outside building": 1,
@@ -2297,7 +2517,7 @@
    },
    "north": {
     "North forest": 2,
-    "Outside building": 31,
+    "Outside building": 35,
     "Small building": 48,
     "South forest": 3
    },
@@ -2337,10 +2557,10 @@
   ],
   "exits": {
    "down": {
-    "Fire station": 1
+    "Fire station": 9
    },
    "north": {
-    "Hose room": 1
+    "Hose room": 4
    },
    "slide down pole": {
     "Fire station": 1
@@ -2363,7 +2583,7 @@
     "Splendid chamber": 1
    },
    "west": {
-    "Windy room": 83
+    "Windy room": 135
    }
   }
  },
@@ -2376,13 +2596,13 @@
   ],
   "exits": {
    "down": {
-    "Sedimentary rock": 57
+    "Sedimentary rock": 107
    },
    "ne": {
     "Stalactite room": 1
    },
    "north": {
-    "Intersecting corridors": 8
+    "Intersecting corridors": 12
    },
    "nw": {
     "Stalactite room": 1
@@ -2404,10 +2624,10 @@
   ],
   "exits": {
    "east": {
-    "Carpet room": 9
+    "Carpet room": 17
    },
    "south": {
-    "Padded room": 12
+    "Padded room": 28
    }
   }
  },
@@ -2419,13 +2639,13 @@
   ],
   "exits": {
    "north": {
-    "Foggy mist": 122
+    "Foggy mist": 254
    },
    "south": {
-    "Wide stream": 19
+    "Wide stream": 34
    },
    "west": {
-    "Narrows": 30
+    "Narrows": 56
    }
   }
  },
@@ -2438,11 +2658,11 @@
   ],
   "exits": {
    "down": {
-    "Dining room": 19,
+    "Dining room": 42,
     "Stream grate": 5
    },
    "east": {
-    "Narrows": 26
+    "Narrows": 41
    }
   }
  },
@@ -2456,7 +2676,7 @@
   ],
   "exits": {
    "north": {
-    "Desert maze": 46
+    "Desert maze": 81
    }
   }
  },
@@ -2467,16 +2687,16 @@
   ],
   "exits": {
    "down": {
-    "Alcove": 1
+    "Alcove": 3
    },
    "east": {
-    "Secret canyon": 24
+    "Secret canyon": 58
    },
    "north": {
-    "Alcove": 24
+    "Alcove": 57
    },
    "west": {
-    "End of canyon": 24
+    "End of canyon": 64
    }
   }
  },
@@ -2487,17 +2707,26 @@
    "down"
   ],
   "exits": {
+   "abandon every hope": {
+    "*DEATH*": 1
+   },
    "east": {
-    "Dinosaur room": 84
+    "Dinosaur room": 122
+   },
+   "kill me": {
+    "*DEATH*": 1
+   },
+   "kill thief with knife": {
+    "*DEATH: thief*": 1
    },
    "kill thief with sword": {
     "*DEATH: thief*": 1
    },
    "north": {
-    "Round room": 513
+    "Round room": 1003
    },
    "west": {
-    "Altar": 22
+    "Altar": 38
    }
   }
  },
@@ -2510,10 +2739,10 @@
   ],
   "exits": {
    "east": {
-    "East end rainbow": 9
+    "East end rainbow": 11
    },
    "west": {
-    "West end rainbow": 32
+    "West end rainbow": 43
    }
   }
  },
@@ -2526,10 +2755,10 @@
   ],
   "exits": {
    "down": {
-    "Egyptian tomb": 13
+    "Egyptian tomb": 22
    },
    "east": {
-    "Anteroom": 66
+    "Anteroom": 116
    }
   }
  },
@@ -2543,11 +2772,11 @@
   ],
   "exits": {
    "out": {
-    "Platform": 113,
+    "Platform": 179,
     "Train": 4
    },
    "south": {
-    "Platform": 2
+    "Platform": 4
    }
   }
  },
@@ -2556,18 +2785,21 @@
    "down"
   ],
   "exits": {
+   "abandon every hope": {
+    "*DEATH*": 1
+   },
    "east": {
-    "Cave below mountain": 49,
+    "Cave below mountain": 72,
     "Troll room": 1
    },
    "fie": {
     "Deep ravine": 1
    },
    "north": {
-    "Deep ravine": 389
+    "Deep ravine": 634
    },
    "south": {
-    "Chasm": 174,
+    "Chasm": 288,
     "Troll room": 2
    },
    "up": {
@@ -2575,7 +2807,7 @@
    },
    "west": {
     "*DEATH: troll*": 1,
-    "Cellar": 423,
+    "Cellar": 678,
     "Troll room": 2
    }
   }
@@ -2586,17 +2818,20 @@
    "up"
   ],
   "exits": {
+   "dive": {
+    "*DEATH: fall*": 1
+   },
    "down": {
-    "East pit": 11
+    "East pit": 22
    },
    "east": {
     "Circular chamber": 12
    },
    "south": {
-    "Echo room": 103
+    "Echo room": 168
    },
    "west": {
-    "Two pit room west": 8
+    "Two pit room west": 9
    }
   }
  },
@@ -2608,10 +2843,10 @@
   ],
   "exits": {
    "down": {
-    "West pit": 90
+    "West pit": 146
    },
    "east": {
-    "Two pit room east": 102
+    "Two pit room east": 172
    },
    "jump": {
     "*DEATH: fall*": 1
@@ -2620,7 +2855,7 @@
     "*DEATH: thief*": 1
    },
    "west": {
-    "Circular chamber": 14
+    "Circular chamber": 19
    }
   }
  },
@@ -2632,11 +2867,14 @@
    "down"
   ],
   "exits": {
+   "open drain": {
+    "*DEATH: thief*": 1
+   },
    "up": {
-    "Library": 3
+    "Library": 9
    },
    "west": {
-    "Manhole": 2
+    "Manhole": 4
    }
   }
  },
@@ -2650,7 +2888,7 @@
   ],
   "exits": {
    "north": {
-    "Small pit": 94
+    "Small pit": 166
    }
   }
  },
@@ -2663,10 +2901,10 @@
   ],
   "exits": {
    "east": {
-    "Dam": 188
+    "Dam": 259
    },
    "north": {
-    "Maintenance room": 190
+    "Maintenance room": 262
    }
   }
  },
@@ -2678,13 +2916,13 @@
   ],
   "exits": {
    "east": {
-    "Small chamber": 80
+    "Small chamber": 150
    },
    "north": {
-    "Breath-taking view": 43
+    "Breath-taking view": 57
    },
    "south": {
-    "Forked path": 82
+    "Forked path": 151
    }
   }
  },
@@ -2694,8 +2932,11 @@
    "west"
   ],
   "exits": {
+   "north": {
+    "Small pit": 19
+   },
    "turn on lamp": {
-    "Underground reservoir": 87
+    "Underground reservoir": 156
    }
   }
  },
@@ -2708,10 +2949,13 @@
   ],
   "exits": {
    "east": {
-    "East bank fissure": 25
+    "East bank fissure": 59
+   },
+   "jump": {
+    "*DEATH: fall*": 1
    },
    "west": {
-    "Secret canyon": 24
+    "Secret canyon": 61
    }
   }
  },
@@ -2724,10 +2968,10 @@
   ],
   "exits": {
    "north": {
-    "Round room": 29
+    "Round room": 39
    },
    "up": {
-    "*DEATH*": 2
+    "*DEATH*": 3
    }
   }
  },
@@ -2738,16 +2982,16 @@
   ],
   "exits": {
    "east": {
-    "East end vast hall": 17
+    "East end vast hall": 23
    },
    "north": {
     "West long hall": 8
    },
    "south": {
-    "East long hall": 47
+    "East long hall": 81
    },
    "west": {
-    "Small crawlway": 94
+    "Small crawlway": 138
    }
   }
  },
@@ -2759,13 +3003,13 @@
   ],
   "exits": {
    "east": {
-    "East long hall": 11
+    "East long hall": 13
    },
    "north": {
     "East end vast hall": 6
    },
    "south": {
-    "West end vast hall": 12
+    "West end vast hall": 16
    }
   }
  },
@@ -2779,7 +3023,7 @@
   ],
   "exits": {
    "up": {
-    "Two pit room west": 91
+    "Two pit room west": 145
    }
   }
  },
@@ -2792,10 +3036,10 @@
   ],
   "exits": {
    "north": {
-    "Mine room": 14
+    "Mine room": 17
    },
    "west": {
-    "Mine shaft": 4
+    "Mine shaft": 6
    }
   }
  },
@@ -2808,10 +3052,10 @@
   ],
   "exits": {
    "north": {
-    "Stream divide": 151
+    "Stream divide": 309
    },
    "south": {
-    "Outside building": 19
+    "Outside building": 34
    }
   }
  },
@@ -2829,13 +3073,13 @@
     "Draft-up": 1
    },
    "north": {
-    "Draft-up": 81
+    "Draft-up": 138
    },
    "w": {
     "Egyptian tomb": 1
    },
    "west": {
-    "Egyptian tomb": 79
+    "Egyptian tomb": 131
    }
   }
  }
