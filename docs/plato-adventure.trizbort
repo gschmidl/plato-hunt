@@ -293,7 +293,7 @@
 			<dock index="0" id="25" port="s" />
 			<dock index="1" id="29" port="n" />
 		</line>
-		<line id="152" flow="oneWay" startText="down" midText="trap door">
+		<line id="152" flow="twoWay" startText="down" endText="up" midText="trap door">
 			<dock index="0" id="25" port="se" />
 			<dock index="1" id="51" port="nw" />
 		</line>

@@ -1,6 +1,6 @@
 # PLATO Adventure: condensed play log
 
-Made from the full log (1,359,277 lines, 98,952 commands). Each text appears once per room; ×n = how often it came, L = line of its first occurrence in the full log.
+Made from the full log (1,384,586 lines, 101,069 commands). Each text appears once per room; ×n = how often it came, L = line of its first occurrence in the full log.
 
 A command the game doesn't understand gets one of these replies at random: Huh? / I'm still confused. / I'm sure you can come up with something better. / Pardon me? / Please, I have a limited vocabulary. / Sorry, but I don't understand. / That's silly. / You must be kidding. Such commands are only listed by name.
 
@@ -20,7 +20,7 @@ You are in a north/south canyon about 25 feet across. The floor is covered by a 
 
 - `down`: You can't go that way! (×2, L125828)
 - `east`: You can't go that way! (×2, L125729)
-- `north`: -> Outer edge cavern (×206, L54021)
+- `north`: -> Outer edge cavern (×208, L54021)
 - `south`: -> Small pit (×18, L56005)
 - `up`: You can't go that way! (×3, L125795)
 - `west`: You can't go that way! (×2, L125762)
@@ -60,17 +60,19 @@ You are at the periphery of a large dome, which forms the ceiling of another roo
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×11, L295566)
-- He doesn't look friendly! (×11, L295566)
+- There is a sinister looking individual leaning against the wall nearby. (×13, L295566)
+- He doesn't look friendly! (×13, L295566)
 - Your lamp is getting dim. (×4, L630290)
 - Your lamp is getting dimmer. (×2, L630386)
 - There is a small brick made of clay here. (×2, L776072)
 - Your lamp is quite dim. (L1230687)
+- Your candle is growing shorter. (L1374539)
+- Your candle is very short! (L1375187)
 
 **Moves:**
 
-- `down`: -> Pedestal room (×162, L534260) / You can't go that way! (×3, L82997)
-- `east`: -> Small crawlway (×111, L8333) / ea (L775455) / -> West end vast hall (L775756) / You can't go that way! east -> West end vast hall (L776035)
+- `down`: -> Pedestal room (×171, L534260) / You can't go that way! (×3, L82997)
+- `east`: -> Small crawlway (×116, L8333) / ea (L775455) / -> West end vast hall (L775756) / You can't go that way! east -> West end vast hall (L776035)
 - `north`: You can't go that way! (L82898)
 - `south`: You can't go that way! (L82931)
 - `up`: You can't go that way! (L357373) / -> Deep ravine (L776166)
@@ -79,13 +81,14 @@ You are at the periphery of a large dome, which forms the ceiling of another roo
 **Commands with a real reply:**
 
 - `(between commands)`: You are at the periphery of a large dome, which forms the ceiling of another room below. Protecting you from a precipitous drop is a wooden railing which circles the dome. (L775243) / You are in a small crawlway going east to west. There is a spiral staircase going up in the north end of the room. (L776161)
+- `[lab]`: You are damaged 40%. (You will heal one point for each turn.) Press NEXT (L1367525) / You have no damage. Press NEXT (L1371871)
 - `fasten rope to railing`: You don't have the coil or rope! (L476822)
 - `fasten sword`: You can't tie a do smlist(tn1) (L776125)
 - `fie`: Press SHIFT/HELP to quit this game, NEXT to continue fie (L357389)
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (L1230703)
 - `hit thief with brick`: at thief I'm still confused. (L776011)
 - `i see the light`: Good for you! (L1084762)
-- `inventory`: (inventory page) (×2, L775224) / or (L775224)
+- `inventory`: (inventory page) (×9, L775224) / or (L775224)
 - `jump`: Darn, you broke your neck when you hit the bottom. What a shame. jump You have died! Please press NEXT (L83063)
 - `light candle`: You don't have the candle! (L1026046)
 - `light rope`: Turn on a coil or rope? (L775269)
@@ -94,20 +97,21 @@ You are at the periphery of a large dome, which forms the ceiling of another roo
 - `out`: Which way? (L454916)
 - `score`: You have a score of 52 points (in 64 turns). This ranks you as a Novice Adventurer. (L8300)
 - `take`: But there is nothing to take! (L1333628)
+- `take rope`: But there is nothing to take! (×2, L1371942) / But there is nothing to take! The thief strikes at your wrist, and suddenly your grip is slipperly with blood. (L1367519)
 - `tie brick`: You can't tie a do smlist(tn1) (L775274) / You don't have the brick! (L776110)
 - `tie knife`: You can't tie a do smlist(tn1) (L776153)
 - `tie lamp`: You can't tie a do smlist(tn1) (L776105)
 - `tie rope`: You don't have the coil or rope! (×2, L476812) / The rope is now firmly tied to the railing and drops to within 10 feet of the floor below. (L776148)
 - `tie rope around railing`: You don't have the coil or rope! (L476817)
-- `tie rope to railing`: The rope is now firmly tied to the railing and drops to within 10 feet of the floor below. (×87, L534255) / You don't have the coil or rope! (L476807)
+- `tie rope to railing`: The rope is now firmly tied to the railing and drops to within 10 feet of the floor below. (×91, L534255) / You don't have the coil or rope! (×2, L476807)
 - `tie sword`: You can't tie a do smlist(tn1) (L776100)
 - `turn on lamp`: Your gas lamp is already lit! (L1230708)
 - `untie brick`: You can't untie a brick (L776120)
-- `untie rope`: The rope isn't tied to anything! (L476843) / The rope is untied. (L776144)
+- `untie rope`: The rope is untied. (×4, L776144) / The rope isn't tied to anything! (L476843)
 - `untie sword`: You can't untie a large sword (L776115)
 - `wave rod`: Waving the rusty rod does nothing. (×3, L172784)
 
-**Not understood or no reply:** attach rope to railing, attach sword, break wall, climb, climb dome ×2, climb down, climb down rope, climb over railing ×2, climb railing ×3, close door, crawl, cross, dig dirt ×3, dig hole, dig with shovel ×4, dig ×4, enter, enter dome, enter railing, exorcise, exorcise ghost, exorcise the unknown implementors, in, knock, knock on door, lie, listen, lower rope, move railing, ne, north-east, north-west, northeast, northwest, nw, open door, open railing, play violin, plover, pray, pray to the unknown implementors, push button, push lever, push wall, put rope in brick, put rope on brick, read between the lines, read sign, read wall, read writing, ring bell, rub mirror, se, set fire, shovel debris ×3, shovel dirt ×3, shovel mud ×3, shovel refuse ×3, shovel rocks ×3, shovel sand ×3, shovel ×3, sit, slide, slide down railing, slide down rope, south-east, south-west, spray atomizer ×3, squeeze, sw, swim, take bodies, the unknown implementors are godlike, throw rope over railing, tie brick to rope, tie cup to rope, tie rope around brick, tie rope to brick, touch wall, unknown implementors, unlock door with keys, use rope, use shovel ×3, woof
+**Not understood or no reply:** attach rope to railing, attach sword, break wall, climb, climb dome ×2, climb down, climb down rope, climb over railing ×2, climb railing ×3, close door, crawl, cross, dig dirt ×3, dig hole, dig with shovel ×4, dig ×4, enter, enter dome, enter railing, exorcise, exorcise ghost, exorcise the unknown implementors, in, knock, knock on door, lie, listen, lower rope, move railing, ne, north-east, north-west, northeast, northwest, nw, open door, open railing, play violin, plover, pray, pray to the unknown implementors, push button, push lever, push wall, put rope in brick, put rope on brick, read between the lines, read sign, read wall, read writing, ring bell, rub mirror, se, set fire, shovel debris ×3, shovel dirt ×3, shovel mud ×3, shovel refuse ×3, shovel rocks ×3, shovel sand ×3, shovel ×3, sit, slide, slide down railing, slide down rope, south-east, south-west, spray atomizer ×3, squeeze, sw, swim, take bodies, take coil ×2, the unknown implementors are godlike, throw rope over railing, tie brick to rope, tie cup to rope, tie rope around brick, tie rope to brick, touch wall, unknown implementors, unlock door with keys, use rope, use shovel ×3, woof
 
 ## Alcove
 
@@ -123,77 +127,77 @@ You are in an alcove. A small passage seems to widen after a short distance and 
 - There is a ring of skeleton keys. (×41, L547323)
 - There is a wrench here. (×10, L536712)
 - There is a candle here. (×4, L640377)
+- There is a small gas can sitting here. (×4, L763893)
 - Your lamp is getting dim. (×4, L927174)
 - There is an enormous diamond (perfectly cut) here. (×3, L536712)
 - There is a masterpiece by a neglected genius here. (×3, L536712)
+- There is a large shovel here. (×3, L704645)
+- There is a rusty rod laying here with a star on it. (×3, L704645)
+- There is a bible laying here. (×3, L704645)
 - There is an ivory torch here. (×3, L1204157)
 - There is a Stradivarius here. (×3, L1204157)
 - There is a small brick made of clay here. (×2, L763893)
-- There is a small gas can sitting here. (×2, L763893)
 - Your lamp is getting dimmer. (×2, L1124883)
 - There is a small tin cup sitting here. (×2, L1261299)
-- There is a large shovel here. (L704645)
 - There is a bottle of water here. (L704645)
-- There is a rusty rod laying here with a star on it. (L704645)
-- There is a bible laying here. (L704645)
 
 **Moves:**
 
 - `down`: You can't go that way! (L536527)
-- `east`: -> Eerie light room (×58, L536663) / You are carrying too much to squeeze through. (×8, L536427) / -> (in the dark) (L935985)
+- `east`: -> Eerie light room (×60, L536663) / You are carrying too much to squeeze through. (×8, L536427) / -> (in the dark) (L935985)
 - `north`: You can't go that way! (L536419)
 - `south`: You can't go that way! (L536423)
-- `up`: -> Tall e/w canyon (×57, L536435) / -> (in the dark) (L927424)
+- `up`: -> Tall e/w canyon (×58, L536435) / -> (in the dark) (L927424)
 - `west`: You can't go that way! (×2, L536431)
 - `woof`: -> Eerie light room (L536877)
 
 **Commands with a real reply:**
 
-- `(between commands)`: You are in an alcove. A small passage seems to widen after a short distance and go up. An extremely tight tunnel leads east. It looks like a very tight squeeze. An eerie light can be seen at the other end. (×49, L547232) / You are in an alcove. A small passage seems to widen after a short distance and go up. An extremely tight tunnel leads east. It looks like a very tight squeeze. An eerie light can be seen at the other end. getting dimmer. (×2, L1124917)
+- `(between commands)`: You are in an alcove. A small passage seems to widen after a short distance and go up. An extremely tight tunnel leads east. It looks like a very tight squeeze. An eerie light can be seen at the other end. (×51, L547232) / You are in an alcove. A small passage seems to widen after a short distance and go up. An extremely tight tunnel leads east. It looks like a very tight squeeze. An eerie light can be seen at the other end. getting dimmer. (×2, L1124917)
 - `drop atomizer`: There is an atomizer on the ground here. (×47, L536651)
 - `drop bell`: There is a small brass bell here. (×47, L547254)
-- `drop bible`: There is a bible laying here. (×54, L536611)
+- `drop bible`: There is a bible laying here. (×56, L536611)
 - `drop boots`: A pair of boots are laying here. (L784726)
 - `drop bottle`: There is a bottle of water here. (L704600)
 - `drop brick`: There is a small brick made of clay here. (×5, L536627)
 - `drop candle`: There is a candle here. (×8, L640308)
 - `drop cup`: There is a small tin cup sitting here. (×51, L536643)
 - `drop diamond`: There is an enormous diamond (perfectly cut) here. (L536607)
-- `drop gas can`: There is a small gas can sitting here. (×52, L547262)
+- `drop gas can`: There is a small gas can sitting here. (×54, L547262)
 - `drop keys`: There is a ring of skeleton keys. (×41, L547246)
 - `drop knife`: There is a small pocket knife laying here. (×53, L536659)
 - `drop map`: There is a faint map. (×50, L547250)
 - `drop painting`: There is a masterpiece by a neglected genius here. (L536603)
-- `drop rod`: There is a rusty rod laying here with a star on it. (×54, L536615)
-- `drop shovel`: There is a large shovel here. (×2, L704580)
+- `drop rod`: There is a rusty rod laying here with a star on it. (×56, L536615)
+- `drop shovel`: There is a large shovel here. (×4, L704580)
 - `drop sphere`: There is a shiny crystal sphere here. (×4, L1204052)
 - `drop statue`: There is a beautiful statue here. (×4, L1204056)
 - `drop sword`: There is a large sword here. (×53, L536619)
 - `drop torch`: There is an ivory torch here. (×4, L1204036)
 - `drop violin`: There is a Stradivarius here. (×4, L1204040)
 - `drop wrench`: There is a wrench here. (×51, L536635)
-- `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×15, L939433) / The gas can is empty. (×10, L979394)
+- `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×15, L939433) / The gas can is empty. (×12, L979394)
 - `i see the light`: Good for you! (L1089447)
-- `inventory`: (inventory page) (×55, L547213) / or (×6, L927189) / tor (×3, L794063) / nto (L969182) / inv (L1068566) / r (L1140339) / ntor (L1256972)
+- `inventory`: (inventory page) (×57, L547213) / or (×6, L927189) / tor (×3, L794063) / nto (L969182) / inv (L1068566) / r (L1140339) / ntor (L1256972)
 - `light candle`: You don't have the candle! (L1028515)
 - `out`: Which way? (L1261334)
 - `read bible`: The bible in written in an unfamiliar language. (L1002926)
 - `take`: But there is nothing to take! (L1333809)
 - `take atomizer`: Taken! (×42, L547427) / There is a small pocket knife laying here. There is a small brick made of clay here. Taken! (L536972) / A pair of boots are laying here. Taken! (L784891) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a small brass bell here. There is a wrench here. And more! Taken! (L1356781)
 - `take bell`: There is a wrench here. There is a small gas can sitting here. There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. And more! Taken! (×40, L547382) / There is a candle here. There is a wrench here. There is a small gas can sitting here. There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. And more! Taken! (L640426) / There is a large shovel here. There is a bottle of water here. There is a rusty rod laying here with a star on it. There is a bible laying here. Taken! (L704663) / There is a wrench here. There is a small brick made of clay here. There is a small gas can sitting here. There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. And more! Taken! (L784838) / There is a wrench here. There is a large shovel here. There is a small brick made of clay here. There is a small gas can sitting here. There is a small tin cup sitting here. And more! Taken! (L794252) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a wrench here. There is a small gas can sitting here. And more! Taken! (L1247535) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a candle here. There is a wrench here. And more! Taken! (L1257103)
-- `take bible`: There is an atomizer on the ground here. Taken! (×42, L547422) / Taken! (×5, L763957) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a wrench here. There is a small tin cup sitting here. And more! Taken! (×2, L1247565) / There is a small pocket knife laying here. There is a large sword here. There is a wrench here. There is a small brick made of clay here. There is a small tin cup sitting here. And more! Taken! (L536928) / There is a large shovel here. There is a bottle of water here. There is a rusty rod laying here with a star on it. Taken! (L704671) / There is an atomizer on the ground here. A pair of boots are laying here. Taken! (L784885)
+- `take bible`: There is an atomizer on the ground here. Taken! (×42, L547422) / Taken! (×6, L763957) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a wrench here. There is a small tin cup sitting here. And more! Taken! (×2, L1247565) / There is a small pocket knife laying here. There is a large sword here. There is a wrench here. There is a small brick made of clay here. There is a small tin cup sitting here. And more! Taken! (L536928) / There is a large shovel here. There is a bottle of water here. There is a rusty rod laying here with a star on it. Taken! (L704671) / There is an atomizer on the ground here. A pair of boots are laying here. Taken! (L784885)
 - `take boots`: Taken! (L784896)
 - `take brick`: There is a small gas can sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. Taken! (×2, L763939) / There is a small gas can sitting here. There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. There is an atomizer on the ground here. And more! Taken! (L784851) / There is a small gas can sitting here. There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. There is an atomizer on the ground here. Taken! (L794282)
 - `take candle`: There is a wrench here. There is a shiny crystal sphere here. There is a beautiful statue here. There is a small gas can sitting here. There is a small tin cup sitting here. And more! Taken! (×3, L1204227) / There is a small brick made of clay here. There is a small gas can sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. Taken! (×2, L763931) / There is a wrench here. There is a small gas can sitting here. There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. And more! Taken! (L640436) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a wrench here. There is a small gas can sitting here. And more! Taken! (L1257113)
 - `take cup`: There is a rusty rod laying here with a star on it. There is a bible laying here. There is an atomizer on the ground here. Taken! (×42, L547409) / There is a rusty rod laying here with a star on it. There is a bible laying here. Taken! (×3, L1204271) / There is a small pocket knife laying here. There is a small brick made of clay here. There is an atomizer on the ground here. Taken! (L536965) / There is a rusty rod laying here with a star on it. There is a bible laying here. There is an atomizer on the ground here. A pair of boots are laying here. Taken! (L784870)
 - `take diamond`: There is a small pocket knife laying here. There is a large sword here. There is a wrench here. There is a masterpiece by a neglected genius here. There is a small brick made of clay here. And more! Taken! (L536908)
-- `take gas can`: There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. There is an atomizer on the ground here. Taken! (×42, L547401) / There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. Taken! (×3, L1204264) / There is a rusty rod laying here with a star on it. There is a bible laying here. Taken! (×2, L763946) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a wrench here. There is a small tin cup sitting here. And more! Taken! (×2, L1247545) / There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. There is an atomizer on the ground here. A pair of boots are laying here. Taken! (L784861)
+- `take gas can`: There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. There is an atomizer on the ground here. Taken! (×42, L547401) / There is a rusty rod laying here with a star on it. There is a bible laying here. Taken! (×3, L763946) / There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. Taken! (×3, L1204264) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a wrench here. There is a small tin cup sitting here. And more! Taken! (×2, L1247545) / There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. There is an atomizer on the ground here. A pair of boots are laying here. Taken! (L784861)
 - `take keys`: There is a faint map. There is a small brass bell here. There is a wrench here. There is a small gas can sitting here. There is a small tin cup sitting here. And more! Taken! (×39, L547362) / There is a faint map. There is a small brass bell here. There is a wrench here. There is a small brick made of clay here. There is a small gas can sitting here. And more! Taken! (L784818) / There is a faint map. There is a small brass bell here. There is a wrench here. There is a large shovel here. There is a small brick made of clay here. And more! Taken! (L794232)
 - `take knife`: There is a large sword here. There is a ring of skeleton keys. There is a faint map. There is a small brass bell here. There is a wrench here. And more! Taken! (×41, L547342) / There is a large sword here. There is a faint map. There is an ivory torch here. There is a Stradivarius here. There is a candle here. And more! Taken! (×3, L1204177) / There is a large sword here. There is a candle here. There is a small brick made of clay here. There is a small gas can sitting here. There is a rusty rod laying here with a star on it. And more! Taken! (×2, L763912) / There is a small brick made of clay here. Taken! (L536978) / There is a large sword here. There is a faint map. There is a small brass bell here. There is a candle here. There is a wrench here. And more! Taken! (L640396) / There is a large sword here. There is a faint map. There is a small brass bell here. There is a wrench here. There is a small gas can sitting here. And more! Taken! (L1003141)
 - `take map`: There is a small brass bell here. There is a wrench here. There is a small gas can sitting here. There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. And more! Taken! (×40, L547372) / There is an ivory torch here. There is a Stradivarius here. There is a candle here. There is a wrench here. There is a shiny crystal sphere here. And more! Taken! (×3, L1204197) / There is a small brass bell here. There is a candle here. There is a wrench here. There is a small gas can sitting here. There is a small tin cup sitting here. And more! Taken! (L640416) / There is a small brass bell here. There is a wrench here. There is a small brick made of clay here. There is a small gas can sitting here. There is a small tin cup sitting here. And more! Taken! (L784828) / There is a small brass bell here. There is a wrench here. There is a large shovel here. There is a small brick made of clay here. There is a small gas can sitting here. And more! Taken! (L794242)
 - `take painting`: There is a small pocket knife laying here. There is a large sword here. There is a wrench here. There is a small brick made of clay here. There is a small tin cup sitting here. And more! Taken! (L536918)
-- `take rod`: There is a bible laying here. There is an atomizer on the ground here. Taken! (×42, L547416) / There is a bible laying here. Taken! (×5, L763952) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a wrench here. There is a small tin cup sitting here. And more! Taken! (×2, L1247555) / There is a small pocket knife laying here. There is a large sword here. There is a wrench here. There is a small brick made of clay here. There is a small tin cup sitting here. And more! Taken! (L536938) / There is a bottle of water here. Taken! (L704684) / There is a bible laying here. There is an atomizer on the ground here. A pair of boots are laying here. Taken! (L784878) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a small brass bell here. There is a wrench here. And more! Taken! (L1356771)
-- `take shovel`: There is a bottle of water here. There is a rusty rod laying here with a star on it. Taken! (L704678) / There is a small brick made of clay here. There is a small gas can sitting here. There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. And more! Taken! (L794272)
+- `take rod`: There is a bible laying here. There is an atomizer on the ground here. Taken! (×42, L547416) / There is a bible laying here. Taken! (×6, L763952) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a wrench here. There is a small tin cup sitting here. And more! Taken! (×2, L1247555) / There is a small pocket knife laying here. There is a large sword here. There is a wrench here. There is a small brick made of clay here. There is a small tin cup sitting here. And more! Taken! (L536938) / There is a bottle of water here. Taken! (L704684) / There is a bible laying here. There is an atomizer on the ground here. A pair of boots are laying here. Taken! (L784878) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a small brass bell here. There is a wrench here. And more! Taken! (L1356771)
+- `take shovel`: There is a bottle of water here. There is a rusty rod laying here with a star on it. Taken! (L704678) / There is a small brick made of clay here. There is a small gas can sitting here. There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. And more! Taken! (L794272) / There is a small gas can sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. Taken! (L1368020)
 - `take sphere`: There is a beautiful statue here. There is a small gas can sitting here. There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. Taken! (×3, L1204247)
 - `take statue`: There is a small gas can sitting here. There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. Taken! (×3, L1204256)
 - `take sword`: There is a ring of skeleton keys. There is a faint map. There is a small brass bell here. There is a wrench here. There is a small gas can sitting here. And more! Taken! (×39, L547352) / There is a faint map. There is an ivory torch here. There is a Stradivarius here. There is a candle here. There is a wrench here. And more! Taken! (×3, L1204187) / There is a candle here. There is a small brick made of clay here. There is a small gas can sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. Taken! (×2, L763922) / There is a small pocket knife laying here. There is a wrench here. There is a small brick made of clay here. There is a small tin cup sitting here. There is an atomizer on the ground here. Taken! (L536948) / There is a faint map. There is a small brass bell here. There is a candle here. There is a wrench here. There is a small gas can sitting here. And more! Taken! (L640406) / There is a ring of skeleton keys. There is a faint map. There is a small brass bell here. There is a wrench here. There is a small brick made of clay here. And more! Taken! (L784808) / There is a ring of skeleton keys. There is a faint map. There is a small brass bell here. There is a wrench here. There is a large shovel here. And more! Taken! (L794222) / There is a faint map. There is a small brass bell here. There is a wrench here. There is a small gas can sitting here. There is a small tin cup sitting here. And more! Taken! (L1003151)
@@ -212,9 +216,9 @@ You are in a series of twisty tiny passages that all look alike. (L15070)
 
 **Also seen in its text:**
 
-- There is a ring of skeleton keys. (×191, L15235)
-- There is a sinister looking individual leaning against the wall nearby. (×150, L15697)
-- He doesn't look friendly! (×150, L15697)
+- There is a ring of skeleton keys. (×193, L15235)
+- There is a sinister looking individual leaning against the wall nearby. (×151, L15697)
+- He doesn't look friendly! (×151, L15697)
 - There is a small pocket knife laying here. (×94, L272999)
 - There is a burned out lantern here. (×94, L272999)
 - There is a candle here. (×92, L272999)
@@ -228,22 +232,23 @@ You are in a series of twisty tiny passages that all look alike. (L15070)
 
 **Moves:**
 
-- `d`: -> Alike maze (×350, L540432) / -> Deep canyon (×17, L549956) / Alike maze You are in a series of twisty tiny passages that all look alike. d -------------------- screen erased -------------------- (L782358)
+- `d`: -> Alike maze (×356, L540432) / -> Deep canyon (×17, L549956) / Alike maze You are in a series of twisty tiny passages that all look alike. d -------------------- screen erased -------------------- (L782358)
 - `down`: -> Alike maze (×50, L276889) / There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×6, L54682) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! (×5, L267422) / There is a ring of skeleton keys. (×4, L54484) / -> Deep canyon (×2, L278467) / There is a small pocket knife laying here. (L263277) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. (L266498) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (L270722) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is almost out! (L275078) / -> (in the dark) (L275144) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is quite dim. (L283471)
-- `e`: -> Alike maze (×402, L508560) / -> Deep canyon (×13, L583060)
+- `e`: -> Alike maze (×408, L508560) / -> Deep canyon (×13, L583060)
 - `east`: -> Alike maze (×56, L276830) / -> Deep canyon (×11, L16358) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! (×9, L268676) / There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×5, L16061) / There is a ring of skeleton keys. (×2, L15433) / There is a small pocket knife laying here. (L262914) / There is a small pocket knife laying here. Your lamp is getting dimmer. (L263706)
-- `n`: -> Alike maze (×352, L508549) / -> Deep canyon (×13, L509054)
+- `n`: -> Alike maze (×357, L508549) / -> Deep canyon (×14, L509054)
 - `north`: -> Alike maze (×61, L276664) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! (×16, L266630) / -> Deep canyon (×13, L97077) / There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×3, L18935) / There is a ring of skeleton keys. (L15103) / There is a small pocket knife laying here. Your lamp is quite dim. (L263937) / There is a small pocket knife laying here. There is a ring of skeleton keys. (L265805) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. (L266069) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is almost out! (L283504) / Since you have no light, itis very hard to distinguish what is in the area. (L283702)
-- `s`: -> Alike maze (×403, L508582) / -> Deep canyon (×15, L559236)
+- `s`: -> Alike maze (×409, L508582) / -> Deep canyon (×16, L559236)
 - `south`: -> Alike maze (×162, L276721) / There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×6, L15962) / -> Deep canyon (×6, L23027) / There is a ring of skeleton keys. (×4, L18506) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! (×3, L269171) / There is a small pocket knife laying here. (×2, L262551) / There is a small pocket knife laying here. There is a ring of skeleton keys. (L265838) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is almost out! (L283537)
-- `u`: -> Alike maze (×374, L508571) / -> Deep canyon (×20, L541821)
+- `u`: -> Alike maze (×380, L508571) / -> Deep canyon (×20, L541821)
 - `up`: -> Alike maze (×57, L276901) / -> Deep canyon (×8, L20684) / There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×7, L19463) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! (×3, L268346) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is getting dimmer. (×2, L274682) / There is a ring of skeleton keys. (L96780) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (L273824) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is quite dim. (L274847)
-- `w`: -> Alike maze (×393, L508593) / -> Deep canyon (×14, L572784)
+- `w`: -> Alike maze (×399, L508593) / -> Deep canyon (×14, L572784)
 - `west`: -> Alike maze (×60, L276865) / -> Deep canyon (×8, L15202) / There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×7, L19661) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! (×6, L267257) / There is a ring of skeleton keys. There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (L54715) / There is a small pocket knife laying here. Your lamp is quite dim. (L263871) / -> (in the dark) (L264168) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is getting dimmer. (L283273)
 
 **Commands with a real reply:**
 
 - `[data]`: (inventory page) (×2, L15763)
+- `[lab]`: You have no damage. Press NEXT (L1362493)
 - `drop brick`: There is a small brick made of clay here. The thief, being as descrete as possible, takes everything of value you have and leaves. There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (L266564) / There is a small brick made of clay here. (L276782)
 - `drop candle`: There is a candle here. (×2, L265970)
 - `drop gas can`: There is a small gas can sitting here. (L276842)
@@ -255,7 +260,7 @@ You are in a series of twisty tiny passages that all look alike. (L15070)
 - `inventory`: (inventory page) (L262418)
 - `out`: Which way? (L505596)
 - `take`: But there is nothing to take! (L1331089)
-- `take keys`: Taken! (×82, L15830) / But there is nothing to take! (L15301) / But there is nothing to take! The thief, being as descrete as possible, takes everything of value you have and leaves. (L15730)
+- `take keys`: Taken! (×84, L15830) / But there is nothing to take! (L15301) / But there is nothing to take! The thief, being as descrete as possible, takes everything of value you have and leaves. (L15730)
 - `xyzzy`: Nothing happens. (×2, L223806) / There is a ring of skeleton keys. Nothing happens. (L224004)
 
 **Not understood or no reply:** climb, crawl, cross, dig, echo, enter, exorcise, exorcise the unknown implementors, in, knock, listen, look up, ne, north-east, north-west, northeast, northwest, nw, plover, plugh, pray, se, search, slide, south-east, south-west, squeeze, sw, swim
@@ -273,7 +278,7 @@ You are standing in front of an altar. There is an ancient book sitting on the a
 **Moves:**
 
 - `down`: You can't go that way! (×7, L99156)
-- `east`: -> Temple (×33, L14971)
+- `east`: -> Temple (×35, L14971)
 - `north`: You can't go that way! (×5, L99288)
 - `south`: You can't go that way! (×5, L99321)
 - `up`: You can't go that way! (×5, L99387)
@@ -349,9 +354,9 @@ There are bones of many animals here but all are partially buried in the dirt. T
 - `down`: You can't go that way! (L616158)
 - `east`: You can't go that way! With a lightning throw right to the heart, the thief finishes you off. You have died! Please press NEXT (L581159)
 - `north`: You can't go that way! (L581127)
-- `south`: -> Clay hall (×24, L581131)
+- `south`: -> Clay hall (×25, L581131)
 - `up`: You can't go that way! (L616154)
-- `west`: -> Brick hall (×31, L616130)
+- `west`: -> Brick hall (×32, L616130)
 
 **Commands with a real reply:**
 
@@ -363,7 +368,7 @@ There are bones of many animals here but all are partially buried in the dirt. T
 - `out`: Which way? (L1262788)
 - `read bible`: The bible in written in an unfamiliar language. (L796143)
 - `take`: But there is nothing to take! (L1335069)
-- `take nest`: Taken! (×16, L616126)
+- `take nest`: Taken! (×17, L616126)
 - `turn on lamp`: Your lamp is out of gas! (L706481)
 - `wave rod`: Waving the rusty rod does nothing. (L796155)
 - `xyzzy`: Nothing happens. (L796168)
@@ -376,8 +381,8 @@ You are in an anteroom leading to a large passage to the east. A small passage g
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×12, L42894)
-- He doesn't look friendly! (×12, L42894)
+- There is a sinister looking individual leaning against the wall nearby. (×13, L42894)
+- He doesn't look friendly! (×13, L42894)
 - Your lamp is getting dim. (L43489)
 - Your lamp is getting dimmer. (L43753)
 - There is a ruby lying here. (L292192)
@@ -387,14 +392,15 @@ You are in an anteroom leading to a large passage to the east. A small passage g
 **Moves:**
 
 - `down`: You can't go that way! (L104731)
-- `east`: -> Giant room (×118, L42927) / -> (in the dark) (L537489)
+- `east`: -> Giant room (×120, L42927) / -> (in the dark) (L537489)
 - `north`: You can't go that way! (L104500)
 - `south`: You can't go that way! (L104533)
 - `up`: You can't go that way! (L104698)
-- `west`: -> Top steep incline (×139, L43522)
+- `west`: -> Top steep incline (×141, L43522)
 
 **Commands with a real reply:**
 
+- `[lab]`: You have no damage. Press NEXT (L1381222)
 - `drop shovel`: There is a large shovel here. Huh? (L152183)
 - `fie`: Press SHIFT/HELP to quit this game, NEXT to continue fie (L104764)
 - `fill lamp`: You don't have a gas can. (×2, L496948)
@@ -424,7 +430,7 @@ There are rusted items in the walls all around the room. Heavy lead objects lie 
 **Moves:**
 
 - `down`: You can't go that way! (L580649)
-- `east`: -> Skeleton room (×113, L580605)
+- `east`: -> Skeleton room (×115, L580605)
 - `north`: You can't go that way! (L580597)
 - `south`: You can't go that way! (L580601)
 - `up`: You can't go that way! (L580645)
@@ -451,7 +457,7 @@ There are rusted items in the walls all around the room. Heavy lead objects lie 
 - `read boots`: You can't read a pair of boots! (L580906)
 - `take`: But there is nothing to take! (L1334826)
 - `take all`: All taken. (L580894)
-- `take boots`: Taken! (×27, L615823)
+- `take boots`: Taken! (×29, L615823)
 - `take brick`: But there is nothing to take! (L795090)
 - `take gunpowder`: Taken! (L795042)
 - `take items`: But there is nothing to take! (L795082)
@@ -498,11 +504,11 @@ This is a large room. All the walls but the north are made of solid granite. A n
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×208, L39137)
-- He doesn't look friendly! (×208, L39137)
+- There is a sinister looking individual leaning against the wall nearby. (×214, L39137)
+- He doesn't look friendly! (×214, L39137)
 - Your candle is out! (×48, L625812)
-- Your lamp is getting dim. (×25, L370748)
-- Your lamp is getting dimmer. (×23, L121983)
+- Your lamp is getting dim. (×28, L370748)
+- Your lamp is getting dimmer. (×26, L121983)
 - Your candle is growing shorter. (×14, L625554)
 - Your lamp is quite dim. (×10, L122049)
 - Your lamp is almost out! (×7, L122247)
@@ -515,7 +521,7 @@ This is a large room. All the walls but the north are made of solid granite. A n
 
 - `down`: You can't go that way! (×2, L10480) / -> Corridor room 0 (L790038)
 - `east`: You can't go that way! (L363898)
-- `north`: -> Platform (×4019, L10612) / You can't go that way! (×2, L779577) / north (×2, L1077585) / You can't go that way! north You can't go that way! (L522382) / rt (L779596) / no (L790030) / n [typed, not yet sent] n (L846488)
+- `north`: -> Platform (×4099, L10612) / You can't go that way! (×2, L779577) / north (×2, L1077585) / You can't go that way! north You can't go that way! (L522382) / rt (L779596) / no (L790030) / n [typed, not yet sent] n (L846488)
 - `south`: -> Bag room (×2, L522388) / You can't go that way! (L363894)
 - `up`: You can't go that way! (×2, L10447)
 - `west`: You can't go that way! (×3, L10414)
@@ -523,6 +529,7 @@ This is a large room. All the walls but the north are made of solid granite. A n
 **Commands with a real reply:**
 
 - `(between commands)`: You can't go that way! (L790038) / [typed, not yet sent] n (L846493) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious I see the light You can barely hear a faint noise in the distance. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from I see the light Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 9 You are in an east-west corridor with no obvious You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of You need to go down first, then you can go east or You need to go down first, then you can go east or You can't go that way! This is a large room. All the walls but the north are made of solid granite. A number of discared bags, which crumble at your touch, are scattered about on the floor. It would seem that your only exit is a newly created passage to the north. You can't go that way! You can't go that way! (L1076408)
+- `[lab]`: You have no damage. Press NEXT (×6, L1363423)
 - `fie`: Press SHIFT/HELP to quit this game, NEXT to continue fie (L169466)
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×3, L374460) / Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. A quick thrust pinks your left arm, and blood starts to trickle down. (L740994)
 - `i see the light`: Good for you! (L1074441)
@@ -575,8 +582,8 @@ You are in a small square room which is at the bottom of a long shaft. Passages 
 
 - `down`: You can't go that way! (×2, L110841)
 - `east`: You can't go that way! (×2, L110742)
-- `north`: -> Dingy box room (×126, L8928)
-- `south`: -> Broken timbers (×131, L9324)
+- `north`: -> Dingy box room (×128, L8928)
+- `south`: -> Broken timbers (×133, L9324)
 - `up`: You can't go that way! (×6, L9291)
 - `west`: You can't go that way! (×2, L110775)
 
@@ -608,7 +615,7 @@ You are on the edge of a breath-taking view. Far below you in an active volcano,
 - `down`: You can't go that way! (×3, L130730)
 - `east`: You can't go that way! (×3, L128237)
 - `north`: You can't go that way! (×3, L128138)
-- `south`: -> Warm walls (×54, L56203)
+- `south`: -> Warm walls (×56, L56203)
 - `up`: You can't go that way! (×3, L128303)
 - `west`: You can't go that way! (×3, L128270)
 
@@ -629,7 +636,7 @@ You are on the edge of a breath-taking view. Far below you in an active volcano,
 - `take`: But there is nothing to take! (L1337511)
 - `take bell`: There is a beautiful crown of gold here. There is a bible laying here. Taken! (L915178)
 - `take bible`: There is a beautiful crown of gold here. Taken! (L915184)
-- `take crown`: Taken! (×36, L56170)
+- `take crown`: Taken! (×38, L56170)
 - `wave bell`: Waving the bell does nothing. (L915132)
 - `wave candle`: Waving the candle does nothing. (L915157)
 - `wave rod`: You don't have the rusty rod! (L1023856)
@@ -650,11 +657,11 @@ You are in a hallway of brick which runs east to west. (L581094)
 **Moves:**
 
 - `down`: You can't go that way! (×2, L616108)
-- `east`: -> Animal room (×28, L581113)
+- `east`: -> Animal room (×29, L581113)
 - `north`: You can't go that way! (L581105)
 - `south`: You can't go that way! (L581109)
 - `up`: You can't go that way! (L616104)
-- `west`: -> Carpet room (×32, L616082)
+- `west`: -> Carpet room (×33, L616082)
 
 **Commands with a real reply:**
 
@@ -685,7 +692,7 @@ You are on the brink of a thirty foot pit with a massive orange column down one 
 
 **Moves:**
 
-- `down`: -> Splendid chamber (×121, L52373)
+- `down`: -> Splendid chamber (×123, L52373)
 - `e`: -> Different mazes (×5, L480175)
 - `east`: -> Different mazes (×6, L209285)
 - `north`: -> Different mazes (×6, L211430)
@@ -734,10 +741,10 @@ You are in a long and narrow passage, which is cluttered with broken timbers. A 
 
 - `down`: You can't go that way! (L250089)
 - `east`: You can't go that way! (×3, L8862)
-- `north`: -> Bottom of shaft (×133, L8895)
+- `north`: -> Bottom of shaft (×135, L8895)
 - `south`: You can't go that way! (×4, L138978) / -> Broken timbers (L516979) / Bottom of shaft You are in a small square room which is at the bottom of a long shaft. Passages lead north and south from here. -------------------- screen erased -------------------- (L516979)
 - `up`: You can't go that way! (L250056)
-- `west`: -> Coal room (×138, L9357) / An error has occurred in your lesson. To help correct the error, please give any information you think might be helpful. Your comments, along with computer-generated information about the error, will be sent to the lesson author. westct gas NEXT for new line SHIFT-NEXT when done HELP available (L91730)
+- `west`: -> Coal room (×140, L9357) / An error has occurred in your lesson. To help correct the error, please give any information you think might be helpful. Your comments, along with computer-generated information about the error, will be sent to the lesson author. westct gas NEXT for new line SHIFT-NEXT when done HELP available (L91730)
 
 **Commands with a real reply:**
 
@@ -765,8 +772,8 @@ You are in a room with carpeting on all of the walls. There are exits in all fou
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×5, L674607)
-- He doesn't look friendly! (×5, L674607)
+- There is a sinister looking individual leaning against the wall nearby. (×6, L674607)
+- He doesn't look friendly! (×6, L674607)
 - There is a small gas can sitting here. (×4, L713024)
 - Your lamp is quite dim. (L706413)
 - Your lamp is getting dimmer. (L797042)
@@ -775,14 +782,15 @@ You are in a room with carpeting on all of the walls. There are exits in all fou
 **Moves:**
 
 - `down`: You can't go that way! (L615961)
-- `east`: -> Brick hall (×30, L581094)
-- `north`: -> River room (×24, L581049)
-- `south`: -> Glass hall (×26, L581072)
+- `east`: -> Brick hall (×31, L581094)
+- `north`: -> River room (×26, L581049)
+- `south`: -> Glass hall (×27, L581072)
 - `up`: You can't go that way! (L615957)
-- `west`: -> Stone all (×27, L615902)
+- `west`: -> Stone all (×29, L615902)
 
 **Commands with a real reply:**
 
+- `[lab]`: You have no damage. Press NEXT (L1369282)
 - `fill lamp`: You don't have a gas can. You dodge as the thief comes in low. (L706428) / The gas can is empty. (L797154)
 - `i see the light`: Good for you! (L1104185)
 - `light candle`: You don't have the candle! (L1044381)
@@ -811,16 +819,17 @@ You are in a cave strewn with the bones of many previous unlucky visitors. The p
 **Moves:**
 
 - `down`: You can't go that way! (×2, L240022) / You can't go that way! The stilletto flashes faster than you can follow, and blood wells from your leg. (L86448)
-- `east`: -> East-west passage (×71, L9654)
+- `east`: -> East-west passage (×73, L9654)
 - `north`: -> Dam (×22, L7145)
 - `put card in case`: -> Outside building (L1296583)
 - `south`: You can't go that way! (×5, L86250)
 - `up`: You can't go that way! (×4, L145355) / You can't go that way! You dodge as the thief comes in low. (L86415)
-- `west`: -> Troll room (×22, L10018)
+- `west`: -> Troll room (×23, L10018)
 
 **Commands with a real reply:**
 
 - `(between commands)`: Cave below mountain You are in a cave strewn with the bones of many previous unlucky visitors. The path forks off to the north and east. And there is a low passage heading west with scratches near the opening. (L1219314)
+- `[lab]`: You have no damage. Press NEXT (L1373421)
 - `abandon every hope`: You have died! Please press NEXT (L1223362)
 - `fie`: Press SHIFT/HELP to quit this game, NEXT to continue fie (L145454)
 - `i see the light`: Good for you! (L1079559)
@@ -844,29 +853,31 @@ You are in the wine cellar below the house. There is a open trap door in the cei
 
 **Also seen in its text:**
 
-- You are in what looks like a wine cellar below some building. (×524, L70141)
-- There is a closed trap door in the ceiling, and it looks as though it locks from above. (×524, L70141)
-- There are exits south and east. (×524, L70141)
+- You are in what looks like a wine cellar below some building. (×554, L70141)
+- There is a closed trap door in the ceiling, and it looks as though it locks from above. (×554, L70141)
+- There are exits south and east. (×554, L70141)
+- There is a open trap door in the ceiling, and it is just barely in reach! (×15, L1369730)
 - Your lamp is getting dimmer. (×12, L241210)
 - Your lamp is getting dim. (×6, L496831)
+- Your candle is quite short. (×4, L764566)
 - Your lamp is quite dim. (×3, L241375)
 - Your lamp is almost out! (×2, L44050)
 - Your candle is out! (×2, L626348)
 - Your candle is growing shorter. (L642364)
-- Your candle is quite short. (L764566)
 
 **Moves:**
 
 - `down`: You can't go that way! (×2, L241309)
-- `east`: -> Troll room (×850, L544) / -> (in the dark) (×2, L122938)
+- `east`: -> Troll room (×872, L544) / -> (in the dark) (×2, L122938)
 - `north`: You can't go that way! (×6, L44083)
 - `score`: -> Troll room (L1469)
-- `south`: -> North-south passage (×692, L10150) / -> (in the dark) (×2, L241870)
+- `south`: -> North-south passage (×710, L10150) / -> (in the dark) (×2, L241870)
 - `up`: You can't go that way! (×6, L144893)
 - `west`: You can't go that way! (×4, L241243)
 
 **Commands with a real reply:**
 
+- `[data]`: No. Name Group Score Turns 1 demo7 demo 1000 848 2 demo6 demo 785 1207 3 demo9 demo 765 662 4 prs ames 661 454 5 robr inetb 571 661 6 demo1 demo 481 1110 7 demo3 demo 457 894 8 demo4 demo 204 215 9 tabsterlasvegas gamer 150 294 10 meadors cerl 149 180 11 sumakh balan algebra 148 341 12 jbdyer arizona 130 95 13 barry smith gondolin 125 207 14 shaffer gondolin 123 262 15 barry klingons 104 291 16 chelsea whitmore ineta 95 105 17 nancy cerl 94 47 18 frigge progeny 90 103 19 bruce carter iu 84 118 20 roger durrant hotmail 83 84 Press NEXT SHIFT/HELP to delete your record (L1375947)
 - `abandon every hope`: You have died! Please press NEXT (L1223594)
 - `drop brick`: There is a small brick made of clay here. (L514504)
 - `drop candle`: There is a candle here. (L514541)
@@ -881,8 +892,9 @@ You are in the wine cellar below the house. There is a open trap door in the cei
 - `i see the light`: Good for you! (L1079526)
 - `jump`: You can't reach the opening. (×16, L144992) / There is a burned out lantern here. You can't reach the opening. (L145223)
 - `kill me`: Ok, if that's what you want. You have died! Please press NEXT (L1018424)
-- `light candle`: The candle is lit. (×3, L624913)
+- `light candle`: The candle is lit. (×4, L624913) / The candle is lit. -> Cellar (×2, L1374490)
 - `light lantern`: Turn on a burned-out lantern? (L296678)
+- `light matches`: Done. -> Cellar (×2, L1374476) / Done. (L1372264)
 - `look in sphere`: The message reads: Westinghouse Sealed Beam Headlight (×2, L300624)
 - `move barrel`: Move what? (L442060)
 - `open barrel`: Open what? (L442064)
@@ -895,11 +907,11 @@ You are in the wine cellar below the house. There is a open trap door in the cei
 - `take`: But there is nothing to take! (L1330353)
 - `take knife`: There is a burned out lantern here. Taken! (L513991)
 - `take lamp`: There is a small pocket knife laying here. There is a burned out lantern here. Taken! (L513985) / There is a small pocket knife laying here. There is a large sword here. There is a burned out lantern here. Taken! (L514223)
-- `take lantern`: Taken! (×10, L145058) / There is a small pocket knife laying here. There is a large gas lamp. Taken! (L513955)
+- `take lantern`: Taken! (×11, L145058) / There is a small pocket knife laying here. There is a large gas lamp. Taken! (L513955)
 - `take sphere`: Taken! (L428179)
 - `throw brick`: You don't have the brick! (L514557)
 - `throw sword`: You don't have the large sword! (L514218)
-- `turn off candle`: Your candle is now ! (×3, L624926)
+- `turn off candle`: Your candle is now ! (×5, L624926)
 - `turn off lamp`: Your gas lamp is now ! (×3, L624917)
 - `turn on candle`: You don't have the matches! (L296716)
 - `turn on lamp`: Done. (×3, L624922) / Your gas lamp is already lit! (×2, L979171)
@@ -915,30 +927,30 @@ You are on the west edge of a great chasm. Below is the sound of running water. 
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×84, L97473)
-- He doesn't look friendly! (×84, L97473)
+- There is a sinister looking individual leaning against the wall nearby. (×87, L97473)
+- He doesn't look friendly! (×87, L97473)
 - Your lamp is getting dim. (×15, L622006)
 - Your lamp is getting dimmer. (×14, L241144)
-- Your lamp is quite dim. (×5, L43951)
+- Your lamp is quite dim. (×6, L43951)
+- Your lamp is almost out! (×3, L818480)
 - Your candle is out! (×2, L626406)
 - Your candle is very short! (×2, L771490)
-- Your lamp is almost out! (×2, L818480)
 - Your candle is growing shorter. (L642393)
 
 **Moves:**
 
 - `down`: You can't go that way! (×3, L87141)
 - `east`: You can't go that way! (×7, L87009)
-- `north`: -> Troll room (×298, L9753) / rt (L790920)
-- `south`: -> Round room (×1069, L14244)
+- `north`: -> Troll room (×303, L9753) / rt (L790920)
+- `south`: -> Round room (×1092, L14244)
 - `up`: You can't go that way! (×6, L86811)
-- `west`: -> Large steel door (×315, L16457) / -> Cellar (L790928)
+- `west`: -> Large steel door (×319, L16457) / -> Cellar (L790928)
 
 **Commands with a real reply:**
 
 - `(between commands)`: You are in a room with passages leading in all directions. There are large scratches in the walls. (L790924) / You have no damage. You are on the west edge of a great chasm. Below is the sound of running water. The opposite side of the chasm is not visible. There are pathways leading north, south and west. (L1302225)
 - `[data]`: (inventory page) (L54186)
-- `[lab]`: You have no damage. Press NEXT (L1302158)
+- `[lab]`: You have no damage. Press NEXT (×2, L1302158) / You are damaged 47%. (You will heal one point for each turn.) Press NEXT (L1377125) / You are damaged 27%. (You will heal one point for each turn.) Press NEXT (L1377452)
 - `fill can`: Fill a gas can? (L137427)
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (L346263) / You don't have a gas can. (L492555) / You don't have a gas can. With a lightning throw right to the heart, the thief finishes you off. You have died! Please press NEXT (L897477)
 - `i see the light`: Good for you! (L1079691)
@@ -1026,10 +1038,11 @@ You are in a small circular chamber with a exit to the south and a hole in the c
 
 - There is a sinister looking individual leaning against the wall nearby. (×8, L657332)
 - He doesn't look friendly! (×8, L657332)
+- Your candle is growing shorter. (×2, L1092091)
 - Your lamp is getting dimmer. (L706063)
-- Your candle is growing shorter. (L1092091)
 - Your candle is quite short. (L1092134)
 - Your lamp is getting dim. (L1300385)
+- Your candle is out! (L1375231)
 
 **Moves:**
 
@@ -1037,7 +1050,7 @@ You are in a small circular chamber with a exit to the south and a hole in the c
 - `east`: You can't go that way! (×3, L1029322) / You can't go that way! The thief bows formally, raises his stilletto, and with a wry grin ends your life. You have died! Please press NEXT (×2, L764916)
 - `north`: You can't go that way! (L534563)
 - `out`: -> Pedestal room (L1261578)
-- `south`: -> "L" shaped room (×105, L534567)
+- `south`: -> "L" shaped room (×109, L534567) / -> (in the dark) (L1375244)
 - `up`: -> Pedestal room (×3, L534636)
 - `west`: You can't go that way! (×12, L772080)
 
@@ -1068,8 +1081,8 @@ You are in a hallway of clay running north to south. (L616162)
 
 - `down`: You can't go that way! (L616219)
 - `east`: You can't go that way! (L616207)
-- `north`: -> Animal room (×28, L581143)
-- `south`: -> Library (×20, L616172) / -> (in the dark) (L706497)
+- `north`: -> Animal room (×29, L581143)
+- `south`: -> Library (×21, L616172) / -> (in the dark) (L706497)
 - `up`: You can't go that way! (L616215)
 - `west`: You can't go that way! (L616211)
 
@@ -1098,9 +1111,9 @@ You are in a small plain room which smells strongly of coal gas. There are passa
 **Moves:**
 
 - `down`: You can't go that way! (L249990)
-- `east`: -> Broken timbers (×139, L8829)
+- `east`: -> Broken timbers (×141, L8829)
 - `north`: You can't go that way! (×3, L110973)
-- `south`: -> Mine shaft (×158, L9390)
+- `south`: -> Mine shaft (×161, L9390)
 - `up`: You can't go that way! (L249957)
 - `west`: You can't go that way! (×3, L166633) / You can't go that way! With a lightning throw right to the heart, the thief finishes you off. west You have died! Please press NEXT (L111138)
 
@@ -1118,7 +1131,7 @@ You are in a small plain room which smells strongly of coal gas. There are passa
 - `read bible`: You don't have the bible! (L1072768)
 - `take`: But there is nothing to take! (L1330804)
 - `take brick`: Taken! (×2, L764459)
-- `take diamond`: Taken! (×35, L8796)
+- `take diamond`: Taken! (×36, L8796)
 - `take gas can`: There is no gas can here. (L350434)
 - `wave rod`: Waving the rusty rod does nothing. (L492278)
 
@@ -1187,14 +1200,14 @@ You are in a east-west corridor with long metal bars lying parallel along the co
 
 - `ast`: -> Corridor room 1 (×9, L846685)
 - `down`: You can't go that way! (L333851)
-- `east`: -> Corridor room 1 (×230, L29300) / -> Corridor room 2 (L1134270)
+- `east`: -> Corridor room 1 (×234, L29300) / -> Corridor room 2 (L1134270)
 - `north`: You can't go that way! (×3, L798576)
 - `p`: -> Platform (×13, L773913)
 - `south`: You can't go that way! (×3, L798576) / -> Bag room (L1075860) / You need to go down first, then you can go east or west. up You can't go that way! -> Bag room (L1077023)
 - `st`: -> Corridor room 1 (×2, L831475)
 - `t`: -> Corridor room 1 (×2, L1067354) / > I wes -> Corridor room 9 (L1076867)
-- `up`: -> Platform (×469, L10777) / You can hear a faint rumbling in the distance. u -> Platform (L1263809)
-- `west`: -> Corridor room 9 (×204, L36784) / The sound in increating in intensity. -> Corridor room 9 (L333851) / es (L1133712) / -> Corridor room 8 (L1133712) / Corridor room 9 You are in an east-west corridor with no obvious features. > n -------------------- screen erased -------------------- (L1133712)
+- `up`: -> Platform (×477, L10777) / You can hear a faint rumbling in the distance. u -> Platform (L1263809)
+- `west`: -> Corridor room 9 (×206, L36784) / The sound in increating in intensity. -> Corridor room 9 (L333851) / es (L1133712) / -> Corridor room 8 (L1133712) / Corridor room 9 You are in an east-west corridor with no obvious features. > n -------------------- screen erased -------------------- (L1133712)
 
 **Commands with a real reply:**
 
@@ -1216,7 +1229,7 @@ You are in a east-west corridor with long metal bars lying parallel along the co
 - `south-east`: You must be kidding. s You can hear a faint rumbling in the distance. outh-w (L1267734)
 - `sw`: Pardon me? You can barely hear a faint noise in the distance. (L1263809)
 - `take`: Taken! (L1338038) / But there is nothing to take! (L1338223)
-- `take bar`: Taken! (×36, L47255)
+- `take bar`: Taken! (×38, L47255)
 - `take brick`: Taken! (×3, L12230)
 - `take cup`: There is no tin cup here. push stop b You can barely hear a faint noise in the distance. (×2, L40818)
 - `take keys`: There is no skeleton keys here. (L25931)
@@ -1247,13 +1260,13 @@ You are in an east-west corridor with no obvious features. The bars can still be
 
 - `ast`: -> Corridor room 2 (×6, L846685)
 - `down`: You can't go that way! (L366504)
-- `east`: -> Corridor room 2 (×231, L34350) / ea (L830936) / a (L1075245)
+- `east`: -> Corridor room 2 (×235, L34350) / ea (L830936) / a (L1075245)
 - `est`: -> Corridor room 0 (×6, L830936)
 - `i see the light`: Good for you! (L1075245) / -> Corridor room 2 (L1075245)
 - `north`: You can't go that way! (L366504) / -> Corridor room 3 (L830936) / Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. > n north -------------------- screen erased -------------------- (L830936)
 - `south`: You can't go that way! (L366504)
 - `up`: You can't go that way! You can barely hear a faint noise in the distance. (L366504)
-- `west`: -> Corridor room 0 (×64, L29333)
+- `west`: -> Corridor room 0 (×66, L29333)
 
 **Commands with a real reply:**
 
@@ -1294,11 +1307,11 @@ You are in a room which curves from the west to the north. There is a large door
 - `east`: You can't go that way! (L369565)
 - `est`: -> Corridor room 1 (L880628)
 - `light`: -> Corridor room 3 (L1075048)
-- `north`: -> Corridor room 3 (×58, L39287) / I see the light Good for you! > I see the l nort -> Corridor room 3 (L1075245)
+- `north`: -> Corridor room 3 (×60, L39287) / I see the light Good for you! > I see the l nort -> Corridor room 3 (L1075245)
 - `orth`: -> Corridor room 3 (L854228)
-- `south`: -> Elevator (×171, L37139) / A subway train just ran over you. What a shame. You have died! Please press NEXT (L34416) / You can hear a loud rumbling in the distance. (L35144) / You can't go that way! The sound in increating in intensity. (L36512) / You can't go that way! You can hear an increasing rumbling in the distance. (L36644) / You can't go that way! (L36695)
+- `south`: -> Elevator (×173, L37139) / A subway train just ran over you. What a shame. You have died! Please press NEXT (L34416) / You can hear a loud rumbling in the distance. (L35144) / You can't go that way! The sound in increating in intensity. (L36512) / You can't go that way! You can hear an increasing rumbling in the distance. (L36644) / You can't go that way! (L36695)
 - `up`: You can't go that way! (L369565)
-- `west`: -> Corridor room 1 (×64, L36531)
+- `west`: -> Corridor room 1 (×66, L36531)
 
 **Commands with a real reply:**
 
@@ -1310,7 +1323,7 @@ You are in a room which curves from the west to the north. There is a large door
 - `on`: There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet by 8 feet. (L1134270)
 - `open door`: You can hear a loud rumbling in the distance. r The door won't budge. (L36521)
 - `out`: Which way? (L1264776)
-- `push button`: There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet by 8 feet. (×162, L39365) / Click. You can barely hear a faint noise in the distance. (×2, L36456) / utton There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet by 8 feet. (×2, L933792) / You can hear an ear shattering rumbling behind you. (L34383) / You can hear a faint rumbling in the distance. (L35111) / Click. (L36737) / There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet by 8 feet. You can barely hear a faint noise in the distance. (L37094)
+- `push button`: There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet by 8 feet. (×164, L39365) / Click. You can barely hear a faint noise in the distance. (×2, L36456) / utton There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet by 8 feet. (×2, L933792) / You can hear an ear shattering rumbling behind you. (L34383) / You can hear a faint rumbling in the distance. (L35111) / Click. (L36737) / There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet by 8 feet. You can barely hear a faint noise in the distance. (L37094)
 - `read sign`: If I were you, I would do something very soon. (L35177) / The sound in increating in intensity. (L35953)
 - `south-east`: Pardon me? s You can hear a faint rumbling in the distance. outh-we (L1268832)
 - `sw`: You can barely hear a faint noise in the distance. Pardon me? (L1264776)
@@ -1340,10 +1353,10 @@ You are in a north-south corridor. You cannot see anything worth mentioning. (L3
 
 - `down`: You can't go that way! (L370814)
 - `east`: You can't go that way! (L370247)
-- `north`: -> Corridor room 4 (×52, L39349) / the light > I see the ligh Good for you! -> Corridor room 4 (L1075048) / Good for you! (L1075245) / You can hear a faint rumbling in the distance. h -> Corridor room 4 (L1142766)
+- `north`: -> Corridor room 4 (×54, L39349) / the light > I see the ligh Good for you! -> Corridor room 4 (L1075048) / Good for you! (L1075245) / You can hear a faint rumbling in the distance. h -> Corridor room 4 (L1142766)
 - `orth`: -> Corridor room 4 (×2, L760108)
 - `outh`: -> Corridor room 2 (L1339293)
-- `south`: -> Corridor room 2 (×59, L39365)
+- `south`: -> Corridor room 2 (×61, L39365)
 - `up`: You can't go that way! (L370814)
 - `west`: -> Platform (×2, L1075048) / You can't go that way! (L370247) / Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. w -------------------- screen erased -------------------- Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the corridor. > up west -------------------- screen erased -------------------- Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. > [NEXT] up -------------------- screen erased -------------------- (L1075048) / Corridor room 0 -------------------- screen erased -------------------- (L1075245)
 
@@ -1386,7 +1399,7 @@ You are in a corridor which curves from the south to the west. There is a shiny 
 - `down`: You can't go that way! (L432427)
 - `east`: You can't go that way! (L375582)
 - `north`: You can't go that way! (L297625)
-- `south`: -> Corridor room 3 (×53, L39924) / You can hear an increasing rumbling in the distance. th -> Corridor room 3 (L39365) / You can barely hear a faint noise in the distance. t -> Corridor room 3 (L859065) / You can barely hear a faint noise in the distance. h -> Corridor room 3 (L870721) / light Good for you! so You can hear a faint rumbling in the distance. (L1075048)
+- `south`: -> Corridor room 3 (×55, L39924) / You can hear an increasing rumbling in the distance. th -> Corridor room 3 (L39365) / You can barely hear a faint noise in the distance. t -> Corridor room 3 (L859065) / You can barely hear a faint noise in the distance. h -> Corridor room 3 (L870721) / light Good for you! so You can hear a faint rumbling in the distance. (L1075048)
 - `up`: You can't go that way! (L432427)
 - `west`: -> Corridor room 5 (×3, L375582) / -> Corridor room 3 (L1075048)
 
@@ -1405,7 +1418,7 @@ You are in a corridor which curves from the south to the west. There is a shiny 
 - `sw`: Sorry, but I don't understand. You can barely hear a faint noise in the distance. (L1265179)
 - `t`: ee (L1075048)
 - `take`: Taken! (L1339293) / But there is nothing to take! (L1339850)
-- `take sphere`: Taken! (×34, L39365) / The sound in increating in intensity. e Taken! (L297688) / phere Taken! (L830936) / Taken! sout You can barely hear a faint noise in the distance. (L880628)
+- `take sphere`: Taken! (×36, L39365) / The sound in increating in intensity. e Taken! (L297688) / phere Taken! (L830936) / Taken! sout You can barely hear a faint noise in the distance. (L880628)
 
 **Not understood or no reply:** ead wall, enter hades, exorcise ghost, ne, nw, plover, pray, ring bell, se
 
@@ -1535,7 +1548,7 @@ You are in a room which curves from south to east. There are two ends of a broke
 - `east`: -> Corridor room 6 (×23, L39837) / light Good for you! east > I see the li The sound in increating in intensity. -> Corridor room 6 (L1075691) / -> Corridor room 0 (L1075691) / Corridor room 8 You are in a room which curves from the east to the north. -------------------- screen erased -------------------- (L1075691) / I see the light > I see Good for you! -> Corridor room 6 (L1076266) / The sound in increating in intensity. (L1076867)
 - `light`: -> Corridor room 6 (L1076029)
 - `north`: You can't go that way! (L367979)
-- `south`: -> Corridor room 8 (×190, L36985) / You can barely hear a faint noise in the distance. -> Corridor room 8 (×3, L773913) / -> Corridor room 9 (L1076362) / You can barely hear a faint noise in the distance. h -> Corridor room 8 (L1083759) / You can hear an ear shattering rumbling behind you. th -> Corridor room 8 (L1168182) / You can -> Corridor room 8 (L1293881)
+- `south`: -> Corridor room 8 (×192, L36985) / You can barely hear a faint noise in the distance. -> Corridor room 8 (×3, L773913) / -> Corridor room 9 (L1076362) / You can barely hear a faint noise in the distance. h -> Corridor room 8 (L1083759) / You can hear an ear shattering rumbling behind you. th -> Corridor room 8 (L1168182) / You can -> Corridor room 8 (L1293881)
 - `th`: -> Corridor room 8 (L1076029)
 - `up`: You can't go that way! (×3, L368475)
 - `west`: You can't go that way! (L367979)
@@ -1543,7 +1556,7 @@ You are in a room which curves from south to east. There are two ends of a broke
 **Commands with a real reply:**
 
 - `(between commands)`: You can hear a faint rumbling in the distance. (×2, L36970) / The sound in increating in intensity. (×2, L36970) / You can hear an ear shattering rumbling behind you. (L36985) / You can hear a loud rumbling in the distance. (L1168182)
-- `connect cable`: Zap! As soon as you do this the lights come on. (×156, L36970) / cable Zap! As soon as you do this the lights come on. (×6, L951866) / You've already done that! (×4, L626044) / Zap! As soon as you do this the lights come on. so You can barely hear a faint noise in the distance. (L859484)
+- `connect cable`: Zap! As soon as you do this the lights come on. (×158, L36970) / cable Zap! As soon as you do this the lights come on. (×6, L951866) / You've already done that! (×4, L626044) / Zap! As soon as you do this the lights come on. so You can barely hear a faint noise in the distance. (L859484)
 - `cross`: You must be kidding. You can hear a faint rumbling in the distance. (L1265868)
 - `exorcise evil spirits`: Huh? The sound in increating in intensity. (L1145014)
 - `he light`: e (L1075691)
@@ -1586,8 +1599,8 @@ You are in a room which curves from the east to the north. (L36810)
 
 - `ast`: -> Corridor room 9 (×2, L1005686)
 - `down`: You can't go that way! (L367761)
-- `east`: -> Corridor room 9 (×197, L36825) / eas (L1067238) / > I see the -> Corridor room 7 (L1076029) / a (L1076029) / s (L1076029)
-- `north`: -> Corridor room 7 (×192, L36923) / > I see the light [NEXT] the li (L1076029) / You can hear a faint rumbling in the distance. h -> Corridor room 7 (L1076867)
+- `east`: -> Corridor room 9 (×199, L36825) / eas (L1067238) / > I see the -> Corridor room 7 (L1076029) / a (L1076029) / s (L1076029)
+- `north`: -> Corridor room 7 (×194, L36923) / > I see the light [NEXT] the li (L1076029) / You can hear a faint rumbling in the distance. h -> Corridor room 7 (L1076867)
 - `orth`: -> Corridor room 7 (×4, L859484)
 - `south`: You can't go that way! (L367761) / -> Bag room (L1067325)
 - `st`: -> Corridor room 0 (L1075439) / Corridor room 9 You are in an east-west corridor with no obvious features. -------------------- screen erased -------------------- (L1075439) / -> Corridor room 9 (L1133712)
@@ -1633,7 +1646,7 @@ You are in an east-west corridor with no obvious features. (L36784)
 
 - `ast`: -> Corridor room 0 (L1099637)
 - `down`: You can't go that way! (L367166)
-- `east`: -> Corridor room 0 (×201, L36825) / -> Corridor room 7 (L1065398) / > east -> Platform (L1076362) / > up -> Platform (L1133712) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. > [NEXT] -------------------- screen erased -------------------- (L1133712)
+- `east`: -> Corridor room 0 (×203, L36825) / -> Corridor room 7 (L1065398) / > east -> Platform (L1076362) / > up -> Platform (L1133712) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. > [NEXT] -------------------- screen erased -------------------- (L1133712)
 - `est`: -> Corridor room 8 (×5, L1112803) / I see the light (L1077692)
 - `ght`: -> Corridor room 8 (L1076029)
 - `i see the light`: -> Corridor room 7 (×2, L1075691) / see the li (L1075691) / Corridor room 8 You are in a room which curves from the east to the north. > I see t I see the -------------------- screen erased -------------------- (L1075691) / You can barely hear a faint noise in the distance. (L1076266) / > e -> Corridor room 7 (L1077692) / Corridor room 8 You are in a room which curves from the east to the north. > a -------------------- screen erased -------------------- (L1077692)
@@ -1641,7 +1654,7 @@ You are in an east-west corridor with no obvious features. (L36784)
 - `south`: You can't go that way! (L367166)
 - `st`: -> Corridor room 0 (L779316)
 - `up`: You can't go that way! You can barely hear a faint noise in the distance. (L367166)
-- `west`: -> Corridor room 8 (×195, L36810) / Good for you! w You can barely hear a faint noise in the distance. (L1075691) / > I see the light [NEXT] ght Good for you! -> Corridor room 8 (L1076867)
+- `west`: -> Corridor room 8 (×197, L36810) / Good for you! w You can barely hear a faint noise in the distance. (L1075691) / > I see the light [NEXT] ght Good for you! -> Corridor room 8 (L1076867)
 
 **Commands with a real reply:**
 
@@ -1665,32 +1678,33 @@ You are in an elongated room with a curtain of light covering the west wall. The
 
 **Also seen in its text:**
 
-- There is a small brass bell here. (×502, L522774)
-- There is a ring of skeleton keys. (×346, L542561)
+- There is a small brass bell here. (×507, L522774)
+- There is a ring of skeleton keys. (×360, L542561)
 - There is a small gas can sitting here. (×342, L528141)
-- And more! (×281, L647053)
-- There is an exquisite jade figurine here. (×238, L648021)
-- There is an enormous diamond (perfectly cut) here. (×209, L648581)
-- There is a large platinum bar here. (×144, L656024)
+- And more! (×304, L647053)
+- There is an exquisite jade figurine here. (×247, L648021)
+- There is an enormous diamond (perfectly cut) here. (×217, L648581)
+- There is a large platinum bar here. (×154, L656024)
+- There is a hand-held mirror covered with diamonds. (×126, L522774)
 - There is a wrench here. (×120, L647053)
-- There is a hand-held mirror covered with diamonds. (×110, L522774)
-- There is a ruby lying here. (×68, L647053)
-- There is a masterpiece by a neglected genius here. (×59, L647403)
+- There is a ruby lying here. (×82, L647053)
+- There is a masterpiece by a neglected genius here. (×60, L647403)
+- There is a faint map. (×57, L657692)
 - There is a candle here. (×54, L638393)
-- There is a faint map. (×51, L657692)
-- There is an old leather bag bulging with coins here. (×50, L657114)
+- There is an old leather bag bulging with coins here. (×53, L657114)
+- There is a large sword here. (×46, L674824)
 - There is a small brick made of clay here. (×24, L744867)
 - There is a small pocket knife laying here. (×23, L674824)
-- There is a large sword here. (×23, L674824)
 - There is an atomizer on the ground here. (×22, L1171510)
 - There is an ivory torch here. (×21, L656570)
 - There is a shiny crystal sphere here. (×18, L1171510)
-- There is a beautiful crown of gold here. (×11, L647053)
+- There is a beautiful crown of gold here. (×13, L647053)
 - There is a rusty rod laying here with a star on it. (×10, L1244465)
-- Your lamp is getting dimmer. (×8, L622064)
+- Your lamp is getting dimmer. (×9, L622064)
 - Your lamp is getting dim. (×7, L496802)
 - There is a burned out lantern here. (×6, L522774)
 - There is a Stradivarius here. (×4, L834683)
+- There is a book of matches. (×4, L1369760)
 - Your lamp is quite dim. (×3, L241441)
 - Your candle is out! (×3, L626319)
 - Your lamp is almost out! (L241573)
@@ -1701,12 +1715,12 @@ You are in an elongated room with a curtain of light covering the west wall. The
 **Moves:**
 
 - `down`: You can't go that way! (×4, L114971)
-- `drop cup`: There is a small tin cup sitting here. (×53, L649700) / You don't have the tin cup! (L736433) / -> Curtain of light (L1341818)
+- `drop cup`: There is a small tin cup sitting here. (×57, L649700) / You don't have the tin cup! (×3, L736433) / -> Curtain of light (L1341818)
 - `east`: You can't go that way! (×7, L114872)
-- `north`: -> North-south passage (×570, L21773) / -> (in the dark) (×3, L241804) / -> Curtain of light (×2, L428081) / Since you have no light, itis very hard to distinguish what is in the area. (L122872) / -> Cellar (L122905)
-- `south`: -> Riddle room (×254, L16721) / -> (in the dark) (×2, L122509) / Light what? (L1168808)
+- `north`: -> North-south passage (×586, L21773) / -> (in the dark) (×3, L241804) / -> Curtain of light (×2, L428081) / Since you have no light, itis very hard to distinguish what is in the area. (L122872) / -> Cellar (L122905)
+- `south`: -> Riddle room (×261, L16721) / -> (in the dark) (×2, L122509) / Light what? (L1168808)
 - `up`: You can't go that way! (×5, L114938)
-- `walk through curtain`: -> Featureless room (×133, L10216) / urtai -> Featureless room (L778972) / h curta -> Featureless room (L1117089)
+- `walk through curtain`: -> Featureless room (×134, L10216) / urtai -> Featureless room (L778972) / h curta -> Featureless room (L1117089)
 - `walk through light`: -> Featureless room (L442145)
 - `west`: You can't go that way! (×5, L114905)
 
@@ -1714,40 +1728,40 @@ You are in an elongated room with a curtain of light covering the west wall. The
 
 - `[data]`: (inventory page) (L51019)
 - `drop all`: There is a large gas lamp. There is a book of matches. There is a small brass bell here. There is a candle here. There is a small gas can sitting here. There is a rusty rod laying here with a star on it. There is a bible laying here. (L1260056)
-- `drop atomizer`: There is an atomizer on the ground here. (×38, L656047) / You don't have the atomizer! (L736428)
-- `drop bag`: There is an old leather bag bulging with coins here. (×25, L656589)
-- `drop bar`: There is a large platinum bar here. (×35, L649704)
-- `drop bell`: There is a small brass bell here. (×143, L522132) / You don't have the bell! (×2, L529377)
-- `drop bible`: There is a bible laying here. (×2, L764632)
+- `drop atomizer`: There is an atomizer on the ground here. (×40, L656047) / You don't have the atomizer! (×3, L736428)
+- `drop bag`: There is an old leather bag bulging with coins here. (×27, L656589)
+- `drop bar`: There is a large platinum bar here. (×37, L649704)
+- `drop bell`: There is a small brass bell here. (×147, L522132) / You don't have the bell! (×4, L529377)
+- `drop bible`: There is a bible laying here. (×4, L764632)
 - `drop bracelet`: There is a sapphire-encrusted bracelet here. (L1352289)
 - `drop brick`: There is a small brick made of clay here. (×13, L738104)
 - `drop canary`: There is a golden clockwork canary here. (L1352293)
 - `drop candle`: There is a candle here. (×15, L637871)
-- `drop crown`: There is a beautiful crown of gold here. (×11, L646896)
-- `drop diamond`: There is an enormous diamond (perfectly cut) here. (×28, L648040)
+- `drop crown`: There is a beautiful crown of gold here. (×13, L646896)
+- `drop diamond`: There is an enormous diamond (perfectly cut) here. (×29, L648040)
 - `drop egg`: There is a jewel-encrusted egg here. (L1352285)
-- `drop emerald`: There is a large emerald here. (×25, L656593)
-- `drop figurine`: There is an exquisite jade figurine here. (×28, L647422)
-- `drop gas can`: There is a small gas can sitting here. (×115, L527616)
-- `drop gold`: There is a pot of gold here. (×26, L656043)
-- `drop keys`: There is a ring of skeleton keys. (×72, L541936)
+- `drop emerald`: There is a large emerald here. (×27, L656593)
+- `drop figurine`: There is an exquisite jade figurine here. (×29, L647422)
+- `drop gas can`: There is a small gas can sitting here. (×119, L527616)
+- `drop gold`: There is a pot of gold here. (×28, L656043)
+- `drop keys`: There is a ring of skeleton keys. (×74, L541936)
 - `drop knife`: There is a small pocket knife laying here. (L736419)
-- `drop lantern`: There is a burned out lantern here. (×2, L522136)
-- `drop map`: There is a faint map. (×22, L657145) / You don't have the faint map! (L736438)
-- `drop matches`: There is a book of matches. (×2, L764628)
-- `drop mirror`: There is a hand-held mirror covered with diamonds. (×13, L522128)
+- `drop lantern`: There is a burned out lantern here. (×2, L522136) / You don't have the burned-out lantern! (×2, L1360845)
+- `drop map`: There is a faint map. (×24, L657145) / You don't have the faint map! (×3, L736438)
+- `drop matches`: There is a book of matches. (×4, L764628)
+- `drop mirror`: There is a hand-held mirror covered with diamonds. (×15, L522128)
 - `drop necklace`: There is a pearl necklace here. (L1352297)
 - `drop nest`: There is a small birds nest here. (L1352305)
-- `drop painting`: There is a masterpiece by a neglected genius here. (×28, L647072)
-- `drop rod`: There is a rusty rod laying here with a star on it. (×7, L764636)
-- `drop ruby`: There is a ruby lying here. (×11, L646900)
-- `drop shovel`: There is a large shovel here. (×22, L657711)
-- `drop sphere`: There is a shiny crystal sphere here. (×38, L649708)
-- `drop statue`: There is a beautiful statue here. (×25, L657133)
-- `drop sword`: There is a large sword here. (L736415)
-- `drop torch`: There is an ivory torch here. (×30, L656501)
+- `drop painting`: There is a masterpiece by a neglected genius here. (×29, L647072)
+- `drop rod`: There is a rusty rod laying here with a star on it. (×11, L764636)
+- `drop ruby`: There is a ruby lying here. (×13, L646900)
+- `drop shovel`: There is a large shovel here. (×24, L657711)
+- `drop sphere`: There is a shiny crystal sphere here. (×40, L649708)
+- `drop statue`: There is a beautiful statue here. (×27, L657133)
+- `drop sword`: There is a large sword here. (×3, L736415) / You don't have the large sword! (×2, L1368317)
+- `drop torch`: There is an ivory torch here. (×32, L656501)
 - `drop trident`: Neptune's own crystal trident is here. (L1352301)
-- `drop violin`: There is a Stradivarius here. (×22, L657137) / You don't have the fancy violin! (×3, L711738)
+- `drop violin`: There is a Stradivarius here. (×24, L657137) / You don't have the fancy violin! (×5, L711738)
 - `drop wrench`: There is a wrench here. (×27, L646892) / You don't have the wrench! (L736423)
 - `fie`: Press SHIFT/HELP to quit this game, NEXT to continue fie (L226179)
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×26, L528587) / You don't have a gas can. (L431862)
@@ -1758,41 +1772,44 @@ You are in an elongated room with a curtain of light covering the west wall. The
 - `read bible`: You don't have the bible! (L1071891)
 - `score`: You have a score of 56 points (in 73 turns). This ranks you as a Novice Adventurer. (L37244)
 - `take`: But there is nothing to take! (L1330391)
-- `take atomizer`: There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a small brass bell here. There is a wrench here. And more! Taken! (×4, L714815)
-- `take bag`: There is no bag of coins here. (×5, L702590) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an ivory torch here. There is a small brass bell here. And more! Taken! (L736528)
-- `take bar`: There is no platinum bar here. (×5, L702575) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an old leather bag bulging with coins here. There is an ivory torch here. And more! Taken! (L736498)
-- `take bell`: There is a ring of skeleton keys. Taken! (×40, L545767) / Taken! (×10, L533043) / There is a small brick made of clay here. Taken! (×6, L774760) / There is a large platinum bar here. There is an ivory torch here. There is a candle here. There is a shiny crystal sphere here. There is an atomizer on the ground here. Taken! (×5, L1196121) / There is an atomizer on the ground here. Taken! (×4, L1176651) / There is a large platinum bar here. There is a Stradivarius here. There is a shiny crystal sphere here. There is a beautiful statue here. There is an atomizer on the ground here. Taken! (×3, L1204748) / There is a small gas can sitting here. There is a rusty rod laying here with a star on it. Taken! (×3, L1246869) / There is a burned out lantern here. Taken! (×2, L523220) / There is a small gas can sitting here. Taken! (×2, L528578) / But there is nothing to take! (L530911) / There is a candle here. Taken! (L639447) / There is a ring of skeleton keys. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. There is an old leather bag bulging with coins here. There is a large platinum bar here. And more! Taken! (L848471) / There is a large platinum bar here. There is a shiny crystal sphere here. There is an atomizer on the ground here. Taken! (L1171814) / There is a candle here. There is a small gas can sitting here. There is a rusty rod laying here with a star on it. Taken! (L1256461)
+- `take atomizer`: There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a small brass bell here. There is a wrench here. And more! Taken! (×4, L714815) / There is a book of matches. There is a rusty rod laying here with a star on it. There is a bible laying here. Taken! (L1370148)
+- `take bag`: There is no bag of coins here. (×6, L702590) / There is a large sword here. There is a book of matches. There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. And more! Taken! (×2, L1368427) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an ivory torch here. There is a small brass bell here. And more! Taken! (L736528)
+- `take bar`: There is no platinum bar here. (×6, L702575) / There is a large sword here. There is a book of matches. There is a faint map. There is an old leather bag bulging with coins here. There is a hand-held mirror covered with diamonds. And more! Taken! (×2, L1368397) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an old leather bag bulging with coins here. There is an ivory torch here. And more! Taken! (L736498)
+- `take bell`: There is a ring of skeleton keys. Taken! (×40, L545767) / Taken! (×10, L533043) / There is a small brick made of clay here. Taken! (×6, L774760) / There is a large platinum bar here. There is an ivory torch here. There is a candle here. There is a shiny crystal sphere here. There is an atomizer on the ground here. Taken! (×5, L1196121) / There is an atomizer on the ground here. Taken! (×4, L1176651) / There is a large platinum bar here. There is a Stradivarius here. There is a shiny crystal sphere here. There is a beautiful statue here. There is an atomizer on the ground here. Taken! (×3, L1204748) / There is a small gas can sitting here. There is a rusty rod laying here with a star on it. Taken! (×3, L1246869) / There is a burned out lantern here. Taken! (×2, L523220) / There is a small gas can sitting here. Taken! (×2, L528578) / But there is nothing to take! (L530911) / There is a candle here. Taken! (L639447) / There is a ring of skeleton keys. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. There is an old leather bag bulging with coins here. There is a large platinum bar here. And more! Taken! (L848471) / There is a large platinum bar here. There is a shiny crystal sphere here. There is an atomizer on the ground here. Taken! (L1171814) / There is a candle here. There is a small gas can sitting here. There is a rusty rod laying here with a star on it. Taken! (L1256461) / There is a book of matches. There is a rusty rod laying here with a star on it. There is a bible laying here. There is an atomizer on the ground here. Taken! (L1370140)
+- `take bible`: There is a book of matches. Taken! (L1370161)
 - `take brick`: Taken! (×6, L774765) / There is a ring of skeleton keys. There is a faint map. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. There is an old leather bag bulging with coins here. And more! Taken! (×3, L751361)
 - `take candle`: There is a large platinum bar here. There is a small brass bell here. There is an atomizer on the ground here. Taken! (×5, L1197485) / There is a ring of skeleton keys. There is a faint map. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. There is an old leather bag bulging with coins here. And more! Taken! (×3, L751371) / Taken! (×2, L640077)
-- `take crown`: There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. And more! Taken! (×3, L714730) / There is no crown here. (×2, L702545)
-- `take cup`: There is a ring of skeleton keys. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. There is a large platinum bar here. There is a small brass bell here. And more! Taken! (×17, L656051) / There is a ring of skeleton keys. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. There is a large platinum bar here. There is a hand-held mirror covered with diamonds. And more! Taken! (×9, L690460) / But there is nothing to take! (L1341831)
-- `take diamond`: There is no huge diamond here. (×6, L693271) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an exquisite jade figurine here. There is an old leather bag bulging with coins here. And more! Taken! (L736468)
-- `take emerald`: There is no large emerald here. (×5, L702595) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an ivory torch here. There is a small brass bell here. And more! Taken! (L736538)
-- `take figurine`: There is no jade figurine here. (×5, L702565) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an old leather bag bulging with coins here. There is a large platinum bar here. And more! Taken! (L736478)
-- `take gas can`: There is a ring of skeleton keys. There is a small brass bell here. Taken! (×40, L545756) / There is a small brass bell here. Taken! (×11, L533033) / Taken! (×6, L528583) / There is a small brass bell here. There is a small brick made of clay here. Taken! (×6, L774749) / There is no gas can here. (×5, L1085233) / There is a large platinum bar here. There is an ivory torch here. There is a small brass bell here. There is a candle here. There is a shiny crystal sphere here. And more! Taken! (×5, L1196111) / There is a faint map. There is a Stradivarius here. There is a small brass bell here. There is a small tin cup sitting here. There is an atomizer on the ground here. Taken! (×4, L834734) / There is a small brass bell here. There is an atomizer on the ground here. Taken! (×4, L1176645) / There is a small brass bell here. There is a candle here. Taken! (L639441) / There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. There is a Stradivarius here. There is a small brass bell here. And more! Taken! (L874629) / There is a small pocket knife laying here. There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. There is a Stradivarius here. And more! Taken! (L906034) / There is a large platinum bar here. There is a small brass bell here. There is a shiny crystal sphere here. There is an atomizer on the ground here. Taken! (L1171806) / There is a candle here. Taken! (L1256474)
-- `take gold`: There is no pot of gold here. (×5, L702585) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an old leather bag bulging with coins here. There is an ivory torch here. And more! Taken! (L736518)
-- `take keys`: Taken! (×39, L547023) / But there is nothing to take! (×4, L1002262) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. And more! Taken! (L736458) / t [typed, not yet sent] t (L1037746)
+- `take crown`: There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. And more! Taken! (×3, L714730) / There is no crown here. (×2, L702545) / There is a large sword here. There is a book of matches. There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. And more! Taken! (L1370011)
+- `take cup`: There is a ring of skeleton keys. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. There is a large platinum bar here. There is a small brass bell here. And more! Taken! (×17, L656051) / There is a ring of skeleton keys. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. There is a large platinum bar here. There is a hand-held mirror covered with diamonds. And more! Taken! (×9, L690460) / But there is nothing to take! (L1341831) / There is a large sword here. There is a ring of skeleton keys. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. There is a large platinum bar here. And more! Taken! (L1365569) / There is a book of matches. There is a faint map. There is a small brass bell here. There is a rusty rod laying here with a star on it. There is a bible laying here. And more! Taken! (L1370121) / There is a large sword here. There is a ring of skeleton keys. There is a large platinum bar here. There is a hand-held mirror covered with diamonds. There is a ruby lying here. And more! Taken! (L1380846)
+- `take diamond`: There is no huge diamond here. (×8, L693271) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an exquisite jade figurine here. There is an old leather bag bulging with coins here. And more! Taken! (L736468) / There is a large sword here. There is a book of matches. There is a faint map. There is an exquisite jade figurine here. There is an old leather bag bulging with coins here. And more! Taken! (L1368367)
+- `take emerald`: There is no large emerald here. (×6, L702595) / There is a large sword here. There is a book of matches. There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. And more! Taken! (×2, L1368437) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an ivory torch here. There is a small brass bell here. And more! Taken! (L736538)
+- `take figurine`: There is no jade figurine here. (×7, L702565) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an old leather bag bulging with coins here. There is a large platinum bar here. And more! Taken! (L736478) / There is a large sword here. There is a book of matches. There is a faint map. There is an old leather bag bulging with coins here. There is a large platinum bar here. And more! Taken! (L1368377)
+- `take gas can`: There is a ring of skeleton keys. There is a small brass bell here. Taken! (×40, L545756) / There is a small brass bell here. Taken! (×11, L533033) / Taken! (×6, L528583) / There is a small brass bell here. There is a small brick made of clay here. Taken! (×6, L774749) / There is no gas can here. (×5, L1085233) / There is a large platinum bar here. There is an ivory torch here. There is a small brass bell here. There is a candle here. There is a shiny crystal sphere here. And more! Taken! (×5, L1196111) / There is a faint map. There is a Stradivarius here. There is a small brass bell here. There is a small tin cup sitting here. There is an atomizer on the ground here. Taken! (×4, L834734) / There is a small brass bell here. There is an atomizer on the ground here. Taken! (×4, L1176645) / There is a small brass bell here. There is a candle here. Taken! (L639441) / There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. There is a Stradivarius here. There is a small brass bell here. And more! Taken! (L874629) / There is a small pocket knife laying here. There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. There is a Stradivarius here. And more! Taken! (L906034) / There is a large platinum bar here. There is a small brass bell here. There is a shiny crystal sphere here. There is an atomizer on the ground here. Taken! (L1171806) / There is a candle here. Taken! (L1256474) / There is a large sword here. There is a ring of skeleton keys. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. There is a hand-held mirror covered with diamonds. And more! Taken! (L1362888) / There is a book of matches. There is a faint map. There is a small brass bell here. There is a small tin cup sitting here. There is a rusty rod laying here with a star on it. And more! Taken! (L1370111) / There is a large sword here. There is a ring of skeleton keys. There is a hand-held mirror covered with diamonds. There is a ruby lying here. There is a small brass bell here. And more! Taken! (L1378461)
+- `take gold`: There is no pot of gold here. (×6, L702585) / There is a large sword here. There is a book of matches. There is a faint map. There is an old leather bag bulging with coins here. There is a hand-held mirror covered with diamonds. And more! Taken! (×2, L1368417) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an old leather bag bulging with coins here. There is an ivory torch here. And more! Taken! (L736518)
+- `take keys`: Taken! (×39, L547023) / But there is nothing to take! (×4, L1002262) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. And more! Taken! (L736458) / t [typed, not yet sent] t (L1037746) / There is a large sword here. There is a book of matches. There is a faint map. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. And more! Taken! (L1368357) / There is a large sword here. There is a book of matches. There is a faint map. There is an old leather bag bulging with coins here. There is a large platinum bar here. And more! Taken! (L1383086)
 - `take knife`: There is a faint map. There is a Stradivarius here. There is a small brass bell here. There is a wrench here. There is a small gas can sitting here. And more! Taken! (×4, L834714) / There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. There is a Stradivarius here. There is a small brass bell here. And more! Taken! (L874609)
 - `take lamp`: There is a book of matches. There is a small brass bell here. There is a candle here. There is a small gas can sitting here. There is a rusty rod laying here with a star on it. And more! Taken! (L1260066)
-- `take lantern`: Taken! (×2, L523225)
-- `take mirror`: There is a burned out lantern here. There is a small brass bell here. Taken! (×2, L523214) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a small brass bell here. There is a wrench here. And more! Taken! (×2, L693261) / There is no hand mirror here. (×2, L702555) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a Stradivarius here. There is a small brass bell here. And more! Taken! (×2, L723569)
-- `take painting`: There is no painting here. (×5, L702570) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an old leather bag bulging with coins here. There is a large platinum bar here. And more! Taken! (L736488)
-- `take rod`: There is a small gas can sitting here. Taken! (×3, L1246875) / There is a candle here. There is a small gas can sitting here. Taken! (L1256468)
-- `take ruby`: There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a hand-held mirror covered with diamonds. There is a small brass bell here. And more! Taken! (×2, L693251) / There is no ruby here. (×2, L702550) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a hand-held mirror covered with diamonds. There is a Stradivarius here. And more! Taken! (×2, L723559)
-- `take shovel`: There is a small pocket knife laying here. There is a large sword here. There is a ring of skeleton keys. There is a faint map. There is an exquisite jade figurine here. And more! Taken! (L736448)
-- `take sphere`: There is no crystal sphere here. (×5, L702580) / There is a large platinum bar here. There is an ivory torch here. There is a small brass bell here. There is a candle here. There is an atomizer on the ground here. Taken! (×5, L1197468) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an old leather bag bulging with coins here. There is an ivory torch here. And more! Taken! (L736508) / There is a large platinum bar here. There is a small brass bell here. There is an atomizer on the ground here. Taken! (L1173388)
-- `take statue`: There is no statue here. (×5, L702600) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an ivory torch here. There is a small brass bell here. And more! Taken! (L736548)
-- `take sword`: There is a small pocket knife laying here. There is a faint map. There is a Stradivarius here. There is a small brass bell here. There is a wrench here. And more! Taken! (×4, L834704) / There is a small pocket knife laying here. There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. There is a Stradivarius here. And more! Taken! (×2, L874599)
-- `take torch`: There is no torch here. (×5, L702610) / There is a large platinum bar here. There is a small brass bell here. There is a candle here. There is an atomizer on the ground here. Taken! (×5, L1197477) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a small brass bell here. There is a wrench here. And more! Taken! (L736558)
-- `take violin`: There is no fancy violin here. (×3, L702605) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a small brass bell here. There is a wrench here. And more! Taken! (×2, L723624)
+- `take lantern`: Taken! (×2, L523225) / But there is nothing to take! (L1370170)
+- `take map`: There is a book of matches. There is a small brass bell here. There is a rusty rod laying here with a star on it. There is a bible laying here. There is an atomizer on the ground here. Taken! (L1370131)
+- `take matches`: Taken! (L1370166)
+- `take mirror`: There is a burned out lantern here. There is a small brass bell here. Taken! (×2, L523214) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a small brass bell here. There is a wrench here. And more! Taken! (×2, L693261) / There is no hand mirror here. (×2, L702555) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a Stradivarius here. There is a small brass bell here. And more! Taken! (×2, L723569) / There is a large sword here. There is a book of matches. There is a faint map. There is a Stradivarius here. There is a small brass bell here. And more! Taken! (L1370031)
+- `take painting`: There is no painting here. (×7, L702570) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an old leather bag bulging with coins here. There is a large platinum bar here. And more! Taken! (L736488) / There is a large sword here. There is a book of matches. There is a faint map. There is an old leather bag bulging with coins here. There is a large platinum bar here. And more! Taken! (L1368387)
+- `take rod`: There is a small gas can sitting here. Taken! (×3, L1246875) / There is a candle here. There is a small gas can sitting here. Taken! (L1256468) / There is a large sword here. There is a ring of skeleton keys. There is a faint map. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. And more! Taken! (L1367330) / There is a book of matches. There is a bible laying here. Taken! (L1370155) / There is a large sword here. There is a ring of skeleton keys. There is a faint map. There is an old leather bag bulging with coins here. There is a large platinum bar here. And more! Taken! (L1382054)
+- `take ruby`: There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a hand-held mirror covered with diamonds. There is a small brass bell here. And more! Taken! (×2, L693251) / There is no ruby here. (×2, L702550) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a hand-held mirror covered with diamonds. There is a Stradivarius here. And more! Taken! (×2, L723559) / There is a large sword here. There is a book of matches. There is a faint map. There is a hand-held mirror covered with diamonds. There is a Stradivarius here. And more! Taken! (L1370021)
+- `take shovel`: There is a small pocket knife laying here. There is a large sword here. There is a ring of skeleton keys. There is a faint map. There is an exquisite jade figurine here. And more! Taken! (L736448) / There is a large sword here. There is a ring of skeleton keys. There is a book of matches. There is a faint map. There is an exquisite jade figurine here. And more! Taken! (L1368347) / There is a large sword here. There is a ring of skeleton keys. There is a book of matches. There is a faint map. There is an old leather bag bulging with coins here. And more! Taken! (L1383076)
+- `take sphere`: There is no crystal sphere here. (×6, L702580) / There is a large platinum bar here. There is an ivory torch here. There is a small brass bell here. There is a candle here. There is an atomizer on the ground here. Taken! (×5, L1197468) / There is a large sword here. There is a book of matches. There is a faint map. There is an old leather bag bulging with coins here. There is a hand-held mirror covered with diamonds. And more! Taken! (×2, L1368407) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an old leather bag bulging with coins here. There is an ivory torch here. And more! Taken! (L736508) / There is a large platinum bar here. There is a small brass bell here. There is an atomizer on the ground here. Taken! (L1173388)
+- `take statue`: There is no statue here. (×6, L702600) / There is a large sword here. There is a book of matches. There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. And more! Taken! (×2, L1368447) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is an ivory torch here. There is a small brass bell here. And more! Taken! (L736548)
+- `take sword`: There is a small pocket knife laying here. There is a faint map. There is a Stradivarius here. There is a small brass bell here. There is a wrench here. And more! Taken! (×4, L834704) / There is a small pocket knife laying here. There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. There is a Stradivarius here. And more! Taken! (×2, L874599) / There is a book of matches. There is a faint map. There is a small brass bell here. There is a small gas can sitting here. There is a small tin cup sitting here. And more! Taken! (L1370101)
+- `take torch`: There is no torch here. (×6, L702610) / There is a large platinum bar here. There is a small brass bell here. There is a candle here. There is an atomizer on the ground here. Taken! (×5, L1197477) / There is a large sword here. There is a book of matches. There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. And more! Taken! (×2, L1368457) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a small brass bell here. There is a wrench here. And more! Taken! (L736558)
+- `take violin`: There is no fancy violin here. (×3, L702605) / There is a small pocket knife laying here. There is a large sword here. There is a faint map. There is a small brass bell here. There is a wrench here. And more! Taken! (×2, L723624) / There is a large sword here. There is a book of matches. There is a faint map. There is a small brass bell here. There is a small gas can sitting here. And more! Taken! (L1370091)
 - `take wrench`: There is a faint map. There is a Stradivarius here. There is a small brass bell here. There is a small gas can sitting here. There is a small tin cup sitting here. And more! Taken! (×4, L834724) / There is a faint map. There is a hand-held mirror covered with diamonds. There is a ruby lying here. There is a Stradivarius here. There is a small brass bell here. And more! Taken! (L874619)
 - `turn off candle`: Your candle is now ! (L764619) / Your candle is already out! (L771782)
-- `turn off lamp`: Your gas lamp is now ! (L703556)
-- `turn on lamp`: Your gas lamp is already lit! (×39, L655486) / There is an atomizer on the ground here. turn on lamp [typed, not yet sent] turn on lamp (L1168802)
+- `turn off lamp`: Your gas lamp is now ! (×8, L703556)
+- `turn on lamp`: Your gas lamp is already lit! (×41, L655486) / Done. (×7, L1360862) / There is an atomizer on the ground here. turn on lamp [typed, not yet sent] turn on lamp (L1168802)
 - `wave rod`: Waving the rusty rod does nothing. (×2, L173939)
 - `xyzzy`: Nothing happens. (×2, L296500)
 
-**Not understood or no reply:** break wall, climb, climb curtain, climb light, close door, crawl, cross, dig dirt, dig hole, dig with shovel ×2, dig ×2, enter, enter curtain, enter light, exorcise, exorcise ghost, exorcise the unknown implementors, in, knock, knock on door, lie, listen, look, lower rope, move curtain, move light, ne, north-east, north-west, northeast, northwest, nw, open curtain, open door, open light, play violin, plover, pray, pray to the unknown implementors, push button, push lever, push wall, read between the lines, read sign, read wall ×2, read writing, ring bell, rub mirror, se, set fire, shovel, shovel debris, shovel dirt, shovel mud, shovel refuse, shovel rocks, shovel sand, shovel trap door, sit, slide, south-east, south-west, spray atomizer, squeeze, sw, swim, take bodies, the unknown implementors are godlike, tie rope, touch wall, unknown implementors, unlock door with keys, use shovel, wait, xyzzq ×2
+**Not understood or no reply:** break wall, climb, climb curtain, climb light, close door, crawl, cross, dig dirt, dig hole, dig with shovel ×2, dig ×2, enter, enter curtain, enter light, exorcise, exorcise ghost, exorcise the unknown implementors, in, knock, knock on door, lie, listen, look ×3, lower rope, move curtain, move light, ne, north-east, north-west, northeast, northwest, nw, open curtain, open door, open light, play violin, plover, pray, pray to the unknown implementors, push button, push lever, push wall, read between the lines, read sign, read wall ×2, read writing, ring bell, rub mirror, se, set fire, shovel, shovel debris, shovel dirt, shovel mud, shovel refuse, shovel rocks, shovel sand, shovel trap door, sit, slide, south-east, south-west, spray atomizer, squeeze, sw, swim, take bodies, the unknown implementors are godlike, tie rope, touch wall, unknown implementors, unlock door with keys, use shovel, wait, xyzzq ×2
 
 ## Dam
 
@@ -1800,18 +1817,18 @@ You are on top of flood control dam #3. To the west is an exit to what appears t
 
 **Also seen in its text:**
 
-- The bubble is glowing softly. (×154, L7442)
+- The bubble is glowing softly. (×156, L7442)
 - There is a small brass bell here. (×5, L806996)
 - Your lamp is out! (L44182)
 
 **Moves:**
 
-- `down`: -> Deep ravine (×218, L7508)
+- `down`: -> Deep ravine (×220, L7508)
 - `east`: You can't go that way! (×4, L112760)
 - `north`: You can't go that way! (×8, L112661) / -> Maintenance room (L789074)
 - `south`: -> Cave below mountain (×22, L18208)
 - `up`: You can't go that way! (×5, L112859)
-- `west`: -> Waiting room (×249, L7178) / -> (in the dark) (×2, L44215)
+- `west`: -> Waiting room (×251, L7178) / -> (in the dark) (×2, L44215)
 
 **Commands with a real reply:**
 
@@ -1838,7 +1855,7 @@ You are on top of flood control dam #3. To the west is an exit to what appears t
 - `turn bolt with lamp`: you can't turn a bolt with a gas lamp! (L776198)
 - `turn bolt with rod`: you can't turn a bolt with a rusty rod! (×2, L496247)
 - `turn bolt with sword`: you can't turn a bolt with a large sword! (×2, L496348)
-- `turn bolt with wrench`: The bolt turns slowly under your weight. From below you hear the sounds of rushing water. (×134, L7475) / A good attempt, but the bolt won't budge. (×12, L356489)
+- `turn bolt with wrench`: The bolt turns slowly under your weight. From below you hear the sounds of rushing water. (×136, L7475) / A good attempt, but the bolt won't budge. (×12, L356489)
 - `turn off lamp`: Your gas lamp is now ! (×42, L284380)
 - `turn on lamp`: Done. (×42, L284413) / Your gas lamp is already lit! (L288524)
 - `type`: But there is nothing to take! (L387035)
@@ -1865,7 +1882,7 @@ You are in a dark room. A corridor leads back south to the eerie light. There is
 - `down`: You can't go that way! (L536780)
 - `east`: You can't go that way! (L536768)
 - `north`: You can't go that way! (L536688)
-- `south`: -> Eerie light room (×54, L536692)
+- `south`: -> Eerie light room (×55, L536692)
 - `up`: You can't go that way! (L536776)
 - `west`: You can't go that way! (L536772)
 
@@ -1881,7 +1898,7 @@ You are in a dark room. A corridor leads back south to the eerie light. There is
 - `read matches`: There is nothing written on the match cover. (L536764)
 - `read sign`: The sign says: When you are in a bind, say "woof" (L536756)
 - `take`: But there is nothing to take! (L1333927)
-- `take matches`: Taken! (×49, L536760) / Taken! The thief, being as descrete as possible, takes everything of value you have and leaves. (×2, L974179) / Taken! The thief strikes at your wrist, and suddenly your grip is slipperly with blood. (L565863) / Taken! You parry a lightning thrust, and the thief salutes you with a grim nod. (L763875) / Taken! The thief bows formally, raises his stilletto, and with a wry grin ends your life. You have died! Please press NEXT (L1230946)
+- `take matches`: Taken! (×50, L536760) / Taken! The thief, being as descrete as possible, takes everything of value you have and leaves. (×2, L974179) / Taken! The thief strikes at your wrist, and suddenly your grip is slipperly with blood. (L565863) / Taken! You parry a lightning thrust, and the thief salutes you with a grim nod. (L763875) / Taken! The thief bows formally, raises his stilletto, and with a wry grin ends your life. You have died! Please press NEXT (L1230946)
 - `wave bell`: You don't have the bell! (L1003093)
 - `wave rod`: You don't have the rusty rod! (L1068765)
 - `xyzzy`: Nothing happens. (L1003076)
@@ -1903,10 +1920,10 @@ You are in a debris room field with stuff washed in from the surface. A low wide
 - `down`: You can't go that way! (×2, L126455)
 - `east`: -> Outer edge cavern (×69, L55807) / -> Small building (×2, L1033084)
 - `north`: You can't go that way! (×3, L126224)
-- `south`: -> Low window (×106, L55708)
+- `south`: -> Low window (×108, L55708)
 - `up`: You can't go that way! (×4, L126422)
 - `west`: You can't go that way! (×5, L55774)
-- `xyzzy`: -> Small building (×67, L59088) / -> Chasm (×65, L54120)
+- `xyzzy`: -> Small building (×67, L59088) / -> Chasm (×66, L54120)
 
 **Commands with a real reply:**
 
@@ -1943,23 +1960,23 @@ You are on the south edge of a deep canyon. Passages lead off to the east, south
 - There is a sinister looking individual leaning against the wall nearby. (×121, L120449)
 - He doesn't look friendly! (×121, L120449)
 - There is an exquisite jade figurine here. (×54, L940752)
-- Your lamp is getting dim. (×13, L492452)
-- Your lamp is getting dimmer. (×12, L346190)
+- Your lamp is getting dim. (×14, L492452)
+- Your lamp is getting dimmer. (×13, L346190)
 - Your candle is out! (×6, L626436)
 - Your lamp is almost out! (×5, L492588)
 - Your lamp is quite dim. (×4, L671123)
+- Your lamp is out! (×2, L867044)
 - Your candle is growing shorter. (L764509)
 - Your candle is quite short. (L771461)
-- Your lamp is out! (L867044)
 
 **Moves:**
 
 - `down`: You can't go that way! (×6, L60375)
-- `east`: -> Round room (×2107, L8532) / -> (in the dark) (L867058)
-- `north`: You can't go that way! (×15, L21971) / -> Chasm (L491178)
-- `south`: -> Alike maze (×142, L15070)
+- `east`: -> Round room (×2145, L8532) / -> (in the dark) (L867058)
+- `north`: You can't go that way! (×15, L21971) / -> Chasm (L491178) / -> Deep ravine (L1371831)
+- `south`: -> Alike maze (×144, L15070)
 - `up`: You can't go that way! (×6, L96648)
-- `west`: -> East-west passage (×324, L9588)
+- `west`: -> East-west passage (×324, L9588) / -> (in the dark) (L1373376)
 
 **Commands with a real reply:**
 
@@ -2032,18 +2049,18 @@ You are in a deep ravine at the base of a dam. There are pathways going up, sout
 - Your lamp is almost out! (×4, L44149)
 - Your lamp is out! (×2, L492634)
 - Your candle is out! (×2, L626377)
+- Your candle is quite short. (×2, L764538)
 - Press SHIFT/HELP to quit this game, NEXT to continue fie (L354692)
-- Your candle is quite short. (L764538)
 
 **Moves:**
 
-- `down`: -> Small crawlway (×195, L7541) / You can't go that way! (×18, L239197) / -> (in the dark) (L492648) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (L1071660)
+- `down`: -> Small crawlway (×206, L7541) / You can't go that way! (×18, L239197) / -> (in the dark) (L492648) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (L1071660)
 - `east`: You can't go that way! (×8, L112496)
 - `i see the light`: -> Troll room (L1074330)
 - `north`: You can't go that way! (×6, L112397) / -> Deep canyon (L782161)
-- `south`: -> Troll room (×493, L9952)
-- `up`: -> Dam (×227, L44182) / -> Deep ravine (L356524)
-- `west`: -> Round room (×1052, L8399) / we (L782157) / -> (in the dark) (L818524) / we [typed, not yet sent] we (L917941)
+- `south`: -> Troll room (×507, L9952)
+- `up`: -> Dam (×229, L44182) / -> Deep ravine (L356524)
+- `west`: -> Round room (×1074, L8399) / we (L782157) / -> (in the dark) (L818524) / we [typed, not yet sent] we (L917941)
 
 **Commands with a real reply:**
 
@@ -2075,12 +2092,14 @@ There seems to be no road to follow except one to the north. There are some bone
 **Also seen in its text:**
 
 - You can't go that way! (×4, L408473)
+- Your candle is quite short. (L1374874)
+- Your candle is out! (L1375372)
 
 **Moves:**
 
 - `down`: You can't go that way! (×31, L162747)
 - `east`: You can't go that way! (×34, L5077) / -> Fork in road (L408189)
-- `north`: -> Fork in road (×110, L5143)
+- `north`: -> Fork in road (×117, L5143)
 - `out`: -> Fork in road (L438073)
 - `south`: You can't go that way! (×33, L5044) / -> Desert (×2, L408506) / -> Fork in road (L410727)
 - `up`: You can't go that way! (L162714)
@@ -2099,7 +2118,7 @@ There seems to be no road to follow except one to the north. There are some bone
 - `read brick`: You can't read a brick! (L437413)
 - `take`: But there is nothing to take! (L1335559)
 - `take bones`: The bones seem to be cemented into the sand! (×3, L80951)
-- `take brick`: Taken! (×29, L4945)
+- `take brick`: Taken! (×32, L4945)
 - `take sand`: There is no computer card here. (L303355)
 - `turn off lamp`: Your gas lamp is already out! (×4, L702914)
 - `walk through curtain`: Pardon me? -> Desert (L408706)
@@ -2114,22 +2133,24 @@ You are walking in a vast desert. (L534868)
 
 **Also seen in its text:**
 
-- There seems to be trees off to the west. (×106, L534969)
+- There seems to be trees off to the west. (×109, L534969)
 - You are about to die due to heat prostration. (×96, L548182)
-- There is a sapphire-encrusted bracelet here. (×82, L534898)
-- There seems to be trees off to the south. (×61, L535253)
-- There seems to be trees off to the east. (×37, L535061)
+- There is a sapphire-encrusted bracelet here. (×83, L534898)
+- There seems to be trees off to the south. (×62, L535253)
+- There seems to be trees off to the east. (×40, L535061)
 - You have died! (×20, L548226)
 - Please press NEXT (×20, L548226)
+- Your candle is quite short. (×18, L1374635)
+- Your candle is out! (×6, L1375277)
 
 **Moves:**
 
 - `down`: -> Desert maze (L534929)
-- `east`: -> Desert maze (×298, L534898) / s (L782953) / ea (L783008)
-- `north`: -> Desert maze (×327, L534878) / -> Oasis (×10, L712648)
-- `south`: -> Desert maze (×327, L534888) / -> Oasis (×6, L722542)
+- `east`: -> Desert maze (×305, L534898) / s (L782953) / ea (L783008) / -> Oasis (L1383433)
+- `north`: -> Desert maze (×337, L534878) / -> Oasis (×10, L712648)
+- `south`: -> Desert maze (×338, L534888) / -> Oasis (×9, L722542)
 - `up`: -> Desert maze (×3, L534919)
-- `west`: -> Desert maze (×917, L534909) / -> Oasis (×51, L535337) / es (×2, L785253)
+- `west`: -> Desert maze (×950, L534909) / -> Oasis (×52, L535337) / es (×2, L785253)
 
 **Commands with a real reply:**
 
@@ -2139,7 +2160,7 @@ You are walking in a vast desert. (L534868)
 - `out`: Which way? (L1261755)
 - `read bible`: The bible in written in an unfamiliar language. (L1003598)
 - `take`: But there is nothing to take! (L1334425)
-- `take bracelet`: Taken! (×59, L534955) / You can't carry that much! (×4, L665639)
+- `take bracelet`: Taken! (×60, L534955) / You can't carry that much! (×4, L665639)
 - `turn off lamp`: Your gas lamp is now ! (×2, L534939)
 - `wave bell`: Waving the bell does nothing. (L1003602)
 - `xyzzy`: Nothing happens. (L1003586)
@@ -2152,14 +2173,14 @@ You are in a little maze of twisting passages. All different. (L324871)
 
 **Also seen in its text:**
 
-- You are in a twisting maze of little passages. (×565, L65038)
-- You are in a maze of twisting little passages. (×564, L71689)
-- You are in a maze of little twisting passages. (×562, L52836)
-- You are in a twisting little maze of passages. (×540, L52109)
-- You are in a little twisting maze of passages. (×532, L67811)
-- There is a Stradivarius here. (×490, L52109)
-- There is a sinister looking individual leaning against the wall nearby. (×176, L75039)
-- He doesn't look friendly! (×176, L75039)
+- You are in a twisting maze of little passages. (×577, L65038)
+- You are in a maze of twisting little passages. (×574, L71689)
+- You are in a maze of little twisting passages. (×568, L52836)
+- You are in a twisting little maze of passages. (×550, L52109)
+- You are in a little twisting maze of passages. (×538, L67811)
+- There is a Stradivarius here. (×492, L52109)
+- There is a sinister looking individual leaning against the wall nearby. (×179, L75039)
+- He doesn't look friendly! (×179, L75039)
 - Your lamp is getting dim. (×38, L484458)
 - Your lamp is getting dimmer. (×36, L484516)
 - Your candle is out! (×21, L1206755)
@@ -2170,22 +2191,23 @@ You are in a little maze of twisting passages. All different. (L324871)
 
 **Moves:**
 
-- `d`: -> Different mazes (×466, L480312) / -> Brink of pit (×25, L480436)
+- `d`: -> Different mazes (×473, L480312) / -> Brink of pit (×26, L480436)
 - `down`: -> Different mazes (×51, L324945) / You are in a twisting little maze of passages. (×6, L66028) / -> Brink of pit (×6, L325166) / You are in a maze of twisting little passages. (×3, L66391) / You are in a little twisting maze of passages. (×3, L66490) / You are in a little maze of twisting passages. (×3, L77416) / You are in a twisting maze of little passages. (L210374)
-- `e`: -> Different mazes (×423, L480399) / -> Brink of pit (×13, L565326)
+- `e`: -> Different mazes (×431, L480399) / -> Brink of pit (×14, L565326)
 - `east`: -> Different mazes (×56, L324847) / You are in a twisting maze of little passages. (×8, L65797) / You are in a maze of twisting little passages. (×7, L65467) / You are in a little maze of twisting passages. (×6, L66094) / You are in a little twisting maze of passages. (×5, L52274) / -> Brink of pit (×5, L210077) / You are in a twisting little maze of passages. (×4, L52968) / You are in a maze of little twisting passages. (×3, L67976)
-- `n`: -> Different mazes (×448, L480375) / -> Brink of pit (×18, L513180)
+- `n`: -> Different mazes (×457, L480375) / -> Brink of pit (×18, L513180)
 - `north`: -> Different mazes (×47, L325093) / You are in a maze of twisting little passages. (×16, L52175) / You are in a little maze of twisting passages. (×13, L52902) / You are in a maze of little twisting passages. (×13, L65401) / You are in a twisting maze of little passages. (×8, L53001) / You are in a little twisting maze of passages. (×7, L65731) / -> Brink of pit (×6, L207469) / You are in a twisting little maze of passages. (×5, L71788)
-- `s`: -> Different mazes (×431, L480387) / -> Brink of pit (×25, L483970) / Brink of pit You are on the brink of a thirty foot pit with a massive orange column down one wall. You could climb down here, but it is very unlikely that would be able to climb back up. The maze continues at this level. -------------------- screen erased -------------------- Different mazes You are in a little twisting maze of passages. All different. -------------------- screen erased -------------------- (L791302)
+- `s`: -> Different mazes (×440, L480387) / -> Brink of pit (×25, L483970) / Brink of pit You are on the brink of a thirty foot pit with a massive orange column down one wall. You could climb down here, but it is very unlikely that would be able to climb back up. The maze continues at this level. -------------------- screen erased -------------------- Different mazes You are in a little twisting maze of passages. All different. -------------------- screen erased -------------------- (L791302)
 - `south`: -> Different mazes (×54, L324908) / You are in a maze of little twisting passages. (×11, L53034) / You are in a little maze of twisting passages. (×9, L65863) / You are in a twisting maze of little passages. (×7, L77317) / You are in a maze of twisting little passages. (×6, L66655) / You are in a twisting little maze of passages. (×6, L67480) / You are in a little twisting maze of passages. (×5, L66127) / -> Brink of pit (×2, L207997)
-- `u`: -> Different mazes (×483, L480423) / -> Brink of pit (×13, L483136)
+- `u`: -> Different mazes (×493, L480423) / -> Brink of pit (×13, L483136)
 - `up`: -> Different mazes (×61, L324859) / You are in a twisting maze of little passages. (×7, L66193) / You are in a twisting little maze of passages. (×7, L66424) / You are in a maze of little twisting passages. (×6, L67249) / -> Brink of pit (×4, L52340) / You are in a little twisting maze of passages. (×4, L65335) / You are in a maze of twisting little passages. (×4, L66754) / You are in a little maze of twisting passages. (×4, L75369)
-- `w`: -> Different mazes (×583, L480062) / -> Brink of pit (×24, L480161)
+- `w`: -> Different mazes (×593, L480062) / -> Brink of pit (×24, L480161)
 - `west`: -> Different mazes (×79, L293144) / You are in a little maze of twisting passages. (×15, L52307) / You are in a maze of little twisting passages. (×12, L66160) / You are in a little twisting maze of passages. (×10, L68438) / You are in a twisting little maze of passages. (×9, L52869) / You are in a maze of twisting little passages. (×7, L66886) / You are in a twisting maze of little passages. (×4, L53067) / -> Brink of pit (×4, L76129)
 
 **Commands with a real reply:**
 
 - `[data]`: (inventory page) (L67777)
+- `[lab]`: You have no damage. Press NEXT (×3, L1366582)
 - `drop violin`: There is a Stradivarius here. (L1332796)
 - `fie`: You are in a twisting maze of little passages. Press SHIFT/HELP to quit this game, NEXT to continue fie (L212123)
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×8, L484569)
@@ -2203,7 +2225,7 @@ You are in a little maze of twisting passages. All different. (L324871)
 - `southeast`: You are in a little maze of twisting passages. There is a Stradivarius here. I'm sure you can come up with something better. (L65170) / You are in a maze of twisting little passages. I'm still confused. (L65500) / You are in a twisting maze of little passages. Huh? (L65830)
 - `southwest`: You are in a maze of little twisting passages. I'm sure you can come up with something better. (L65236) / You are in a maze of little twisting passages. Please, I have a limited vocabulary. (L65566) / You are in a little maze of twisting passages. I'm sure you can come up with something better. (L65896)
 - `take`: But there is nothing to take! (L1332792)
-- `take violin`: Taken! (×31, L52142)
+- `take violin`: Taken! (×33, L52142)
 - `turn off lamp`: Your gas lamp is now ! (L521326)
 - `turn on candle`: You don't have the matches! (L521321)
 - `turn on lamp`: Your gas lamp is already lit! (×8, L484574) / Done. (L521331)
@@ -2236,8 +2258,8 @@ You are in a large dingy room filled with small brown and yellow boxes. There is
 - `down`: You can't go that way! (×5, L88692)
 - `east`: You can't go that way! (×6, L88296) / There is an atomizer on the ground here. You can't go that way! (L109784)
 - `north`: You can't go that way! (×5, L88263)
-- `push next`: A door opens leading to the south. (×102, L9126) / Nothing happens. (×8, L93710) / -> Dingy box room (L493604) / A door opens leading to the south. Shifting in the midst of a thrust, the thief knocks you unconscious with the haft of his stilletto. You have died! Please press NEXT (L557868) / A door opens leading to the south. With a lightning throw right to the heart, the thief finishes you off. You have died! Please press NEXT (L1226687)
-- `south`: -> Bottom of shaft (×118, L9258) / You can't go that way! (×19, L88329) / -> Broken timbers (L516955) / Bottom of shaft You are in a small square room which is at the bottom of a long shaft. Passages lead north and south from here. -------------------- screen erased -------------------- (L516955)
+- `push next`: A door opens leading to the south. (×103, L9126) / Nothing happens. (×8, L93710) / -> Dingy box room (L493604) / A door opens leading to the south. Shifting in the midst of a thrust, the thief knocks you unconscious with the haft of his stilletto. You have died! Please press NEXT (L557868) / A door opens leading to the south. With a lightning throw right to the heart, the thief finishes you off. You have died! Please press NEXT (L1226687)
+- `south`: -> Bottom of shaft (×119, L9258) / You can't go that way! (×21, L88329) / -> Broken timbers (L516955) / Bottom of shaft You are in a small square room which is at the bottom of a long shaft. Passages lead north and south from here. -------------------- screen erased -------------------- (L516955)
 - `up`: You can't go that way! (×6, L88659)
 - `west`: You can't go that way! (×6, L88395)
 
@@ -2383,7 +2405,7 @@ You are in a large dingy room filled with small brown and yellow boxes. There is
 - `take lamp`: There is a rusty rod laying here with a star on it. Taken! (×3, L313869)
 - `take matches`: Taken! (L1205039)
 - `take refuse`: But there is nothing to take! (×2, L62190)
-- `take rod`: Taken! (×88, L8961) / Taken! The thief, being as descrete as possible, takes everything of value you have and leaves. (×3, L590593) / Taken! The stilletto flashes faster than you can follow, and blood wells from your leg. (×2, L498076) / But there is nothing to take! (L94964) / Taken! Raking his stilletto across your arm, the thief draws blood. (L557862) / Taken! Shifting in the midst of a thrust, the thief knocks you unconscious with the haft of his stilletto. You have died! Please press NEXT (L610560)
+- `take rod`: Taken! (×90, L8961) / Taken! The thief, being as descrete as possible, takes everything of value you have and leaves. (×3, L590593) / Taken! The stilletto flashes faster than you can follow, and blood wells from your leg. (×2, L498076) / But there is nothing to take! (L94964) / Taken! Raking his stilletto across your arm, the thief draws blood. (L557862) / Taken! Shifting in the midst of a thrust, the thief knocks you unconscious with the haft of his stilletto. You have died! Please press NEXT (L610560)
 - `take sphere`: There is a rusty rod laying here with a star on it. Taken! (×4, L302476)
 - `take sword`: There is a rusty rod laying here with a star on it. Taken! (×3, L313684) / There is a small pocket knife laying here. There is a small gas can sitting here. There is a rusty rod laying here with a star on it. Taken! (L289536)
 - `take trash`: But there is nothing to take! (L289303)
@@ -2434,11 +2456,11 @@ There is light coming in from a grate above your head. In front of you is a larg
 **Moves:**
 
 - `down`: You can't go that way! (L580484) / -> (in the dark) (L797202)
-- `east`: -> Hissing room (×98, L580246)
+- `east`: -> Hissing room (×100, L580246)
 - `north`: You can't go that way! (L580238)
 - `south`: You can't go that way! (×2, L580242)
-- `up`: -> Stream grate (×25, L580457)
-- `west`: -> River room (×34, L580417) / -> Dining room (L772745) / A pendulum just swept by and cut you in half. What a shame! You have died! Please press NEXT (L772850)
+- `up`: -> Stream grate (×27, L580457)
+- `west`: -> River room (×36, L580417) / -> Dining room (L772745) / A pendulum just swept by and cut you in half. What a shame! You have died! Please press NEXT (L772850)
 
 **Commands with a real reply:**
 
@@ -2473,10 +2495,10 @@ You are in what appears to have been the lair of a dinosaur. Large bones (some a
 
 - `down`: You can't go that way! (×2, L118601)
 - `east`: You can't go that way! (×2, L118469)
-- `north`: -> Ice room (×76, L14376) / -> (in the dark) (L650098)
+- `north`: -> Ice room (×78, L14376) / -> (in the dark) (L650098)
 - `south`: You can't go that way! (×2, L118436)
 - `up`: You can't go that way! (×2, L118568)
-- `west`: -> Temple (×72, L14706)
+- `west`: -> Temple (×73, L14706)
 
 **Commands with a real reply:**
 
@@ -2487,7 +2509,7 @@ You are in what appears to have been the lair of a dinosaur. Large bones (some a
 - `out`: Which way? (L440571)
 - `read bible`: You don't have the bible! (L1073001)
 - `take`: But there is nothing to take! (L1336751)
-- `take figurine`: Taken! (×37, L61728)
+- `take figurine`: Taken! (×38, L61728)
 - `take jade figurine`: Taken! (L14343)
 - `turn on lamp`: Your gas lamp is already lit! (L710573)
 - `wave rod`: Waving the rusty rod does nothing. (×2, L175820)
@@ -2520,7 +2542,7 @@ You are in a large open chamber shaped like a bell. The ceiling is too far above
 - `down`: You can't go that way! (×10, L316695)
 - `east`: You can't go that way! (×7, L316691)
 - `north`: You can't go that way! (×10, L316683)
-- `north-east`: -> Intersecting corridors (×97, L526129) / -eas -> Intersecting corridors (×2, L804262) / You have died! Please press NEXT (L519412) / -ea -> Intersecting corridors (L792196) / h-ea -> Intersecting corridors (L833458)
+- `north-east`: -> Intersecting corridors (×98, L526129) / -eas -> Intersecting corridors (×2, L804262) / You have died! Please press NEXT (L519412) / -ea -> Intersecting corridors (L792196) / h-ea -> Intersecting corridors (L833458)
 - `s`: -> Windy room (L480689)
 - `south`: -> Windy room (×25, L52572)
 - `up`: You can't go that way! (×6, L192794)
@@ -2590,23 +2612,24 @@ You are on the east band of a fissure slicing clear across the hall. The mist is
 
 **Also seen in its text:**
 
-- There is a crystal bridge spanning the fissure. (×64, L536196)
-- There is a sinister looking individual leaning against the wall nearby. (×6, L547467)
-- He doesn't look friendly! (×6, L547467)
+- There is a crystal bridge spanning the fissure. (×67, L536196)
+- There is a sinister looking individual leaning against the wall nearby. (×8, L547467)
+- He doesn't look friendly! (×8, L547467)
 - Your lamp is getting dim. (×2, L630237)
 - Your lamp is getting dimmer. (×2, L913443)
 
 **Moves:**
 
 - `down`: You can't go that way! (×2, L534479)
-- `east`: -> Pedestal room (×70, L534336)
+- `east`: -> Pedestal room (×72, L534336)
 - `north`: You can't go that way! (×2, L534328)
 - `south`: You can't go that way! (L534332)
 - `up`: You can't go that way! (×2, L534475)
-- `west`: -> West bank fissure (×63, L536166) / You can't go that way! (×5, L534471)
+- `west`: -> West bank fissure (×64, L536166) / You can't go that way! (×5, L534471)
 
 **Commands with a real reply:**
 
+- `[lab]`: You are damaged 9%. (You will heal one point for each turn.) Press NEXT (L1368093) / You have no damage. Press NEXT (L1382508)
 - `i see the light`: Good for you! (L1089324)
 - `jump`: Darn, you broke your neck when you hit the bottom. What a shame. You have died! Please press NEXT (L1183695)
 - `light candle`: You don't have the candle! (L1028249)
@@ -2616,7 +2639,7 @@ You are on the east band of a fissure slicing clear across the hall. The mist is
 - `take fissure`: But there is nothing to take! (L536209)
 - `take wrench`: But there is nothing to take! (L1002494)
 - `wave bell`: Waving the bell does nothing. (L1002669)
-- `wave rod`: A crystal bridge forms spanning the fissure! (×59, L536162) / A crystal bridge forms spanning the fissure! With a lightning throw right to the heart, the thief finishes you off. You have died! Please press NEXT (L751487) / You don't have the rusty rod! (L793429) / Waving the rusty rod does nothing. (L1127607)
+- `wave rod`: A crystal bridge forms spanning the fissure! (×60, L536162) / A crystal bridge forms spanning the fissure! With a lightning throw right to the heart, the thief finishes you off. You have died! Please press NEXT (L751487) / You don't have the rusty rod! (L793429) / Waving the rusty rod does nothing. (L1127607)
 - `xyzzy`: Nothing happens. (L1002652)
 
 **Not understood or no reply:** break wall, climb, close door, cross, dig with shovel, echo, enter, enter hades, exorcise ghost, exorcise the unknown implementors, in, knock on door, lie, listen, lower rope, ne, north-east, north-west, nw, open door, play violin, plover, pray, pray to the unknown implementors, push button, push lever, push wall, read between the lines, read sign, read wall, read writing, ring bell, rub mirror, se, set fire, slide, south-east, south-west, spray atomizer ×3, sw, swim, take bodies, the unknown implementors are godlike, tie rope, touch wall, unknown implementors, unlock door with keys
@@ -2641,7 +2664,7 @@ You are standing at the east end of a rainbow. The rainbow is shimmering before 
 - `north`: You can't go that way! (×7, L96120)
 - `south`: -> Moss room (×25, L14607)
 - `take`: But there is nothing to take! (L1336805) / -> East end rainbow (L1336835)
-- `up`: -> Top of rainbow (×52, L312376) / You can't go that way! (×14, L14574)
+- `up`: -> Top of rainbow (×53, L312376) / You can't go that way! (×14, L14574)
 - `west`: You can't go that way! (×9, L14541)
 
 **Commands with a real reply:**
@@ -2660,7 +2683,7 @@ You are standing at the east end of a rainbow. The rainbow is shimmering before 
 - `out`: Which way? (L440673)
 - `read bible`: You don't have the bible! (L1073162)
 - `read rod`: You can't read a rusty rod! (L96054)
-- `spray atomizer`: As you watch the rainbow, it takes on a solid form. (×42, L312331) / Nothing happens. (×3, L339312)
+- `spray atomizer`: As you watch the rainbow, it takes on a solid form. (×43, L312331) / Nothing happens. (×3, L339312)
 - `spray cup`: Nothing happens. (L776393)
 - `spray lamp`: Nothing happens. (L776389)
 - `spray rainbow with sword`: Nothing happens. (L776385)
@@ -2691,7 +2714,7 @@ You are at one end of a vast hall stretchin forward out of sight to the west. Th
 - `north`: -> East long hall (×18, L7673)
 - `south`: -> West long hall (×11, L7838)
 - `up`: You can't go that way! (×2, L84600)
-- `west`: -> West end vast hall (×10, L84534)
+- `west`: -> West end vast hall (×11, L84534)
 
 **Commands with a real reply:**
 
@@ -2723,7 +2746,7 @@ You are in a dense forest. You have tried to continue onward, but there doesn't 
 - `north`: You can't go that way! (×4, L227809)
 - `south`: You can't go that way! (×4, L227842) / You don't have the gas lamp! (L420278) / You can't go that way! You can't go that way! (L420437)
 - `up`: You can't go that way! (L227974)
-- `west`: -> Small building (×348, L227908)
+- `west`: -> Small building (×350, L227908)
 
 **Commands with a real reply:**
 
@@ -2736,7 +2759,7 @@ You are in a dense forest. You have tried to continue onward, but there doesn't 
 - `out`: Which way? (L437769)
 - `take`: But there is nothing to take! (L1329630)
 - `take lamp`: You can't go that way! (L419090)
-- `take sword`: Taken! (×340, L227743) / You can't go that way! (L419222) / ta [typed, not yet sent] ta (L1249439)
+- `take sword`: Taken! (×342, L227743) / You can't go that way! (L419222) / ta [typed, not yet sent] ta (L1249439)
 - `turn on lamp`: You can't go that way! You don't have the gas lamp! (L420311)
 - `wave rod`: Waving the rusty rod does nothing. (L1041637)
 
@@ -2754,7 +2777,7 @@ You are at the east end of a very long hall. There are exits going down, north a
 
 **Moves:**
 
-- `down`: -> West end vast hall (×80, L8135)
+- `down`: -> West end vast hall (×82, L8135)
 - `east`: You can't go that way! (×2, L84897)
 - `north`: -> West end vast hall (×5, L7739)
 - `south`: -> East end vast hall (×9, L7805)
@@ -2770,7 +2793,7 @@ You are at the east end of a very long hall. There are exits going down, north a
 - `light candle`: You don't have the candle! (L1026167)
 - `out`: Which way? (L455184)
 - `take`: But there is nothing to take! (L1334235)
-- `take shovel`: Taken! (×82, L7706)
+- `take shovel`: Taken! (×84, L7706)
 - `wave rod`: Waving the rusty rod does nothing. (×2, L172586)
 
 **Not understood or no reply:** break wall, climb, climb wall, close door, crawl, cross, dig here, dig hole, dig with shovel ×3, dig ×3, enter, enter wall, exorcise, exorcise ghost, exorcise the unknown implementors, in, knock, knock on door, lie, listen, lower rope, move wall, ne, north-east, north-west, northeast, northwest, nw, open door, open wall, play violin, plover, pray, push button, push lever, push wall, read sign, read wall, ring bell, rub mirror, se, set fire, shovel, sit, slide, south-east, south-west, squeeze, sw, swim, tie rope, touch wall, unlock door with keys, use shovel, xyzzq ×2
@@ -2790,7 +2813,7 @@ You are at the bottom of the eastern pit. There is a tiny little plant in the pi
 - `east`: You can't go that way! (×5, L80141)
 - `north`: You can't go that way! (×3, L80075)
 - `south`: You can't go that way! (×2, L80108)
-- `up`: You can't go that way! (×13, L80207) / -> Two pit room east (×11, L625113)
+- `up`: You can't go that way! (×13, L80207) / -> Two pit room east (×12, L625113)
 - `west`: You can't go that way! (×3, L80174)
 
 **Commands with a real reply:**
@@ -2811,14 +2834,14 @@ You are at the bottom of the eastern pit. There is a tiny little plant in the pi
 - `read bible`: The bible in written in an unfamiliar language. (L625089)
 - `take`: But there is nothing to take! (L1341927)
 - `take gas can`: But there is nothing to take! (L386080)
-- `take grail`: Taken! (×15, L80042)
+- `take grail`: Taken! (×16, L80042)
 - `take lamp`: But there is nothing to take! (L385618)
 - `take rope`: There is an extremely valuable grail here. Taken! (L1063227)
 - `take sword`: But there is nothing to take! (L385684)
 - `throw rope`: hits the fall and falls to the floor. There is a coil of rope. (L1063218)
 - `turn off lamp`: Your gas lamp is now ! (L386179)
 - `turn on lamp`: Your gas lamp is already lit! (L385816) / Done. (L386212)
-- `water plant`: The plant spurts into furious growth for a fiew seconds to a height of six feet. (×11, L625041) / The plant grows explosively, almost filling the bottom of the pit. It just barely reaches the edge of the pit. (×11, L625058) / Put you don't have any water! (×3, L80273)
+- `water plant`: The plant spurts into furious growth for a fiew seconds to a height of six feet. (×12, L625041) / The plant grows explosively, almost filling the bottom of the pit. It just barely reaches the edge of the pit. (×12, L625058) / Put you don't have any water! (×3, L80273)
 - `wave rod`: You don't have the rusty rod! (L1052565)
 - `xyzzy`: Nothing happens. (×2, L80339)
 
@@ -2839,7 +2862,7 @@ You are in a narrow passage leading east and west. There is a small hole in the 
 
 - `crawl into hole`: -> Chasm (L441799)
 - `down`: -> Chasm (×17, L9687)
-- `east`: -> Deep canyon (×360, L18274) / rawl into. east -> Deep canyon (L1308651)
+- `east`: -> Deep canyon (×362, L18274) / rawl into. east -> Deep canyon (L1308651)
 - `look`: -> Chasm (L1324850)
 - `north`: You can't go that way! (×5, L86547) / You can't go that way! Raking his stilletto across your arm, the thief draws blood. (L239461)
 - `south`: You can't go that way! (×4, L86580) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (L239494)
@@ -2868,7 +2891,7 @@ You are in a large room with a ceiling which cannot be detected from the ground.
 
 **Also seen in its text:**
 
-- In fact, it is impossible to hear yourself think. (×172, L16787)
+- In fact, it is impossible to hear yourself think. (×174, L16787)
 - There is a sinister looking individual leaning against the wall nearby. (×23, L24215)
 - He doesn't look friendly! (×23, L24215)
 - Your lamp is getting dimmer. (×3, L542611)
@@ -2877,21 +2900,22 @@ You are in a large room with a ceiling which cannot be detected from the ground.
 **Moves:**
 
 - `down`: You can't go that way! (L117182)
-- `east`: -> Riddle room (×167, L17183) / ea [typed, not yet sent] ea (L1343432)
+- `east`: -> Riddle room (×171, L17183) / ea [typed, not yet sent] ea (L1343432)
 - `north`: -> Two pit room east (×7, L16853) / north (L174137)
-- `south`: -> Two pit room west (×178, L17249) / south (×5, L174203)
+- `south`: -> Two pit room west (×181, L17249) / south (×5, L174203)
 - `up`: You can't go that way! (L117149)
 - `west`: You can't go that way! (L117116)
 
 **Commands with a real reply:**
 
 - `climb`: climb (L307603)
-- `echo`: The acoustics of the room changes sharply. (×147, L16820)
+- `echo`: The acoustics of the room changes sharply. (×149, L16820)
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (L1084630)
 - `i see the light`: Good for you! (L1084640)
 - `jump`: jump (L307595)
 - `light candle`: You don't have the candle! (L1012850)
 - `out`: Which way? (L462230)
+- `score`: score (L1380914)
 - `take`: But there is nothing to take! (L1336252)
 - `turn on lamp`: Your gas lamp is already lit! (L1084635)
 - `wave rod`: wave rod (×3, L174104) / Waving the rusty rod does nothing. (×2, L174731)
@@ -2910,13 +2934,13 @@ You're in a small chamber lit by an eerie green light. An extremely narrow tunne
 
 **Moves:**
 
-- `down`: You can't go that way! (×31, L763856)
+- `down`: You can't go that way! (×33, L763856)
 - `east`: You can't go that way! (L536708)
-- `north`: -> Dark-room (×55, L536675)
+- `north`: -> Dark-room (×57, L536675)
 - `south`: You can't go that way! (L536704)
-- `up`: You can't go that way! (×31, L763852)
+- `up`: You can't go that way! (×33, L763852)
 - `west`: -> Alcove (×4, L536712)
-- `woof`: -> Alcove (×54, L536850)
+- `woof`: -> Alcove (×55, L536850)
 
 **Commands with a real reply:**
 
@@ -2950,9 +2974,9 @@ You are in a room which looks like an egyptian tomb. There are passages leading 
 
 - `down`: You can't go that way! (×17, L192365)
 - `e`: -> Windy room (L480720)
-- `east`: -> Windy room (×126, L152612)
+- `east`: -> Windy room (×128, L152612)
 - `north`: You can't go that way! (×17, L192431)
-- `south`: -> Granite wall (×131, L52704) / That's silly. -> Granite wall (L486116)
+- `south`: -> Granite wall (×133, L52704) / That's silly. -> Granite wall (L486116)
 - `up`: You can't go that way! (×18, L152513)
 - `west`: You can't go that way! (×14, L192398)
 
@@ -2980,7 +3004,7 @@ You are in a room which looks like an egyptian tomb. There are passages leading 
 - `take`: But there is nothing to take! (L1333315)
 - `take beautiful statue`: Taken! (L1051201)
 - `take rope`: Taken! (L208493)
-- `take statue`: Taken! (×36, L52638)
+- `take statue`: Taken! (×38, L52638)
 - `throw rope`: There is a coil of rope. hits the fall and falls to the floor. (L208460)
 - `turn off candle`: Your candle is now ! (×4, L643239) / Your candle is already out! (L1207153)
 - `turn off lamp`: Your gas lamp is now ! (×2, L521181)
@@ -3015,14 +3039,14 @@ You are in what appears to be an elevator. To your left is the remains of a cont
 - `down`: You can't go that way! (×2, L168835)
 - `east`: You can't go that way! (×2, L168637)
 - `north`: You can't go that way! (×2, L168571)
-- `out`: -> Curtain of light (×171, L37227) / You can't exit from a moving elevator! (×2, L164791)
+- `out`: -> Curtain of light (×172, L37227) / You can't exit from a moving elevator! (×2, L164791)
 - `south`: You can't go that way! (L391904)
 - `up`: You can't go that way! (×4, L164810)
 - `west`: You can't go that way! (×2, L168703)
 
 **Commands with a real reply:**
 
-- `(between commands)`: Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion There is an atomizer on the ground here. (×83, L515934) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion There is an atomizer on the ground here. (×33, L649648) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion (×3, L626286) / You can't exit from a moving elevator! (×2, L164802) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. growing shorter. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the growing shorter. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. growing shorter. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion growing shorter. (L642298) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion There is an atomizer on the ground here. getting dimmer. (L698112) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the getting dimmer. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. getting dimmer. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion There is an atomizer on the ground here. getting dimmer. (L760893) / gas lamp is already lit! Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion There is an atomizer on the ground here. (L1157237)
+- `(between commands)`: Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion There is an atomizer on the ground here. (×83, L515934) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion There is an atomizer on the ground here. (×35, L649648) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion (×3, L626286) / You can't exit from a moving elevator! (×2, L164802) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. growing shorter. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the growing shorter. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. growing shorter. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion growing shorter. (L642298) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion There is an atomizer on the ground here. getting dimmer. (L698112) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the getting dimmer. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. getting dimmer. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion There is an atomizer on the ground here. getting dimmer. (L760893) / gas lamp is already lit! Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. There is a low hum for a second, and then the door slides open to reveal a small chamber about 8 feet You are in what appears to be an elevator. To your left is the remains of a control panel. Some previous adventurer must have smashed the panel with his sword. As you turn to look around you, the door that you entered through closes, and the elevator starts to move down. Almost as sudden as it started to move, it stops and reverses travel. This motion There is an atomizer on the ground here. (L1157237)
 - `break panel`: Taken! (L255916)
 - `close panel`: Taken! (L256015)
 - `connect panel`: Taken! (L255685)
@@ -3049,7 +3073,7 @@ You are in what appears to be an elevator. To your left is the remains of a cont
 - `smell atomizer`: The book is now open. (L108959)
 - `stop elevator`: You can't go that way! (L164916)
 - `take`: But there is nothing to take! (L1341781)
-- `take atomizer`: Taken! (×145, L37161) / But there is nothing to take! (×4, L626310)
+- `take atomizer`: Taken! (×146, L37161) / But there is nothing to take! (×4, L626310)
 - `take brick`: Taken! (L168505)
 - `take cup`: Taken! (×2, L256148)
 - `touch panel`: Taken! (L255949)
@@ -3057,7 +3081,7 @@ You are in what appears to be an elevator. To your left is the remains of a cont
 - `turn panel`: Taken! (L255784)
 - `wait`: Taken! (L256181)
 - `wave rod`: Waving the rusty rod does nothing. (L494464)
-- `why me lord?`: The elevator stops and the door opens. You can now exit. (And I would do it in a hurry if I were you!) (×175, L37194) / d? The elevator stops and the door opens. You can now exit. (And I would do it in a hurry if I were you!) o (L39419) / d? The elevator stops and the door opens. You can now exit. (And I would do it in a hurry if I were you!) (L226138)
+- `why me lord?`: The elevator stops and the door opens. You can now exit. (And I would do it in a hurry if I were you!) (×176, L37194) / d? The elevator stops and the door opens. You can now exit. (And I would do it in a hurry if I were you!) o (L39419) / d? The elevator stops and the door opens. You can now exit. (And I would do it in a hurry if I were you!) (L226138)
 - `wire panel`: Taken! (L255982)
 - `xyzzy`: Nothing happens. (×3, L1007483)
 
@@ -3077,7 +3101,7 @@ The canyon runs into a mass of boulders -- Dead end! There is a bible laying her
 **Moves:**
 
 - `down`: You can't go that way! (L536561)
-- `east`: -> Tall e/w canyon (×64, L536499)
+- `east`: -> Tall e/w canyon (×65, L536499)
 - `north`: You can't go that way! (L536491)
 - `south`: You can't go that way! (L536495)
 - `up`: You can't go that way! (L536557)
@@ -3102,7 +3126,7 @@ The canyon runs into a mass of boulders -- Dead end! There is a bible laying her
 - `read bible`: The bible in written in an unfamiliar language. (×15, L536569) / You don't have the bible! (×6, L1002852)
 - `read sphere`: You can't read a crystal sphere! (L1173732)
 - `take`: But there is nothing to take! (L1333773)
-- `take bible`: Taken! (×60, L536565) / There is a shiny crystal sphere here. Taken! (×2, L1299554)
+- `take bible`: Taken! (×61, L536565) / There is a shiny crystal sphere here. Taken! (×2, L1299554)
 - `take sphere`: Taken! (×3, L1173788)
 - `turn off lamp`: Your gas lamp is now ! (L1173792)
 - `turn on lamp`: Done. (L1173810)
@@ -3127,7 +3151,7 @@ There are many old machines here of unknown uses. The only exit is to the north.
 
 - `down`: You can't go that way! (L616045)
 - `east`: You can't go that way! (L616033)
-- `north`: -> Glass hall (×25, L615990)
+- `north`: -> Glass hall (×26, L615990)
 - `south`: You can't go that way! (L616029)
 - `up`: You can't go that way! (L616041)
 - `west`: You can't go that way! (L616037)
@@ -3144,7 +3168,7 @@ There are many old machines here of unknown uses. The only exit is to the north.
 - `read bible`: The bible in written in an unfamiliar language. (L795974)
 - `read machine`: Read what? (L796043)
 - `take`: But there is nothing to take! (L1335003)
-- `take trident`: Taken! (×17, L617273)
+- `take trident`: Taken! (×18, L617273)
 - `turn on machine`: Light what? (L796015)
 - `turn on machines`: Light what? (L796019)
 - `wave rod`: Waving the rusty rod does nothing. (L795986)
@@ -3165,11 +3189,11 @@ You are in a small featureless room. There are no apparent exits. (L10216)
 
 **Moves:**
 
-- `down`: You can't go that way! (×17, L740797)
-- `east`: You can't go that way! (×91, L10249) / -> Bag room (×54, L25799) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (L428926)
+- `down`: You can't go that way! (×18, L740797)
+- `east`: You can't go that way! (×91, L10249) / -> Bag room (×55, L25799) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (L428926)
 - `north`: -> Bag room (×38, L34946) / You can't go that way! (×4, L10348)
-- `south`: You can't go that way! (×139, L25634) / -> Bag room (×44, L10381) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (×3, L628093) / You can't go that way! A quick thrust pinks your left arm, and blood starts to trickle down. (L428893) / You can't go that way! With a lightning throw right to the heart, the thief finishes you off. You have died! Please press NEXT (L1047857)
-- `up`: You can't go that way! (×17, L740793)
+- `south`: You can't go that way! (×140, L25634) / -> Bag room (×44, L10381) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (×3, L628093) / You can't go that way! A quick thrust pinks your left arm, and blood starts to trickle down. (L428893) / You can't go that way! With a lightning throw right to the heart, the thief finishes you off. You have died! Please press NEXT (L1047857)
+- `up`: You can't go that way! (×18, L740793)
 - `west`: -> Bag room (×52, L36423) / You can't go that way! (×39, L25766)
 
 **Commands with a real reply:**
@@ -3237,8 +3261,8 @@ The room is filled with brilliant flashing lights. If is hard to see the opening
 
 - `down`: You can't go that way! (L580561)
 - `east`: -> Bat room (×13, L580521)
-- `north`: -> Skeleton room (×75, L580271) / -> (in the dark) (L964886)
-- `south`: -> Hissing room (×68, L580301) / -> (in the dark) (L980366)
+- `north`: -> Skeleton room (×77, L580271) / -> (in the dark) (L964886)
+- `south`: -> Hissing room (×70, L580301) / -> (in the dark) (L980366)
 - `up`: You can't go that way! (L580557)
 - `west`: You can't go that way! (L580553)
 
@@ -3272,7 +3296,7 @@ The current is very strong here! Your feet are slipping along the bed of the riv
 
 - `down`: -> Waterfall (L806075)
 - `east`: -> Waterfall (L383433)
-- `north`: -> Waterfall (×233, L5671) / -> Foggy mist (L785797)
+- `north`: -> Waterfall (×235, L5671) / -> Foggy mist (L785797)
 - `south`: -> Waterfall (L231439)
 - `up`: -> Waterfall (L805611)
 - `west`: -> Waterfall (L805345)
@@ -3286,7 +3310,7 @@ The current is very strong here! Your feet are slipping along the bed of the riv
 - `out`: Which way? (L1263379)
 - `swim`: The current is far to strong for you. You are being carried by it farther down stream. Press NEXT (L1052704)
 - `take`: But there is nothing to take! (L1329843)
-- `turn on lamp`: Done. -> Foggy mist (×176, L519609) / Done. (×32, L765440) / Your gas lamp is already lit! (×2, L785844) / l (L785793)
+- `turn on lamp`: Done. -> Foggy mist (×178, L519609) / Done. (×32, L765440) / Your gas lamp is already lit! (×2, L785844) / l (L785793)
 - `wave rod`: You don't have the rusty rod! (L1052691)
 
 **Not understood or no reply:** climb, close door, cross, dig with shovel, dive, enter, exorcise the unknown implementors, in, jump, knock on door, leap, lie, listen, lower rope, ne, north-east, north-west, nw, push button, push lever, push wall, read sign, read wall, ring bell, rub mirror, se, set fire, slide, south-east, south-west, sw, tie rope, touch wall, unlock door with keys
@@ -3303,11 +3327,11 @@ The path forks here. The left fork leads north. A dull rumbling seems to get lou
 **Moves:**
 
 - `down`: You can't go that way! (L127412) / You can't go that way! T (L234179)
-- `east`: -> Slippery room (×79, L56269)
-- `north`: -> Warm walls (×149, L56104)
+- `east`: -> Slippery room (×81, L56269)
+- `north`: -> Warm walls (×151, L56104)
 - `south`: You can't go that way! (×3, L127214)
 - `up`: You can't go that way! (L127379) / You can't go that way! T (L234146)
-- `west`: -> Rumbling east/west (×146, L56368)
+- `west`: -> Rumbling east/west (×148, L56368)
 
 **Commands with a real reply:**
 
@@ -3329,13 +3353,15 @@ The road comes to a fork with roads going north, south, and east. There is a sig
 **Also seen in its text:**
 
 - You can't go that way! (L408888)
+- Your candle is quite short. (L1374907)
+- Your candle is out! (L1375405)
 
 **Moves:**
 
 - `down`: You can't go that way! (L229129) / You can't go that way! -> Fork in road (L408456)
-- `east`: -> Outside building (×274, L5308)
-- `north`: -> Orchard (×278, L4284) / -> Fork in road (L778438)
-- `south`: -> Desert (×55, L4912) / You can't go that way! -> Fork in road (L408656) / -> Fork in road (L408921)
+- `east`: -> Outside building (×283, L5308)
+- `north`: -> Orchard (×281, L4284) / -> Fork in road (L778438)
+- `south`: -> Desert (×58, L4912) / You can't go that way! -> Fork in road (L408656) / -> Fork in road (L408921)
 - `take gas can`: -> Orchard (L408057)
 - `turn off lamp`: -> Desert (L408255)
 - `up`: You can't go that way! (L229096) / You can't go that way! [typed, not yet sent] n (L408921)
@@ -3377,9 +3403,9 @@ You are in a giant room where the ceiling is too far up to see with the light av
 - `down`: You can't go that way! (L104401)
 - `east`: You can't go that way! (L104269)
 - `north`: You can't go that way! (L104170)
-- `south`: -> Paper room (×119, L43060)
+- `south`: -> Paper room (×121, L43060)
 - `up`: You can't go that way! (L104368)
-- `west`: -> Anteroom (×143, L42894)
+- `west`: -> Anteroom (×145, L42894)
 
 **Commands with a real reply:**
 
@@ -3398,7 +3424,7 @@ You are in a giant room where the ceiling is too far up to see with the light av
 - `light torch`: Turn on a torch? (×2, L123334)
 - `out`: Which way? (L463363)
 - `take`: But there is nothing to take! (L1332514)
-- `take torch`: Taken! (×39, L42861)
+- `take torch`: Taken! (×41, L42861)
 - `turn off lamp`: Your gas lamp is now ! (L537450)
 - `turn on lamp`: Your lamp is out of gas! (L497030) / Done. -> Anteroom (L537465)
 - `turn on torch`: Turn on a torch? (L123400)
@@ -3419,8 +3445,8 @@ You are in a hallway of opaque glass which runs north to south. (L581072)
 
 - `down`: You can't go that way! (L616013)
 - `east`: You can't go that way! (L616001)
-- `north`: -> Carpet room (×26, L581083)
-- `south`: -> Factory (×25, L615976)
+- `north`: -> Carpet room (×27, L581083)
+- `south`: -> Factory (×26, L615976)
 - `up`: You can't go that way! (L616009)
 - `west`: You can't go that way! (L616005)
 
@@ -3452,19 +3478,19 @@ You are in a small chamber, which appears to have been part of a coal mine. On t
 
 - `down`: You can't go that way! (×11, L316793)
 - `east`: -> Different mazes (×23, L52836)
-- `north`: -> Egyptian tomb (×109, L152381)
+- `north`: -> Egyptian tomb (×111, L152381)
 - `south`: You can't go that way! (×5, L324757)
 - `up`: You can't go that way! (×3, L324765)
 - `west`: You can't go that way! (×6, L324761)
 
 **Commands with a real reply:**
 
-- `(between commands)`: You are in a small chamber, which appears to have been part of a coal mine. On the south wall of the chamber the letters "GRANITE WALL" are etched in the rock. To the east is a long passage, and to the north is a small opening. (×87, L525906) / You are in a small chamber, which appears to have been part of a coal mine. On the south wall of the chamber the letters "GRANITE WALL" are etched in the rock. To the east is a long passage, and to the north is a small opening. There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×5, L681636) / You are in a small chamber, which appears to have been part of a coal mine. On the south wall of the chamber the letters "GRANITE WALL" are etched in the rock. To the east is a long passage, and to the north is a small opening. There is a faint map. There is a coil of rope. (L525871) / You are in a small chamber, which appears to have been part of a coal mine. On the south wall of the chamber the letters "GRANITE WALL" are etched in the rock. To the east is a long passage, and to the north is a small opening. getting dimmer. (L1109228) / [typed, not yet sent] take r (L1345367) / [typed, not yet sent] ta (L1345379) / [typed, not yet sent] (L1345394)
+- `(between commands)`: You are in a small chamber, which appears to have been part of a coal mine. On the south wall of the chamber the letters "GRANITE WALL" are etched in the rock. To the east is a long passage, and to the north is a small opening. (×89, L525906) / You are in a small chamber, which appears to have been part of a coal mine. On the south wall of the chamber the letters "GRANITE WALL" are etched in the rock. To the east is a long passage, and to the north is a small opening. There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×5, L681636) / You are in a small chamber, which appears to have been part of a coal mine. On the south wall of the chamber the letters "GRANITE WALL" are etched in the rock. To the east is a long passage, and to the north is a small opening. There is a faint map. There is a coil of rope. (L525871) / You are in a small chamber, which appears to have been part of a coal mine. On the south wall of the chamber the letters "GRANITE WALL" are etched in the rock. To the east is a long passage, and to the north is a small opening. getting dimmer. (L1109228) / [typed, not yet sent] take r (L1345367) / [typed, not yet sent] ta (L1345379) / [typed, not yet sent] (L1345394)
 - `[data]`: (inventory page) (L75798)
 - `drop map`: There is a faint map. (L1333352)
 - `drop rope`: There is a coil of rope. (L1333356)
 - `i see the light`: Good for you! (L1085568)
-- `inventory`: (inventory page) (×95, L525856) / or (×8, L873091) / tor (×6, L856375) / ntor (L750375) / nventor (L1068171) / inventor (L1139941) / nto (L1173072) / t (L1187145) / Taken! (L1345370) / [typed, not yet sent] (L1345397)
+- `inventory`: (inventory page) (×97, L525856) / or (×8, L873091) / tor (×6, L856375) / ntor (L750375) / nventor (L1068171) / inventor (L1139941) / nto (L1173072) / t (L1187145) / Taken! (L1345370) / [typed, not yet sent] (L1345397)
 - `light candle`: The candle is lit. (L643258)
 - `look in mirror`: You don't have the crystal sphere! (×2, L521223)
 - `out`: Which way? (L464573)
@@ -3472,8 +3498,8 @@ You are in a small chamber, which appears to have been part of a coal mine. On t
 - `read map`: The map has seemingly meaningless lines drawn on it. (×2, L52803)
 - `read violin`: You can't read a fancy violin! (L503157)
 - `take`: But there is nothing to take! (L1333348)
-- `take map`: There is a coil of rope. Taken! (×99, L477317) / Taken! (×7, L52770) / Taken! T (L152348)
-- `take rope`: Taken! (×103, L52737) / There is a faint map. Taken! (×2, L292255) / Taken! The thief, being as descrete as possible, takes everything of value you have and leaves. (L152315) / Taken! take r [typed, not yet sent] take r (L1345361) / ta [typed, not yet sent] ta (L1345374) / But there is nothing to take! [typed, not yet sent] (L1345389) / But there is nothing to take! (L1345401)
+- `take map`: There is a coil of rope. Taken! (×101, L477317) / Taken! (×7, L52770) / Taken! T (L152348)
+- `take rope`: Taken! (×105, L52737) / There is a faint map. Taken! (×2, L292255) / Taken! The thief, being as descrete as possible, takes everything of value you have and leaves. (L152315) / Taken! take r [typed, not yet sent] take r (L1345361) / ta [typed, not yet sent] ta (L1345374) / But there is nothing to take! [typed, not yet sent] (L1345389) / But there is nothing to take! (L1345401)
 - `turn off candle`: Your candle is now ! (L643330)
 - `turn off lamp`: Your gas lamp is now ! (×2, L521261)
 - `turn on candle`: You don't have the matches! (L521256)
@@ -3506,10 +3532,10 @@ There is a groove running from one end of this room to the other. There are exit
 
 - `down`: You can't go that way! (L580505)
 - `east`: -> Aura room (×57, L580318)
-- `north`: -> Flashing room (×79, L580259)
+- `north`: -> Flashing room (×81, L580259)
 - `south`: You can't go that way! (L580314)
 - `up`: You can't go that way! (L580501)
-- `west`: -> Dining room (×92, L580403) / A pendulum just swept by and cut you in half. What a shame! You have died! Please press NEXT (L1279857)
+- `west`: -> Dining room (×94, L580403) / A pendulum just swept by and cut you in half. What a shame! You have died! Please press NEXT (L1279857)
 
 **Commands with a real reply:**
 
@@ -3528,20 +3554,21 @@ There is a hose which emerges from the center of this room. There are exits to t
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×3, L1044934)
-- He doesn't look friendly! (×3, L1044934)
+- There is a sinister looking individual leaning against the wall nearby. (×4, L1044934)
+- He doesn't look friendly! (×4, L1044934)
 
 **Moves:**
 
 - `down`: You can't go that way! (L616429)
 - `east`: You can't go that way! (L616417)
-- `north`: -> Padded room (×18, L616355)
+- `north`: -> Padded room (×20, L616355)
 - `south`: -> Spiral room (×14, L616395)
 - `up`: You can't go that way! (L616425)
 - `west`: You can't go that way! (L616421)
 
 **Commands with a real reply:**
 
+- `[lab]`: You have no damage. Press NEXT (L1383979)
 - `drop bottle`: There is a bottle of water here. (L1335236)
 - `fill cup`: Fill a tin cup? (L795899)
 - `i see the light`: Good for you! (L1090744)
@@ -3552,7 +3579,7 @@ There is a hose which emerges from the center of this room. There are exits to t
 - `out`: Which way? (L1263087)
 - `read bible`: The bible in written in an unfamiliar language. (L795838)
 - `take`: But there is nothing to take! (L1335232)
-- `take bottle`: Taken! (×16, L616351)
+- `take bottle`: Taken! (×18, L616351)
 - `take hose`: Do you always take hose? (L795879)
 - `turn on hose`: Do you always turn on hose? (L795884)
 - `wave rod`: Waving the rusty rod does nothing. (L795850)
@@ -3578,7 +3605,7 @@ You are in a small chamber about 10x10x10 feet. The walls, ceiling and floor are
 - `north`: You can't go that way! (×2, L119657) / You are taking a great risk staying here. (L118700)
 - `south`: -> Dinosaur room (×27, L14673)
 - `up`: You can't go that way! (×2, L119723)
-- `west`: -> Moss room (×73, L14409)
+- `west`: -> Moss room (×75, L14409)
 
 **Commands with a real reply:**
 
@@ -3623,16 +3650,16 @@ You are at an interscention of corridors leading in all directions. (L42696)
 **Moves:**
 
 - `down`: You can't go that way! (×3, L43357)
-- `east`: -> Large steel door (×213, L43192)
+- `east`: -> Large steel door (×216, L43192)
 - `north`: -> Pretty room (×19, L42729)
-- `south`: -> Stalactite room (×121, L43126)
+- `south`: -> Stalactite room (×123, L43126)
 - `up`: You can't go that way! (×3, L43324)
-- `west`: -> Paper room (×129, L43258)
+- `west`: -> Paper room (×131, L43258)
 
 **Commands with a real reply:**
 
 - `i see the light`: Good for you! (L1084956)
-- `inventory`: (inventory page) (×90, L526140) / or (×6, L792208) / tor (×2, L973758) / en (L1068252) / inv (L1109307) / ntor (L1150776) / in [typed, not yet sent] in (L1345486)
+- `inventory`: (inventory page) (×91, L526140) / or (×6, L792208) / tor (×2, L973758) / en (L1068252) / inv (L1109307) / ntor (L1150776) / in [typed, not yet sent] in (L1345486)
 - `light candle`: You don't have the candle! (L1013535)
 - `move corridor`: Move what? (L463813)
 - `open corridor`: Open what? (L463817)
@@ -3649,25 +3676,26 @@ Oops, a grue just walked up and ate you. Shucks. You have died! Please press NEX
 
 **Also seen in its text:**
 
-- The water has put your light source out. (×123, L53889)
-- You can't see a thing. (×111, L1569)
-- I would be very careful if I were you. (×111, L1569)
-- It has been said that grues love adventurers. (×60, L53889)
-- I would find a light fast if I were you. (×60, L53889)
-- It is now pitch dard. (×55, L3748)
-- If you proceed, you will likely be eaten by a grue. (×55, L3748)
+- The water has put your light source out. (×124, L53889)
+- You can't see a thing. (×113, L1569)
+- I would be very careful if I were you. (×113, L1569)
+- It has been said that grues love adventurers. (×61, L53889)
+- I would find a light fast if I were you. (×61, L53889)
+- It is now pitch dard. (×56, L3748)
+- If you proceed, you will likely be eaten by a grue. (×56, L3748)
 - Don't you know that grues like the dark? (×50, L43654)
 - Don't be surprised if you meet up with one. (×50, L43654)
 - There is a sinister looking individual leaning against the wall nearby. (L927424)
 - He doesn't look friendly! (L927424)
+- Your candle is out! (L1375244)
 
 **Moves:**
 
 - `down`: Since you have no light, itis very hard to distinguish what is in the area. (L264234)
-- `east`: -> (in the dark) (×6, L927436) / You can't go that way! (×3, L44677) / Since you have no light, itis very hard to distinguish what is in the area. (×2, L122740) / -> Dam (L44446) / as (L936016)
+- `east`: -> (in the dark) (×6, L927436) / You can't go that way! (×3, L44677) / Since you have no light, itis very hard to distinguish what is in the area. (×2, L122740) / -> Dam (L44446) / as (L936016) / -> Surface room (L1375261)
 - `north`: You can't go that way! (×60, L44644) / Since you have no light, itis very hard to distinguish what is in the area. (×3, L123202) / -> Small pit (×3, L1030200) / -> Curtain of light (×2, L122839) / -> Cellar (×2, L241837) / -> (in the dark) (×2, L406491) / Since you have no light, itis very hard to distinguish what is in the area. You can't go that way! (L242134) / -> Platform (L445441) / This isn't an emergency! (L538943)
 - `south`: Since you have no light, itis very hard to distinguish what is in the area. (×4, L242200) / -> (in the dark) (×4, L497059) / -> Curtain of light (×2, L241903) / -> East end rainbow (L650118)
-- `turn on lamp`: Done. -> Underground reservoir (×104, L521780) / -> Underground reservoir (×14, L53922) / Done. (×3, L1030196) / Your lamp is out of gas! (×2, L275268) / Done. -> Platform (×2, L475559) / -> Top steep incline (L43720) / -> Giant room (L123268) / -> Cave below mountain (L135908) / Done. -> Broken timbers (L286642) / Done. -> Circular chamber (below the dome) (L537170) / Done. -> Giant room (L537499)
+- `turn on lamp`: Done. -> Underground reservoir (×105, L521780) / -> Underground reservoir (×14, L53922) / Done. (×3, L1030196) / Your lamp is out of gas! (×2, L275268) / Done. -> Platform (×2, L475559) / -> Top steep incline (L43720) / -> Giant room (L123268) / -> Cave below mountain (L135908) / Done. -> Broken timbers (L286642) / Done. -> Circular chamber (below the dome) (L537170) / Done. -> Giant room (L537499)
 - `up`: You can't go that way! (L650468) / -> (in the dark) (L654128)
 - `west`: -> (in the dark) (×6, L406491) / You can't go that way! (×2, L44743) / Since you have no light, itis very hard to distinguish what is in the area. (L122542) / -> Cellar (L650502)
 
@@ -3675,12 +3703,15 @@ Oops, a grue just walked up and ate you. Shucks. You have died! Please press NEX
 
 - `(between commands)`: gas lamp is now ! You can't see a thing. I would be very careful if I It has been said that grues love adventurers. I would find a light fast if I were you. (L654151)
 - `[lab]`: You have no damage. Press NEXT (L3714)
+- `dig with shovel`: As soon as you start digging, the wall caves in exposing a low sloping passage to the east. (L1375256)
 - `drop knife`: There is a small pocket knife laying here. Taken! (×29, L1800) / There is a small pocket knife laying here. (L1602) / There is a small pocket knife laying here. You have a score of 58 points (in 28 turns). This ranks you as a Novice Adventurer. (L1734)
 - `fie`: Press SHIFT/HELP to quit this game, NEXT to continue fie (L275275)
 - `fill cup with oil`: The cup is now full of oil. (L122641)
 - `fill lamp`: You don't have a gas can. (×2, L44347) / Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×2, L122674) / Press NEXT -> (in the dark) (L275256) / The gas can is empty. (L654157)
 - `get gas can`: But there is nothing to take! (L44578)
 - `inventory`: (inventory page) (×3, L275243)
+- `light candle`: The candle is lit. -> Cave below mountain (L1373407)
+- `light matches`: Done. -> (in the dark) (L1373396)
 - `oil hinges`: The oil seems to be loosening up the hinges. (L123037)
 - `open door`: The door easily swings open. (L123070)
 - `quit`: Press SHIFT/HELP to quit this game, NEXT to continue quit (L3781)
@@ -3700,7 +3731,7 @@ You are in a large room where all the walls are made of steel. In the east wall 
 
 **Also seen in its text:**
 
-- There is a closed door in the west wall. (×318, L16457)
+- There is a closed door in the west wall. (×320, L16457)
 - There is a sinister looking individual leaning against the wall nearby. (×26, L361805)
 - He doesn't look friendly! (×26, L361805)
 - Your lamp is getting dim. (×7, L241012)
@@ -3712,11 +3743,11 @@ You are in a large room where all the walls are made of steel. In the east wall 
 **Moves:**
 
 - `down`: You can't go that way! (×7, L97836)
-- `east`: -> Chasm (×280, L16556)
+- `east`: -> Chasm (×284, L16556)
 - `north`: You can't go that way! (×35, L240847)
 - `south`: You can't go that way! (×34, L97803) / -> Stalactite room (L788222)
 - `up`: You can't go that way! (×4, L97869)
-- `west`: -> Intersecting corridors (×246, L42696) / You can't go that way! (×12, L42465)
+- `west`: -> Intersecting corridors (×249, L42696) / You can't go that way! (×12, L42465)
 
 **Commands with a real reply:**
 
@@ -3726,8 +3757,8 @@ You are in a large room where all the walls are made of steel. In the east wall 
 - `kill thief with sword`: The thief, being as descrete as possible, takes everything of value you have and leaves. (L1306680)
 - `kill witch`: Fight who and with what? (L349393)
 - `light candle`: You don't have the candle! (L1013487)
-- `oil hinges`: The oil seems to be loosening up the hinges. (×123, L42498) / The oil seems to be loosening up the hinges. The thief, being as descrete as possible, takes everything of value you have and leaves. (×4, L520976) / And with what are you going to oil the hinges? (L25106) / The oil seems to be loosening up the hinges. You parry a lightning thrust, and the thief salutes you with a grim nod. (L361819) / The oil seems to be loosening up the hinges. The stilletto flashes faster than you can follow, and blood wells from your leg. (L930139) / The oil seems to be loosening up the hinges. The thief stabs nonchalantly with his stilletto and misses. (L1179422)
-- `open door`: The door easily swings open. (×125, L42663) / The hinges are rusted solid. (×5, L16523) / The door easily swings open. The thief, being as descrete as possible, takes everything of value you have and leaves. (×2, L361825) / The door is already open. (L463774) / The door easily swings open. The thief tries to sneak past your guard, but you twist away at the last second. (L1179428)
+- `oil hinges`: The oil seems to be loosening up the hinges. (×124, L42498) / The oil seems to be loosening up the hinges. The thief, being as descrete as possible, takes everything of value you have and leaves. (×4, L520976) / And with what are you going to oil the hinges? (L25106) / The oil seems to be loosening up the hinges. You parry a lightning thrust, and the thief salutes you with a grim nod. (L361819) / The oil seems to be loosening up the hinges. The stilletto flashes faster than you can follow, and blood wells from your leg. (L930139) / The oil seems to be loosening up the hinges. The thief stabs nonchalantly with his stilletto and misses. (L1179422)
+- `open door`: The door easily swings open. (×126, L42663) / The hinges are rusted solid. (×5, L16523) / The door easily swings open. The thief, being as descrete as possible, takes everything of value you have and leaves. (×2, L361825) / The door is already open. (L463774) / The door easily swings open. The thief tries to sneak past your guard, but you twist away at the last second. (L1179428)
 - `open sword`: The book is now open. (L777080)
 - `out`: Which way? (×2, L352744)
 - `read bible`: You don't have the bible! (L1071153)
@@ -3757,7 +3788,7 @@ You have entered what appears to be a library. There are stacks of books laying 
 
 - `down`: -> Under drain (×3, L796449) / You can't go that way! (L616254)
 - `east`: You can't go that way! (L616242)
-- `north`: -> Clay hall (×25, L616197)
+- `north`: -> Clay hall (×26, L616197)
 - `south`: You can't go that way! (L616238)
 - `up`: You can't go that way! (L616250)
 - `west`: You can't go that way! (L616246)
@@ -3783,8 +3814,8 @@ You have entered what appears to be a library. There are stacks of books laying 
 - `read text book`: The page is blank. (×4, L616725) / The book is closed. (L616709)
 - `take`: But there is nothing to take! (L1335116)
 - `take books`: There is no pair of boots here. (L796432)
-- `take card`: There is a text book on the floor here. Taken! (×8, L616188) / Taken! (L1335112)
-- `take text`: There is a computer card sitting here. Taken! (×4, L713226) / There is a large shovel here. Taken! (L616695)
+- `take card`: There is a text book on the floor here. Taken! (×8, L616188) / Taken! (×2, L1335112)
+- `take text`: There is a computer card sitting here. Taken! (×5, L713226) / There is a large shovel here. Taken! (L616695)
 - `take text book`: There is no text book here. (L616700) / There is a computer card sitting here. Taken! (L1335107)
 - `turn page`: Done. (×4, L616729)
 - `wave rod`: Waving the rusty rod does nothing. (L796398)
@@ -3805,7 +3836,7 @@ You are at a low window overlooking a huge pit, which extends up out of sight. A
 
 - `down`: You can't go that way! (×3, L130433)
 - `east`: You can't go that way! (×3, L126653)
-- `north`: -> Debris room (×106, L55741)
+- `north`: -> Debris room (×108, L55741)
 - `south`: You can't go that way! (×3, L126620)
 - `up`: You can't go that way! (×3, L126719)
 - `west`: You can't go that way! (×3, L126686)
@@ -3940,7 +3971,7 @@ You are at a low window overlooking a huge pit, which extends up out of sight. A
 - `swim`: The shadowy figure across the pit mimics everything you do. (L458303)
 - `take`: But there is nothing to take! (L1337381)
 - `take knife`: Taken! (×20, L288075) / But there is nothing to take! (×3, L288270)
-- `take mirror`: Taken! (×41, L58955) / But there is nothing to take! (×4, L1016421) / Taken! The thief, being as descrete as possible, takes everything of value you have and leaves. (L287977)
+- `take mirror`: Taken! (×43, L58955) / But there is nothing to take! (×4, L1016421) / Taken! The thief, being as descrete as possible, takes everything of value you have and leaves. (L287977)
 - `take rod`: There is a hand-held mirror covered with diamonds. Taken! (L1042756)
 - `take sword`: But there is nothing to take! (×3, L1016383) / There is no large sword here. (L1018695)
 - `take wrench`: Taken! (L1016759)
@@ -3984,18 +4015,18 @@ You are in an "L" shaped room with branches east and north. The dirt in the east
 
 **Also seen in its text:**
 
-- There is a large shovel here. (×7, L675106)
-- There is a sinister looking individual leaning against the wall nearby. (×6, L534782)
-- He doesn't look friendly! (×6, L534782)
+- There is a large shovel here. (×8, L675106)
+- There is a sinister looking individual leaning against the wall nearby. (×7, L534782)
+- He doesn't look friendly! (×7, L534782)
+- Your candle is quite short. (×2, L1092112)
 - There is an exit north and a sloping passage east. (L534820)
 - Your lamp is getting dimmer. (L706076)
-- Your candle is quite short. (L1092112)
 - Your lamp is getting dim. (L1300398)
 
 **Moves:**
 
 - `down`: You can't go that way! (×2, L534621)
-- `east`: -> Surface room (×82, L534853) / You can't go that way! (×3, L534613)
+- `east`: -> Surface room (×85, L534853) / You can't go that way! (×3, L534613)
 - `north`: -> Circular chamber (below the dome) (×20, L534625) / -> (in the dark) (L537160) / -> Desert maze (L772171)
 - `south`: You can't go that way! (L537140)
 - `up`: You can't go that way! (×2, L534617)
@@ -4003,13 +4034,14 @@ You are in an "L" shaped room with branches east and north. The dirt in the east
 
 **Commands with a real reply:**
 
+- `[lab]`: You have no damage. Press NEXT (L1368592)
 - `dig`: Dig with what? (×2, L534579)
 - `dig sword`: Digging with the large sword does virtually nothing. (L777223)
 - `dig with lamp`: Digging with the gas lamp does virtually nothing. (L777218)
-- `dig with shovel`: As soon as you start digging, the wall caves in exposing a low sloping passage to the east. (×82, L547662) / You don't have the shovel! (L534608) / As soon as you start digging, the wall caves in exposing a low sloping passage to the east. The thief, being as descrete as possible, takes everything of value you have and leaves. (L534800)
+- `dig with shovel`: As soon as you start digging, the wall caves in exposing a low sloping passage to the east. (×85, L547662) / You don't have the shovel! (L534608) / As soon as you start digging, the wall caves in exposing a low sloping passage to the east. The thief, being as descrete as possible, takes everything of value you have and leaves. (L534800)
 - `dig with sword`: Digging with the large sword does virtually nothing. (L777213)
 - `dig with wrench`: Digging with the wrench does virtually nothing. (L534591)
-- `drop shovel`: There is a large shovel here. (×25, L658044)
+- `drop shovel`: There is a large shovel here. (×26, L658044)
 - `i see the light`: Good for you! (L1092126)
 - `inventory`: (inventory page) (L534807)
 - `light candle`: You don't have the candle! (L1029363)
@@ -4019,7 +4051,7 @@ You are in an "L" shaped room with branches east and north. The dirt in the east
 - `read egg`: You don't have the jewel-encrusted egg! (L537130)
 - `take`: But there is nothing to take! (L1334350)
 - `take egg`: But there is nothing to take! (L537121) / Taken! (L772162)
-- `take shovel`: Taken! (×7, L675119) / But there is nothing to take! (L1163641)
+- `take shovel`: Taken! (×8, L675119) / But there is nothing to take! (L1163641)
 - `turn off lamp`: Your gas lamp is now ! (×2, L537125)
 - `wave bell`: Waving the bell does nothing. (L1003503)
 - `wave rod`: Waving the rusty rod does nothing. (L1029354)
@@ -4040,7 +4072,7 @@ You are in a magnificent cavern with a rushing stream, which cascades over a spa
 
 - `down`: Gee. You died. You have died! Please press NEXT (×2, L45735)
 - `east`: You can't go that way! (×2, L115565)
-- `north`: -> Riddle room (×54, L21113) / Taken! (L848406)
+- `north`: -> Riddle room (×56, L21113) / Taken! (L848406)
 - `south`: You can't go that way! (×2, L115532)
 - `up`: You can't go that way! (×2, L115631)
 - `west`: You can't go that way! (×2, L115598)
@@ -4084,9 +4116,9 @@ You are in a magnificent cavern with a rushing stream, which cascades over a spa
 - `spray whirlpool`: There is an atomizer on the ground here. I'm sure you can come up with something better. (L219993)
 - `take`: But there is nothing to take! (L1336300)
 - `take atomizer`: Taken! (L220257)
-- `take bag`: There is a large emerald here. Taken! (×26, L656541) / Taken! (×2, L462168) / There is a small pocket knife laying here. There is a large sword here. There is a large emerald here. Taken! (L1208410)
+- `take bag`: There is a large emerald here. Taken! (×28, L656541) / Taken! (×2, L462168) / There is a small pocket knife laying here. There is a large sword here. There is a large emerald here. Taken! (L1208410)
 - `take bag of coins`: Taken! (L21047)
-- `take emerald`: Taken! (×26, L21080) / There is an old leather bag bulging with coins here. Taken! (×2, L462163) / Taken! take eme [typed, not yet sent] take eme (L848397) / There is a small pocket knife laying here. There is a large sword here. Taken! (L1208417)
+- `take emerald`: Taken! (×28, L21080) / There is an old leather bag bulging with coins here. Taken! (×2, L462163) / Taken! take eme [typed, not yet sent] take eme (L848397) / There is a small pocket knife laying here. There is a large sword here. Taken! (L1208417)
 - `throw atomizer`: There is an atomizer on the ground here. hits the fall and falls to the floor. (L219762)
 - `turn off lamp`: Your gas lamp is now ! (×2, L195501)
 - `turn on lamp`: Done. (L195534)
@@ -4112,7 +4144,7 @@ You are in what appears to have been the maintenance room for the dam, judging b
 - `east`: You can't go that way! (×4, L113453) / -> Dam (L778868) / Waiting room This room appears to have been the waiting room for groups touring the dam. There is an exit to the north marked PRIVATE, and an exit to the east. east -------------------- screen erased -------------------- (L778868)
 - `north`: You can't go that way! (×4, L113354)
 - `out`: -> Waiting room (L439540)
-- `south`: -> Waiting room (×246, L7409) / The water level is now up to your shins. -> Waiting room (×2, L789816) / The water level is now up to your shins. h -> Waiting room (×2, L798238) / s (L778864) / The water level is now up to your waist. uth -> Waiting room (L789886)
+- `south`: -> Waiting room (×248, L7409) / The water level is now up to your shins. -> Waiting room (×2, L789816) / The water level is now up to your shins. h -> Waiting room (×2, L798238) / s (L778864) / The water level is now up to your waist. uth -> Waiting room (L789886)
 - `up`: You can't go that way! (×4, L113519)
 - `west`: You can't go that way! (×4, L113486)
 
@@ -4135,17 +4167,17 @@ You are in what appears to have been the maintenance room for the dam, judging b
 - `move chests`: Move what? (L441613)
 - `open chests`: Open what? (L441617)
 - `pour gas can`: The water level is now over your head. (L178874)
-- `push blue button`: Click. (×44, L18076) / Click. The water level is now up to your ankles. (×27, L476732) / The water level is now up to your ankles. Click. (×23, L497741) / The water level is now up to your ankles. n Click. (×18, L552949) / The water level is now up to your shins. (×6, L7376) / The water level is now up to your ankles. ton Click. (×6, L932513) / That button has already been pushed. Pushing it again does nothing. (×4, L199101) / The water level is now up to your ankles. tton Click. (×4, L836728) / The water level is now up to your ankles. on Click. (×4, L998893) / Click. The water level is now up to your shins. (×2, L382761) / The water level is now up to your ankles. utton Click. (×2, L844315) / The water level is now up to your neck. (L84006) / The water level is now up to your ankles. blue button Click. The water level is now up to your shins. (L1066021)
+- `push blue button`: Click. (×46, L18076) / Click. The water level is now up to your ankles. (×27, L476732) / The water level is now up to your ankles. Click. (×23, L497741) / The water level is now up to your ankles. n Click. (×18, L552949) / The water level is now up to your shins. (×6, L7376) / The water level is now up to your ankles. ton Click. (×6, L932513) / That button has already been pushed. Pushing it again does nothing. (×4, L199101) / The water level is now up to your ankles. tton Click. (×4, L836728) / The water level is now up to your ankles. on Click. (×4, L998893) / Click. The water level is now up to your shins. (×2, L382761) / The water level is now up to your ankles. utton Click. (×2, L844315) / The water level is now up to your neck. (L84006) / The water level is now up to your ankles. blue button Click. The water level is now up to your shins. (L1066021)
 - `push brown button`: Nothing happens. (×126, L7310) / The water level is now up to your waist. (L83940) / That button has already been pushed. Pushing it again does nothing. (L199893)
 - `push button`: Which one? (L1070774)
-- `push red button`: The room is beginning to full with water. (×142, L7277)
+- `push red button`: The room is beginning to full with water. (×144, L7277)
 - `push yellow button`: There is now a clight hum coming from below you. (×122, L18043) / The water level is now up to your ankles. (×6, L7343) / There is now a clight hum coming from below you. The water level is now up to your ankles. (×3, L382755) / The water level is now up to your chest. (L83973)
 - `read bible`: You don't have the bible! (L1070848)
 - `read card`: You don't have the computer card! (L387104)
 - `replenish gas can`: I'm afraid you have downed yourself. You have died! Please press NEXT (L178940)
 - `rub mirror`: You must be kidding. The water level is now up to your chest. (L488506)
 - `take`: But there is nothing to take! (L1330241)
-- `take gas can`: Taken! (×199, L7244)
+- `take gas can`: Taken! (×201, L7244)
 - `type`: But there is nothing to take! (L387134)
 - `type card`: But there is nothing to take! (L387138)
 - `water`: The water level is now up to your neck. (L136833)
@@ -4195,13 +4227,13 @@ You are standing at the entrance of what might have been a coal mine. To the nor
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×72, L93974)
-- He doesn't look friendly! (×72, L93974)
+- There is a sinister looking individual leaning against the wall nearby. (×74, L93974)
+- He doesn't look friendly! (×74, L93974)
 - Your lamp is getting dimmer. (×9, L492510)
 - Your lamp is getting dim. (×8, L492392)
 - Your candle is out! (×3, L771552)
-- Your lamp is quite dim. (×2, L822693)
-- Your lamp is almost out! (×2, L986450)
+- Your lamp is quite dim. (×3, L822693)
+- Your lamp is almost out! (×3, L986450)
 - Your candle is growing shorter. (L764478)
 - Your candle is quite short. (L771431)
 
@@ -4209,15 +4241,15 @@ You are standing at the entrance of what might have been a coal mine. To the nor
 
 - `down`: You can't go that way! (×2, L98892)
 - `east`: You can't go that way! (×4, L8697) / -> Mine entrance (L1302903)
-- `north`: -> Mine shaft (×169, L8730)
-- `south`: -> Round room (×1021, L9522)
+- `north`: -> Mine shaft (×172, L8730)
+- `south`: -> Round room (×1039, L9522)
 - `up`: You can't go that way! (L248934)
-- `west`: -> Mine room (×16, L23126)
+- `west`: -> Mine room (×17, L23126)
 
 **Commands with a real reply:**
 
 - `[data]`: (inventory page) (L38432)
-- `[lab]`: You are damaged 40%. (You will heal one point for each turn.) Press NEXT (L1305809)
+- `[lab]`: You have no damage. Press NEXT (×2, L1361453) / You are damaged 40%. (You will heal one point for each turn.) Press NEXT (L1305809)
 - `abandon every hope`: You have died! Please press NEXT (L1224209)
 - `drop figurine`: There is an exquisite jade figurine here. (L947896)
 - `fill lamp`: You don't have a gas can. The thief, being as descrete as possible, takes everything of value you have and leaves. (L986398)
@@ -4242,11 +4274,12 @@ You are in a large room, in the middle of which is a darkness below. To the east
 
 - There is a sinister looking individual leaning against the wall nearby. (×4, L248868)
 - He doesn't look friendly! (×4, L248868)
+- Your lamp is almost out! (L1373287)
 
 **Moves:**
 
 - `down`: -> Deep hole (×10, L23159)
-- `east`: -> Mine entrance (×14, L9489)
+- `east`: -> Mine entrance (×15, L9489)
 - `north`: You can't go that way! (×3, L87669)
 - `south`: -> Wide room (×7, L87702)
 - `up`: You can't go that way! (L87867) / You can't go that way! T (L250551)
@@ -4269,8 +4302,8 @@ You are in a narrow tunnel with large wooden beams running across the ceiling an
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×13, L38366)
-- He doesn't look friendly! (×13, L38366)
+- There is a sinister looking individual leaning against the wall nearby. (×14, L38366)
+- He doesn't look friendly! (×14, L38366)
 - There is a small gas can sitting here. (L498131)
 - Your candle is growing shorter. (L764463)
 - Your candle is quite short. (L771416)
@@ -4279,13 +4312,14 @@ You are in a narrow tunnel with large wooden beams running across the ceiling an
 
 - `down`: You can't go that way! (L249330)
 - `east`: -> Wide room (×18, L9423)
-- `north`: -> Coal room (×161, L8763) / n [typed, not yet sent] n (L1165940)
-- `south`: -> Mine entrance (×153, L23522)
+- `north`: -> Coal room (×164, L8763) / n [typed, not yet sent] n (L1165940)
+- `south`: -> Mine entrance (×156, L23522)
 - `up`: You can't go that way! (×2, L249297)
 - `west`: You can't go that way! (×3, L249264)
 
 **Commands with a real reply:**
 
+- `[lab]`: You have no damage. Press NEXT (L1360331)
 - `i see the light`: Good for you! (L1080075)
 - `inventory`: (inventory page) (×2, L764401)
 - `kill thief with sword`: You dodge as the thief comes in low. (L238471)
@@ -4313,7 +4347,7 @@ You are in a small chamber that has moss hanging from the ceiling. There are exi
 - `down`: You can't go that way! (×2, L119921)
 - `east`: -> Ice room (×27, L14640)
 - `north`: You can't go that way! (×7, L61629) / You can't go that way! You dodge as the thief comes in low. (L347209) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (L349027)
-- `south`: -> East end rainbow (×71, L14442)
+- `south`: -> East end rainbow (×73, L14442)
 - `up`: You can't go that way! (×2, L119888)
 - `west`: You can't go that way! (×4, L96219)
 
@@ -4379,11 +4413,11 @@ The stream gets narrower here. To the west the stream turns into a thin line of 
 **Moves:**
 
 - `down`: You can't go that way! (×2, L383360)
-- `east`: -> Stream divide (×35, L6881)
+- `east`: -> Stream divide (×37, L6881)
 - `north`: You can't go that way! (×13, L303824)
 - `south`: You can't go that way! (L383352)
 - `up`: You can't go that way! (L383356)
-- `west`: -> Stream grate (×58, L6782)
+- `west`: -> Stream grate (×60, L6782)
 
 **Commands with a real reply:**
 
@@ -4445,10 +4479,10 @@ You are standing in a north-south passage. The floor is covered with small rocks
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×70, L24875)
-- He doesn't look friendly! (×70, L24875)
+- There is a sinister looking individual leaning against the wall nearby. (×72, L24875)
+- He doesn't look friendly! (×72, L24875)
 - Your lamp is getting dimmer. (×14, L622050)
-- Your lamp is quite dim. (×5, L241342)
+- Your lamp is quite dim. (×6, L241342)
 - Your lamp is getting dim. (×4, L496817)
 - Your lamp is almost out! (×3, L241474)
 - Your candle is out! (×2, L626334)
@@ -4459,14 +4493,15 @@ You are standing in a north-south passage. The floor is covered with small rocks
 
 - `down`: You can't go that way! (×4, L114641)
 - `east`: You can't go that way! (×7, L114542) / -> Troll room (L763004)
-- `north`: -> Cellar (×621, L21806)
-- `south`: -> Curtain of light (×694, L10183)
+- `north`: -> Cellar (×639, L21806)
+- `south`: -> Curtain of light (×712, L10183)
 - `up`: You can't go that way! (×4, L114608)
 - `west`: You can't go that way! (×5, L114575)
 
 **Commands with a real reply:**
 
-- `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×3, L622107)
+- `[lab]`: You have no damage. Press NEXT (×2, L1372837)
+- `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×4, L622107)
 - `i see the light`: Good for you! (L1079508)
 - `kill thief with sword`: The thief, being as descrete as possible, takes everything of value you have and leaves. (L239791)
 - `light candle`: You don't have the candle! (L1013084)
@@ -4477,7 +4512,7 @@ You are standing in a north-south passage. The floor is covered with small rocks
 - `read bible`: You don't have the bible! (L1071833)
 - `take`: But there is nothing to take! (L1330373)
 - `take lantern`: But there is nothing to take! (L428106)
-- `turn on lamp`: Your gas lamp is already lit! (×3, L622112)
+- `turn on lamp`: Your gas lamp is already lit! (×4, L622112)
 - `turn on lantern`: You don't have the burned-out lantern! (L428114)
 - `wave rod`: Waving the rusty rod does nothing. (×2, L173873)
 - `xyzzy`: Nothing happens. (×3, L296481) / Nothing happens. The thief strikes at your wrist, and suddenly your grip is slipperly with blood. (L296640)
@@ -4487,6 +4522,11 @@ You are standing in a north-south passage. The floor is covered with small rocks
 ## Oasis
 
 You are at an oasis. It might be a good idea to rest here and recover from the heat. The only directions you can travel lead back into the desert. (L535337)
+
+**Also seen in its text:**
+
+- Your candle is quite short. (L1374853)
+- Your candle is out! (L1375351)
 
 **Moves:**
 
@@ -4505,7 +4545,7 @@ You are at an oasis. It might be a good idea to rest here and recover from the h
 - `light candle`: You don't have the candle! (L1041417)
 - `out`: Which way? (L1261899)
 - `read bible`: The bible in written in an unfamiliar language. (L1003789)
-- `rest`: You fall asleep almost instantly. You begin to have a bad dream about flying through the air. Suddenly, you feel a bump and wake up. Press NEXT (×62, L535349)
+- `rest`: You fall asleep almost instantly. You begin to have a bad dream about flying through the air. Suddenly, you feel a bump and wake up. Press NEXT (×66, L535349)
 - `take`: But there is nothing to take! (L1334520)
 - `take bottle`: But there is nothing to take! (L535397)
 - `take dates`: Taken! (L535385)
@@ -4528,14 +4568,14 @@ You have entered an orchard of trees. The trees have some strange type of fruit 
 - `d`: You can't go that way! (×17, L1249808)
 - `down`: You can't go that way! (×2, L229492)
 - `e`: -> Mountain (×17, L1249816)
-- `east`: -> Mountain (×34, L4449)
+- `east`: -> Mountain (×35, L4449)
 - `enter`: -> Shed (L438181)
 - `in`: -> Shed (L438149)
 - `n`: You can't go that way! (×17, L1249804)
 - `north`: You can't go that way! (×11, L229228) / -> Fork in road (L407991) / Which way? (L411057)
-- `south`: -> Fork in road (×232, L4846) / -> Desert (L408123)
+- `south`: -> Fork in road (×235, L4846) / -> Desert (L408123)
 - `up`: You can't go that way! (×2, L176564)
-- `west`: -> Shed (×238, L4317)
+- `west`: -> Shed (×240, L4317)
 
 **Commands with a real reply:**
 
@@ -4568,7 +4608,7 @@ You are following a wide path around the outer edge of a large cavern. Far below
 - `north`: You can't go that way! (×3, L125927)
 - `south`: -> 25 foot n/s canyon (×69, L55972) / -> Low window (L757528) / Debris room You are in a debris room field with stuff washed in from the surface. A low wide passage with cobbles becomes plugged with mud and debris here, but an awkward canyon leads south and west. There is a note on the wall. south -------------------- screen erased -------------------- (L757528)
 - `up`: You can't go that way! (×4, L55840)
-- `west`: -> Debris room (×204, L54054)
+- `west`: -> Debris room (×206, L54054)
 
 **Commands with a real reply:**
 
@@ -4596,8 +4636,8 @@ You are in a small chamber with a door leading north with a sign over it. There 
 
 - `down`: You can't go that way! (×2, L534439)
 - `east`: You can't go that way! (×2, L534427)
-- `north`: This isn't an emergency! (×311, L534288)
-- `south`: -> Pedestal room (×22, L534292)
+- `north`: This isn't an emergency! (×313, L534288)
+- `south`: -> Pedestal room (×23, L534292)
 - `up`: You can't go that way! (×2, L534435)
 - `west`: You can't go that way! (×2, L534431)
 - `woof`: -> Out room (L636518)
@@ -4615,7 +4655,7 @@ You are in a small chamber with a door leading north with a sign over it. There 
 - `light match`: Your matches is already lit! (L537064)
 - `light matches`: Done. (×3, L537060)
 - `look in sphere`: The message reads: Westinghouse Sealed Beam Headlight (L1173544)
-- `open door`: The door won't open. (×8, L534423)
+- `open door`: The door won't open. (×9, L534423)
 - `out`: Which way? (×2, L1173520)
 - `outside`: Which way? (L1173512)
 - `read bible`: The bible in written in an unfamiliar language. (×3, L640591) / You don't have the bible! (L1002568)
@@ -4624,8 +4664,8 @@ You are in a small chamber with a door leading north with a sign over it. There 
 - `take`: But there is nothing to take! (L1333670)
 - `take brick`: Taken! (×2, L764142) / But there is nothing to take! (L775360)
 - `turn off candle`: Your candle is now ! (×2, L640654)
-- `turn off lamp`: Your gas lamp is now ! (×2, L537218)
-- `turn on lamp`: Done. (L640650) / Your gas lamp is already lit! (L1002543)
+- `turn off lamp`: Your gas lamp is now ! (×3, L537218)
+- `turn on lamp`: Done. (×2, L640650) / Your gas lamp is already lit! (L1002543)
 - `wave bell`: Waving the bell does nothing. (×6, L636538)
 - `wave candle`: Waving the candle does nothing. (L640623)
 - `wave rod`: Waving the rusty rod does nothing. (L537760)
@@ -4642,21 +4682,23 @@ You are standing west of a small building in a forest. There is a small stream f
 
 - You have a score of 1 points (in 0 turns). (L1301654)
 - This ranks you as a Novice Adventurer. (L1301654)
+- Your candle is quite short. (L1374922)
+- Your candle is out! (L1375420)
 
 **Moves:**
 
 - `down`: You can't go that way! (×3, L5506) / -> South forest (L407595)
-- `east`: -> Small building (×266, L44910) / -> South forest (×3, L407067) / -> East forest (L437735)
+- `east`: -> Small building (×277, L44910) / -> South forest (×3, L407067) / -> East forest (L437735)
 - `enter`: -> Small building (L437845)
 - `enter building`: -> Small building (×10, L246)
-- `follow stream`: -> Wide stream (×299, L5539) / r (L786484)
+- `follow stream`: -> Wide stream (×303, L5539) / r (L786484)
 - `in`: -> Small building (L437811)
 - `kill troll with sword`: -> South forest (L407727)
 - `north`: -> North forest (×36, L5341) / -> Fork in road (×2, L535401) / -> South forest (L414334) / -> Foggy mist (L786491) / Stream divide The river divides here and flows from the south to the north and west. The current picks up in the river traveling to the north. The river to the west seems to get smaller. north -------------------- screen erased -------------------- (L786491)
 - `open trap door`: -> South forest (L407463)
 - `south`: -> South forest (×39, L5440) / -> Small building (L411109) / -> Fork in road (L411142) / You can't go that way! -> Outside building (L415002) / -> North forest (L415251) / But there is nothing to take! (L417476)
-- `up`: You can't go that way! (L228733)
-- `west`: -> Fork in road (×256, L4251) / -> Orchard (L407925) / -> South forest (L413674) / -> North forest (L419288)
+- `up`: -> Small building (×7, L1372037) / You can't go that way! (L228733)
+- `west`: -> Fork in road (×260, L4251) / -> Orchard (L407925) / -> South forest (L413674) / -> North forest (L419288)
 
 **Commands with a real reply:**
 
@@ -4927,8 +4969,8 @@ This room has a soft padding on all of the walls evidently to keep the adventure
 
 - `down`: You can't go that way! (L616380)
 - `east`: You can't go that way! (L616368)
-- `north`: -> Stone all (×19, L615935)
-- `south`: -> Hose room (×28, L616339)
+- `north`: -> Stone all (×21, L615935)
+- `south`: -> Hose room (×30, L616339)
 - `up`: You can't go that way! (L616376)
 - `west`: You can't go that way! (L616372)
 
@@ -4942,7 +4984,7 @@ This room has a soft padding on all of the walls evidently to keep the adventure
 - `out`: Which way? (L1263015)
 - `read bible`: The bible in written in an unfamiliar language. (L795765)
 - `take`: But there is nothing to take! (L1335208)
-- `take necklace`: Taken! (×16, L615931)
+- `take necklace`: Taken! (×17, L615931)
 - `wave rod`: Waving the rusty rod does nothing. (L795777)
 - `xyzzy`: Nothing happens. (L795790)
 
@@ -4963,8 +5005,8 @@ There is a room with passages leading north, south and east. There is an old scr
 **Moves:**
 
 - `down`: You can't go that way! (L104038)
-- `east`: -> Intersecting corridors (×114, L43093) / -> (in the dark) (L497048)
-- `north`: -> Giant room (×143, L42828)
+- `east`: -> Intersecting corridors (×116, L43093) / -> (in the dark) (L497048)
+- `north`: -> Giant room (×145, L42828)
 - `south`: -> Pretty room (×8, L43852)
 - `up`: You can't go that way! (L104005)
 - `west`: You can't go that way! (L103972)
@@ -4989,20 +5031,21 @@ You are in a large room. In the center of the room is a large pedestal of some s
 
 - Your lamp is getting dim. (×4, L630252)
 - Your lamp is getting dimmer. (×2, L913458)
+- Your candle is growing shorter. (×2, L1092068)
 - There is a ring of skeleton keys. (×2, L1261051)
 - There is a large shovel here. (×2, L1261051)
 - Your lamp is quite dim. (L630402)
-- Your candle is growing shorter. (L1092068)
 - Your candle is quite short. (L1092147)
+- Your candle is very short! (L1375208)
 
 **Moves:**
 
-- `down`: -> Circular chamber (below the dome) (×92, L534552) / You can't go that way! (×4, L536305)
+- `down`: -> Circular chamber (below the dome) (×96, L534552) / You can't go that way! (×4, L536305)
 - `east`: You can't go that way! (×6, L534312)
-- `north`: -> Out room (×28, L534276) / This isn't an emergency! (×2, L781977) / -> (in the dark) (L538913) / north (L781973)
+- `north`: -> Out room (×30, L534276) / This isn't an emergency! (×2, L781977) / -> (in the dark) (L538913) / north (L781973)
 - `south`: You can't go that way! (×3, L534308)
-- `up`: -> Above dome (×62, L534352) / -> Deep ravine (L771069)
-- `west`: -> East bank fissure (×76, L534316)
+- `up`: -> Above dome (×66, L534352) / -> Deep ravine (L771069)
+- `west`: -> East bank fissure (×78, L534316)
 
 **Commands with a real reply:**
 
@@ -5024,14 +5067,14 @@ You are in a large room. In the center of the room is a large pedestal of some s
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (L630420)
 - `get lamp`: But there is nothing to take! (L1197895)
 - `i see the light`: Good for you! (×2, L1089304)
-- `inventory`: (inventory page) (×74, L547498) / tor (×7, L764026) / or (×6, L784967) / to (L1119207) / nto (L1203564)
+- `inventory`: (inventory page) (×78, L547498) / tor (×7, L764026) / or (×6, L784967) / to (L1119207) / nto (L1203564)
 - `light brick`: Turn on a brick? (×2, L764047)
 - `light candle`: The candle is lit. (×2, L764068)
 - `light lamp`: You don't have the gas lamp! (L1197899)
 - `light matches`: Done. (×2, L764043)
 - `open door`: The door won't open. (L781985)
 - `out`: Which way? (L1260991)
-- `push pedestal`: The pedestal seems to effortlessly glide over the surface of the floor revealing a small hole. (×97, L534394)
+- `push pedestal`: The pedestal seems to effortlessly glide over the surface of the floor revealing a small hole. (×101, L534394)
 - `read bible`: You don't have the bible! (×2, L1002424)
 - `read scenes`: Read what? (L534399)
 - `read sign`: The sign says: EMERGENCY EXIT ONLY (L781981)
@@ -5044,7 +5087,7 @@ You are in a large room. In the center of the room is a large pedestal of some s
 - `take lamp`: But there is nothing to take! (×3, L1002453)
 - `take matches`: Taken! (×2, L1204518)
 - `take rod`: But there is nothing to take! (L1197981)
-- `take rope`: But there is nothing to take! (L534403)
+- `take rope`: But there is nothing to take! (×4, L534403)
 - `take shovel`: Taken! (×3, L657989)
 - `take sphere`: Taken! (×2, L1203449)
 - `take statue`: Taken! (×2, L1203403)
@@ -5057,7 +5100,7 @@ You are in a large room. In the center of the room is a large pedestal of some s
 - `wave rod`: Waving the rusty rod does nothing. (×18, L1028183) / You don't have the rusty rod! (×2, L1197859)
 - `xyzzy`: Nothing happens. (×2, L1002412)
 
-**Not understood or no reply:** break brick with sword ×2, break brick ×2, break wall, burn brick with candle ×2, burn brick with matches ×2, burn brick ×2, climb, climb pedestal ×2, close door, cross, dig, dig with shovel ×2, drop bell in hole, drop candle on pedestal, drop cup on pedestal, drop knife on pedestal, drop lamp on pedestal, drop map on pedestal, drop rod on pedestal, drop sphere on pedestal, drop statue on pedestal, drop sword on pedestal, drop torch on pedestal, drop violin on pedestal, drop wrench on pedestal, echo ×2, enlarge hole, enter, enter hades ×2, enter hole, exorcise ghost ×2, exorcise the unknown implementors, follow stream, hit brick with sword ×2, in, knock on door, lie, light brick with candle ×2, light brick with matches ×2, light pedestal, listen, look at pedestal, look in hole, lower rope, ne, north-east, north-west, nw, open pedestal, place cup on pedestal, place knife on pedestal, place lamp on pedestal, place map on pedestal, place rod on pedestal, place sphere on pedestal, place sword on pedestal, place violin on pedestal, play violin, plover ×2, point rod at pedestal ×2, point rod ×2, pray to the unknown implementors, pray ×3, push button, push lever, push pedestal with sword, push sword, push wall, put bell in hole, put candle in brick ×2, put candle on pedestal ×2, put cup in hole, put cup on pedestal, put hand in hole, put knife on pedestal ×2, put lamp on pedestal ×2, put map on pedestal, put matches in brick ×2, put rod on pedestal ×2, put sphere on pedestal ×2, put statue on pedestal ×2, put sword in hole, put sword on pedestal ×2, put torch on pedestal ×2, put violin on pedestal ×2, put wrench in hole, put wrench on pedestal, reach in hole, read between the lines, read hole, read pedestal, read wall ×2, read writing, ring bell, rub mirror, rub pedestal, se, set cup on pedestal, set fire, set knife on pedestal, set lamp on pedestal, set map on pedestal, set rod on pedestal, set sphere on pedestal, set sword on pedestal, set violin on pedestal, sit on pedestal, slide, south-east, south-west, spray atomizer ×3, stand on pedestal, sw, swim, take bodies, the unknown implementors are godlike, tie rope, touch pedestal, touch pedestal with rod ×2, touch wall, unknown implementors, unlock door with keys, wave rod at bible ×2, wave rod at candle ×2, wave rod at matches ×2, wave rod at pedestal ×3, wave rod at sphere ×2, wave rod at statue ×2, wave rod at torch ×2, wave rod at violin ×2, woof
+**Not understood or no reply:** break brick with sword ×2, break brick ×2, break wall, burn brick with candle ×2, burn brick with matches ×2, burn brick ×2, climb, climb pedestal ×2, close door, cross, dig, dig with shovel ×2, drop bell in hole, drop candle on pedestal, drop cup on pedestal, drop knife on pedestal, drop lamp on pedestal, drop map on pedestal, drop rod on pedestal, drop sphere on pedestal, drop statue on pedestal, drop sword on pedestal, drop torch on pedestal, drop violin on pedestal, drop wrench on pedestal, echo ×2, enlarge hole, enter, enter hades ×2, enter hole, exorcise ghost ×2, exorcise the unknown implementors, follow stream, hit brick with sword ×2, in, knock on door, lie, light brick with candle ×2, light brick with matches ×2, light pedestal, listen, look at pedestal, look in hole, lower rope, ne, north-east, north-west, nw, open pedestal, place cup on pedestal, place knife on pedestal, place lamp on pedestal, place map on pedestal, place rod on pedestal, place sphere on pedestal, place sword on pedestal, place violin on pedestal, play violin, plover ×2, point rod at pedestal ×2, point rod ×2, pray to the unknown implementors, pray ×3, pull rope ×2, push button, push lever, push pedestal with sword, push sword, push wall, put bell in hole, put candle in brick ×2, put candle on pedestal ×2, put cup in hole, put cup on pedestal, put hand in hole, put knife on pedestal ×2, put lamp on pedestal ×2, put map on pedestal, put matches in brick ×2, put rod on pedestal ×2, put sphere on pedestal ×2, put statue on pedestal ×2, put sword in hole, put sword on pedestal ×2, put torch on pedestal ×2, put violin on pedestal ×2, put wrench in hole, put wrench on pedestal, reach in hole, read between the lines, read hole, read pedestal, read wall ×2, read writing, ring bell, rub mirror, rub pedestal, se, set cup on pedestal, set fire, set knife on pedestal, set lamp on pedestal, set map on pedestal, set rod on pedestal, set sphere on pedestal, set sword on pedestal, set violin on pedestal, sit on pedestal, slide, south-east, south-west, spray atomizer ×3, stand on pedestal, sw, swim, take bodies, the unknown implementors are godlike, tie rope, touch pedestal, touch pedestal with rod ×2, touch wall, unknown implementors, unlock door with keys, untie rope ×2, wave rod at bible ×2, wave rod at candle ×2, wave rod at matches ×2, wave rod at pedestal ×3, wave rod at sphere ×2, wave rod at statue ×2, wave rod at torch ×2, wave rod at violin ×2, woof
 
 ## Platform
 
@@ -5065,14 +5108,14 @@ You are standing on some type of platform. Below you a corridor stretchs to the 
 
 **Also seen in its text:**
 
-- In front of you (north) is an open sliding door leading into a small chamber. (×826, L11108)
-- Within the chamber can be seen several rows of chairs. (×826, L11108)
-- There is a sinister looking individual leaning against the wall nearby. (×251, L29432)
-- He doesn't look friendly! (×251, L29432)
+- In front of you (north) is an open sliding door leading into a small chamber. (×837, L11108)
+- Within the chamber can be seen several rows of chairs. (×837, L11108)
+- There is a sinister looking individual leaning against the wall nearby. (×255, L29432)
+- He doesn't look friendly! (×255, L29432)
 - Your candle is out! (×58, L625796)
-- Your lamp is getting dim. (×33, L370715)
-- Your lamp is getting dimmer. (×25, L121873)
-- Your lamp is quite dim. (×16, L122082)
+- Your lamp is getting dim. (×36, L370715)
+- Your lamp is getting dimmer. (×28, L121873)
+- Your lamp is quite dim. (×17, L122082)
 - Your candle is growing shorter. (×15, L625570)
 - Your lamp is almost out! (×9, L122214)
 - Your candle is quite short. (×5, L625634)
@@ -5085,25 +5128,26 @@ You are standing on some type of platform. Below you a corridor stretchs to the 
 
 **Moves:**
 
-- `down`: -> Corridor room 0 (×660, L10678) / -> Train (×181, L11141) / -> (in the dark) (×2, L406491) / -> Platform (×2, L1066831) / -> Corridor room 9 (×2, L1075691) / dow (L1065398) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. -------------------- screen erased -------------------- (L1066831) / > take -> Train (L1066983) / > I see the light [NEXT] (L1075048) / > I see the d -> Corridor room 0 (L1075245) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. w -------------------- screen erased -------------------- (L1075691) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. > I -------------------- screen erased -------------------- (L1076266) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. u > [NEXT] p -------------------- screen erased -------------------- (L1112445)
+- `down`: -> Corridor room 0 (×670, L10678) / -> Train (×183, L11141) / -> (in the dark) (×2, L406491) / -> Platform (×2, L1066831) / -> Corridor room 9 (×2, L1075691) / dow (L1065398) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. -------------------- screen erased -------------------- (L1066831) / > take -> Train (L1066983) / > I see the light [NEXT] (L1075048) / > I see the d -> Corridor room 0 (L1075245) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. w -------------------- screen erased -------------------- (L1075691) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. > I -------------------- screen erased -------------------- (L1076266) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. u > [NEXT] p -------------------- screen erased -------------------- (L1112445)
 - `east`: You need to go down first, then you can go east or west. (L29135) / > I see the light [NEXT] (L1075048) / > I see the li -> Corridor room 0 (L1075048)
 - `north`: You can't go that way! (×35, L10645) / -> Bag room (×3, L1077340) / -> (in the dark) (L475544) / -> Platform (L1076197)
 - `score`: -> Platform (L298951)
-- `south`: -> Bag room (×3827, L11075) / -> (in the dark) (×3, L371201) / south (×3, L1077336) / You need to go down first, then you can go east or west. up You can't go that way! (L1076189) / Bag room This is a large room. All the walls but the north are made of solid granite. A number of discared bags, which crumble at your touch, are scattered about on the floor. It would seem that your only exit is a newly created passage to the north. -------------------- screen erased -------------------- (L1077180) / north You can't go that way! south -> Bag room (L1077368) / s (L1131559) / sou (L1133209) / -> Platform (L1137484) / s [typed, not yet sent] s (L1168040)
+- `south`: -> Bag room (×3900, L11075) / -> (in the dark) (×3, L371201) / south (×3, L1077336) / You need to go down first, then you can go east or west. up You can't go that way! (L1076189) / Bag room This is a large room. All the walls but the north are made of solid granite. A number of discared bags, which crumble at your touch, are scattered about on the floor. It would seem that your only exit is a newly created passage to the north. -------------------- screen erased -------------------- (L1077180) / north You can't go that way! south -> Bag room (L1077368) / s (L1131559) / sou (L1133209) / -> Platform (L1137484) / s [typed, not yet sent] s (L1168040)
 - `up`: You can't go that way! (×2, L32072) / s (L1076129) / -> Bag room (L1076362)
 - `west`: You need to go down first, then you can go east or west. (×2, L29168) / -> Corridor room 0 (L1065398) / > I see the ligh -> Corridor room 9 (L1075439)
 
 **Commands with a real reply:**
 
-- `(between commands)`: Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×119, L515371) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×66, L515533) / You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×66, L517554) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×25, L649476) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×24, L670313) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×19, L522253) / You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (×17, L529589) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (×11, L518486) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (×5, L654980) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×4, L577642) / You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×4, L632752) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (×4, L679376) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (×4, L697298) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (×3, L527728) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. You can barely hear a faint noise in the distance. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×3, L859580) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×3, L951964) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×2, L649229) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×2, L662603) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. You can barely hear a faint noise in the distance. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×2, L774011) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You can't go that way! You can't go that way! You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×2, L798612) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. You can barely hear a faint noise in the distance. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×2, L859186) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall You've already done that! Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×2, L1145630) / gas lamp is already lit! (×2, L1157175) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 5 You are in an east-west corridor with no obvious Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×2, L1355004) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L550279) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall You've already done that! Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L626155) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. growing shorter. Corridor room 9 You are in an east-west corridor with no obvious growing shorter. Corridor room 8 You are in a room which curves from the east to growing shorter. Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall growing shorter. You've already done that! Corridor room 8 You are in a room which curves from the east to growing shorter. Corridor room 9 You are in an east-west corridor with no obvious growing shorter. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. growing shorter. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. growing shorter. (L642161) / gas lamp is now ! (L654128) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. getting dimmer. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. getting dimmer. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the getting dimmer. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. getting dimmer. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of getting dimmer. (L662396) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. getting dimmer. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L688339) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of getting dimmer. (L740919) / You can't go that way! Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L790068) / Novice Adventurer. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L811003) / Novice Adventurer. You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L811265) / Novice Adventurer. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You can't go that way! You can't go that way! You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L811399) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. getting dimmer. Corridor room 9 You are in an east-west corridor with no obvious getting dimmer. Corridor room 8 You are in a room which curves from the east to getting dimmer. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L854543) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. You can barely hear a faint noise in the distance. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L870842) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. getting dimmer. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. getting dimmer. You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. getting dimmer. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L880379) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious getting dimmer. Corridor room 8 You are in a room which curves from the east to getting dimmer. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from getting dimmer. Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to getting dimmer. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L889804) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. getting dimmer. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. getting dimmer. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the getting dimmer. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. getting dimmer. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L902562) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. I'm still confused. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Sorry, but I don't understand. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1004580) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious I'm sure you can come up with something better. Corridor room 8 You are in a room which curves from the east to Please, I have a limited vocabulary. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from I'm sure you can come up with something better. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1004831) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Sorry, but I don't understand. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. You must be kidding. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Sorry, but I don't understand. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1005502) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious You must be kidding. Corridor room 8 You are in a room which curves from the east to I'm sure you can come up with something better. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Sorry, but I don't understand. Corridor room 6 You are in an east-west corridor with no obvious Sorry, but I don't understand. Corridor room 5 You are in an east-west corridor with no obvious Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1005839) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. I'm sure you can come up with something better. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the I'm sure you can come up with something better. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. I'm still confused. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (L1006592) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious You must be kidding. Corridor room 8 You are in a room which curves from the east to I'm sure you can come up with something better. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Please, I have a limited vocabulary. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1006847) / You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1074820) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the You can barely hear a faint noise in the distance. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. You can hear a faint rumbling in the distance. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1075174) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. I see the light Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 0 You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1075353) / Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1075550) / Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of You need to go down first, then you can go east or (L1076162) / Corridor room 9 You are in an east-west corridor with no obvious I see the light Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious The sound in increating in intensity. Corridor room 5 You are in an east-west corridor with no obvious getting dimmer. Corridor room 6 You are in an east-west corridor with no obvious getting dimmer. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1077790) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the I'm still confused. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. I'm still confused. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Sorry, but I don't understand. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Sorry, but I don't understand. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1078046) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. Corridor room 8 You are in a room which curves from the east to Sorry, but I don't understand. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Please, I have a limited vocabulary. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1078474) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Please, I have a limited vocabulary. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the You must be kidding. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Please, I have a limited vocabulary. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. growing shorter. Sorry, but I don't understand. You can hear a faint rumbling in the distance. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. growing shorter. I'm still confused. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. growing shorter. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. growing shorter. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the growing shorter. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1142920) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious You must be kidding. Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall You must be kidding. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious I'm still confused. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1143407) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You must be kidding. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the I'm still confused. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. You must be kidding. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1143668) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall Corridor room 6 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. Corridor room 5 You are in an east-west corridor with no obvious I'm sure you can come up with something better. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1144116) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. I'm sure you can come up with something better. You can barely hear a faint noise in the distance. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Please, I have a limited vocabulary. You can hear a faint rumbling in the distance. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. The sound in increating in intensity. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. You can hear an increasing rumbling in the distance. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Sorry, but I don't understand. You can hear a loud rumbling in the distance. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1144738) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious You can barely hear a faint noise in the distance. Corridor room 8 You are in a room which curves from the east to You must be kidding. You can hear a faint rumbling in the distance. Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall The sound in increating in intensity. Corridor room 6 You are in an east-west corridor with no obvious You can hear an increasing rumbling in the distance. Corridor room 5 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. You can hear a loud rumbling in the distance. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1145196) / [typed, not yet sent] s (L1168045) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Please, I have a limited vocabulary. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious You can't go that way! You can hear a faint rumbling in the distance. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from You can't go that way! The sound in increating in intensity. You can hear an increasing rumbling in the distance. You can hear a loud rumbling in the distance. You can hear an ear shattering rumbling behind you. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1168231) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. I'm still confused. Please, I have a limited vocabulary. You can barely hear a faint noise in the distance. I'm still confused. You can hear a faint rumbling in the distance. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1263860) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the I'm still confused. Please, I have a limited vocabulary. You can barely hear a faint noise in the distance. You must be kidding. You can hear a faint rumbling in the distance. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1264178) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Please, I have a limited vocabulary. Please, I have a limited vocabulary. I'm still confused. You can barely hear a faint noise in the distance. You can hear a faint rumbling in the distance. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1264874) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Please, I have a limited vocabulary. I'm sure you can come up with something better. You can barely hear a faint noise in the distance. Please, I have a limited vocabulary. You can hear a faint rumbling in the distance. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1265055) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. I'm sure you can come up with something better. Sorry, but I don't understand. You can barely hear a faint noise in the distance. Please, I have a limited vocabulary. You can hear a faint rumbling in the distance. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1265319) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. I'm sure you can come up with something better. I'm still confused. You can barely hear a faint noise in the distance. Sorry, but I don't understand. You can hear a faint rumbling in the distance. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1265666) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to You must be kidding. Please, I have a limited vocabulary. Please, I have a limited vocabulary. You can barely hear a faint noise in the distance. I'm still confused. You can hear a faint rumbling in the distance. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1265811) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from You can barely hear a faint noise in the distance. You must be kidding. You must be kidding. You can hear a faint rumbling in the distance. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1265982) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. I'm still confused. Sorry, but I don't understand. You can barely hear a faint noise in the distance. You can hear a faint rumbling in the distance. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1266176) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious You must be kidding. Please, I have a limited vocabulary. You can barely hear a faint noise in the distance. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1266698) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Sorry, but I don't understand. You can barely hear a faint noise in the distance. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1267251) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Please, I have a limited vocabulary. You can barely hear a faint noise in the distance. Please, I have a limited vocabulary. You must be kidding. You can hear a faint rumbling in the distance. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1267786) / gas lamp is already lit! Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the You can barely hear a faint noise in the distance. Please, I have a limited vocabulary. I'm still confused. You can hear a faint rumbling in the distance. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1267981) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Sorry, but I don't understand. You can barely hear a faint noise in the distance. Sorry, but I don't understand. You can hear a faint rumbling in the distance. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1268926) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Sorry, but I don't understand. You can barely hear a faint noise in the distance. You can hear a faint rumbling in the distance. You must be kidding. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1269274) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. You can barely hear a faint noise in the distance. You must be kidding. Sorry, but I don't understand. You can hear a faint rumbling in the distance. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1269507) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Sorry, but I don't understand. You can barely hear a faint noise in the distance. You must be kidding. You can hear a faint rumbling in the distance. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1269796) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to You can barely hear a faint noise in the distance. Sorry, but I don't understand. I'm sure you can come up with something better. You can hear a faint rumbling in the distance. I'm sure you can come up with something better. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1270081) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from You can barely hear a faint noise in the distance. Please, I have a limited vocabulary. I'm still confused. You can hear a faint rumbling in the distance. You must be kidding. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1270303) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. You can barely hear a faint noise in the distance. Sorry, but I don't understand. You must be kidding. You can hear a faint rumbling in the distance. Sorry, but I don't understand. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1270925) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious You can barely hear a faint noise in the distance. I'm sure you can come up with something better. You can hear a faint rumbling in the distance. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1271169) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1271374) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1298223) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. But there is nothing to take! You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1338254) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the But there is nothing to take! Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (L1338665) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. But there is nothing to take! Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1338879) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. But there is nothing to take! Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1339062) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to But there is nothing to take! Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1339969) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious But there is nothing to take! Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1340149) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to But there is nothing to take! Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1340267) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from But there is nothing to take! Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1340466) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious But there is nothing to take! Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1340636) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious But there is nothing to take! Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1340830) / You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. You must be kidding. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1344473)
+- `(between commands)`: Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×122, L515371) / You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×67, L517554) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×66, L515533) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×27, L649476) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×26, L670313) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×20, L522253) / You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (×17, L529589) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (×11, L518486) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (×5, L654980) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×4, L577642) / You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×4, L632752) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (×4, L679376) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (×4, L697298) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (×3, L527728) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. You can barely hear a faint noise in the distance. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×3, L859580) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×3, L951964) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×2, L649229) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×2, L662603) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. You can barely hear a faint noise in the distance. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×2, L774011) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You can't go that way! You can't go that way! You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×2, L798612) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. You can barely hear a faint noise in the distance. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×2, L859186) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall You've already done that! Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×2, L1145630) / gas lamp is already lit! (×2, L1157175) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 5 You are in an east-west corridor with no obvious Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (×2, L1355004) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L550279) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall You've already done that! Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L626155) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. growing shorter. Corridor room 9 You are in an east-west corridor with no obvious growing shorter. Corridor room 8 You are in a room which curves from the east to growing shorter. Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall growing shorter. You've already done that! Corridor room 8 You are in a room which curves from the east to growing shorter. Corridor room 9 You are in an east-west corridor with no obvious growing shorter. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. growing shorter. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. growing shorter. (L642161) / gas lamp is now ! (L654128) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. getting dimmer. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. getting dimmer. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the getting dimmer. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. getting dimmer. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of getting dimmer. (L662396) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. getting dimmer. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L688339) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of getting dimmer. (L740919) / You can't go that way! Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L790068) / Novice Adventurer. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L811003) / Novice Adventurer. You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L811265) / Novice Adventurer. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You can't go that way! You can't go that way! You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L811399) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. getting dimmer. Corridor room 9 You are in an east-west corridor with no obvious getting dimmer. Corridor room 8 You are in a room which curves from the east to getting dimmer. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L854543) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. You can barely hear a faint noise in the distance. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L870842) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. getting dimmer. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. getting dimmer. You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. getting dimmer. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L880379) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious getting dimmer. Corridor room 8 You are in a room which curves from the east to getting dimmer. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from getting dimmer. Zap! As soon as you do this the lights come on. Corridor room 8 You are in a room which curves from the east to getting dimmer. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L889804) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. getting dimmer. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. getting dimmer. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the getting dimmer. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. getting dimmer. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L902562) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. I'm still confused. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Sorry, but I don't understand. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1004580) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious I'm sure you can come up with something better. Corridor room 8 You are in a room which curves from the east to Please, I have a limited vocabulary. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from I'm sure you can come up with something better. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1004831) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Sorry, but I don't understand. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. You must be kidding. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Sorry, but I don't understand. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1005502) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious You must be kidding. Corridor room 8 You are in a room which curves from the east to I'm sure you can come up with something better. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Sorry, but I don't understand. Corridor room 6 You are in an east-west corridor with no obvious Sorry, but I don't understand. Corridor room 5 You are in an east-west corridor with no obvious Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1005839) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. I'm sure you can come up with something better. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the I'm sure you can come up with something better. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. I'm still confused. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (L1006592) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious You must be kidding. Corridor room 8 You are in a room which curves from the east to I'm sure you can come up with something better. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Please, I have a limited vocabulary. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1006847) / You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1074820) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the You can barely hear a faint noise in the distance. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. You can hear a faint rumbling in the distance. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1075174) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. I see the light Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 0 You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1075353) / Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1075550) / Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of You need to go down first, then you can go east or (L1076162) / Corridor room 9 You are in an east-west corridor with no obvious I see the light Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious The sound in increating in intensity. Corridor room 5 You are in an east-west corridor with no obvious getting dimmer. Corridor room 6 You are in an east-west corridor with no obvious getting dimmer. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1077790) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the I'm still confused. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. I'm still confused. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Sorry, but I don't understand. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Sorry, but I don't understand. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1078046) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. Corridor room 8 You are in a room which curves from the east to Sorry, but I don't understand. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Please, I have a limited vocabulary. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1078474) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Please, I have a limited vocabulary. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the You must be kidding. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Please, I have a limited vocabulary. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. growing shorter. Sorry, but I don't understand. You can hear a faint rumbling in the distance. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. growing shorter. I'm still confused. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. growing shorter. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. growing shorter. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the growing shorter. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1142920) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious You must be kidding. Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall You must be kidding. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious I'm still confused. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1143407) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You must be kidding. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the I'm still confused. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. You must be kidding. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1143668) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall Corridor room 6 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. Corridor room 5 You are in an east-west corridor with no obvious I'm sure you can come up with something better. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1144116) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. I'm sure you can come up with something better. You can barely hear a faint noise in the distance. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Please, I have a limited vocabulary. You can hear a faint rumbling in the distance. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. The sound in increating in intensity. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. You can hear an increasing rumbling in the distance. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Sorry, but I don't understand. You can hear a loud rumbling in the distance. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1144738) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious You can barely hear a faint noise in the distance. Corridor room 8 You are in a room which curves from the east to You must be kidding. You can hear a faint rumbling in the distance. Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall The sound in increating in intensity. Corridor room 6 You are in an east-west corridor with no obvious You can hear an increasing rumbling in the distance. Corridor room 5 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. You can hear a loud rumbling in the distance. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There is a spliced cable emerging from the wall Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1145196) / [typed, not yet sent] s (L1168045) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Please, I have a limited vocabulary. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious You can't go that way! You can hear a faint rumbling in the distance. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from You can't go that way! The sound in increating in intensity. You can hear an increasing rumbling in the distance. You can hear a loud rumbling in the distance. You can hear an ear shattering rumbling behind you. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1168231) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. I'm still confused. Please, I have a limited vocabulary. You can barely hear a faint noise in the distance. I'm still confused. You can hear a faint rumbling in the distance. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1263860) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the I'm still confused. Please, I have a limited vocabulary. You can barely hear a faint noise in the distance. You must be kidding. You can hear a faint rumbling in the distance. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1264178) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Please, I have a limited vocabulary. Please, I have a limited vocabulary. I'm still confused. You can barely hear a faint noise in the distance. You can hear a faint rumbling in the distance. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1264874) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Please, I have a limited vocabulary. I'm sure you can come up with something better. You can barely hear a faint noise in the distance. Please, I have a limited vocabulary. You can hear a faint rumbling in the distance. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1265055) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. I'm sure you can come up with something better. Sorry, but I don't understand. You can barely hear a faint noise in the distance. Please, I have a limited vocabulary. You can hear a faint rumbling in the distance. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1265319) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. I'm sure you can come up with something better. I'm still confused. You can barely hear a faint noise in the distance. Sorry, but I don't understand. You can hear a faint rumbling in the distance. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1265666) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to You must be kidding. Please, I have a limited vocabulary. Please, I have a limited vocabulary. You can barely hear a faint noise in the distance. I'm still confused. You can hear a faint rumbling in the distance. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1265811) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from You can barely hear a faint noise in the distance. You must be kidding. You must be kidding. You can hear a faint rumbling in the distance. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1265982) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. I'm still confused. Sorry, but I don't understand. You can barely hear a faint noise in the distance. You can hear a faint rumbling in the distance. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1266176) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious You must be kidding. Please, I have a limited vocabulary. You can barely hear a faint noise in the distance. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1266698) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Sorry, but I don't understand. You can barely hear a faint noise in the distance. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1267251) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Please, I have a limited vocabulary. You can barely hear a faint noise in the distance. Please, I have a limited vocabulary. You must be kidding. You can hear a faint rumbling in the distance. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1267786) / gas lamp is already lit! Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the You can barely hear a faint noise in the distance. Please, I have a limited vocabulary. I'm still confused. You can hear a faint rumbling in the distance. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1267981) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Sorry, but I don't understand. You can barely hear a faint noise in the distance. Sorry, but I don't understand. You can hear a faint rumbling in the distance. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1268926) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Sorry, but I don't understand. You can barely hear a faint noise in the distance. You can hear a faint rumbling in the distance. You must be kidding. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1269274) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. You can barely hear a faint noise in the distance. You must be kidding. Sorry, but I don't understand. You can hear a faint rumbling in the distance. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1269507) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Sorry, but I don't understand. You can barely hear a faint noise in the distance. You must be kidding. You can hear a faint rumbling in the distance. Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1269796) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to You can barely hear a faint noise in the distance. Sorry, but I don't understand. I'm sure you can come up with something better. You can hear a faint rumbling in the distance. I'm sure you can come up with something better. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1270081) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from You can barely hear a faint noise in the distance. Please, I have a limited vocabulary. I'm still confused. You can hear a faint rumbling in the distance. You must be kidding. Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1270303) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Please, I have a limited vocabulary. You can barely hear a faint noise in the distance. Sorry, but I don't understand. You must be kidding. You can hear a faint rumbling in the distance. Sorry, but I don't understand. Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1270925) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious You can barely hear a faint noise in the distance. I'm sure you can come up with something better. You can hear a faint rumbling in the distance. Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1271169) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1271374) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to There is a shiny crystal sphere here. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. There is a large platinum bar here. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1298223) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. But there is nothing to take! You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1338254) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the But there is nothing to take! Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (L1338665) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. But there is nothing to take! Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1338879) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. But there is nothing to take! Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1339062) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 4 You are in a corridor which curves from the south to But there is nothing to take! Corridor room 3 You are in a north-south corridor. You cannot see anything worth mentioning. Corridor room 2 You are in a room which curves from the west to the north. There is a large door in the south wall here with a sign over the top. Next to the door is an unmarked button. Corridor room 1 You are in an east-west corridor with no obvious features. The bars can still be seen following the Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1339969) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious But there is nothing to take! Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1340149) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to But there is nothing to take! Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1340267) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from But there is nothing to take! Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1340466) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious But there is nothing to take! Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. In front of you (north) is an open sliding door leading into a small chamber. Within the chamber can be seen several rows of chairs. (L1340636) / Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. Corridor room 9 You are in an east-west corridor with no obvious Corridor room 8 You are in a room which curves from the east to Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 6 You are in an east-west corridor with no obvious Corridor room 5 You are in an east-west corridor with no obvious But there is nothing to take! Corridor room 6 You are in an east-west corridor with no obvious Corridor room 7 You are in a room which curves from south to east. There are two ends of a broken cable emerging from Corridor room 8 You are in a room which curves from the east to Corridor room 9 You are in an east-west corridor with no obvious Corridor room 0 You are in a east-west corridor with long metal bars lying parallel along the corridor. Above you is the platform. On the wall is a sign. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1340830) / You are in an oblong room with two rows of chairs along the full length of the room. In one end, there is a control panel with two buttons on it. One button is marked "GO" and the other button is There is a small tin cup sitting here. As soon as you enter, a ghost appears and says "Welcome aboard". He then turns, pushes the "GO" button and disappears as the room jumps forward. You must be kidding. The room stops moving immediately. You are standing on some type of platform. Below you a corridor stretchs to the east and west for as far as you can see. There are two metal bars lying in the center of the corridor extending the length of (L1344473)
 - `[data]`: (inventory page) (L10810)
+- `[lab]`: You have no damage. Press NEXT (×4, L1363213)
 - `[next]`: Enter the number of the character you wish to run, or press -LAB- to create a new one. 1. fab Exp 8510 Gold 8210 2. Peregrine Exp 1280 Gold 1040 3. kikiei Exp 2010 Gold 2000 4. phred Exp 20 Gold 20 5. Rusty Exp 5260 Gold 3100 6. Hotspur Exp 1090 Gold 1080 7. Zack Exp 320 Gold 190 8. trump>evil Exp 4400 Gold 3790 9. nuro Exp 16360 Gold 14100 10. bert2211 Exp 140 Gold 20 11. Lightfoot Exp 12590 Gold 10380 12. Trebonius Exp 9090 Gold 7090 13. Pirate Exp 1690 Gold 1150 14. Cyril Exp 2690 Gold 340 15. Spock10 Exp 5260 Gold 5000 Press -NEXT- for more spaces. -SHIFT-DATA- for notefile. -SHIFT-LAB- for Hall of Fame. (L437173)
 - `attack`: Fight who and with what? (L437254)
 - `drop brick`: There is a small brick made of clay here. Taken! (×11, L10943) / There is a small brick made of clay here. (×5, L10877)
 - `drop platinum bar`: There is a large platinum bar here. Taken! (×15, L27848) / There is a large platinum bar here. (×14, L27782) / There is a large platinum bar here. But there is nothing to take! (L28706) / There is a large platinum bar here. The thief, being as descrete as possible, takes everything of value you have and leaves. (L29465) / There is a large platinum bar here. The thief, being as descrete as possible, takes everything of value you have and leaves. Taken! (L29531)
 - `drop sphere`: There is a shiny crystal sphere here. (L297813)
 - `fie`: Press SHIFT/HELP to quit this game, NEXT to continue fie (L376000)
-- `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×11, L688351)
+- `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×12, L688351)
 - `i see the light`: Good for you! (L1074463) / dow (L1075439) / > I see the li -> Corridor room 9 (L1076029) / > w -> Corridor room 9 (L1077692)
 - `inventory`: (inventory page) (×3, L298936)
 - `kiss`: Fight who and with what? (L437258)
@@ -5124,7 +5168,7 @@ You are standing on some type of platform. Below you a corridor stretchs to the 
 - `take platinum bar`: Taken! (×30, L27815) / The thief, being as descrete as possible, takes everything of value you have and leaves. Taken! (×2, L29498)
 - `take sphere`: Taken! (L297818)
 - `turn off lamp`: Your gas lamp is now ! (L654123)
-- `turn on lamp`: Your gas lamp is already lit! (×11, L688356)
+- `turn on lamp`: Your gas lamp is already lit! (×12, L688356)
 - `wave sphere`: Waving the crystal sphere does nothing. (L297786)
 - `xyzzy`: Nothing happens. (L507518)
 
@@ -5170,9 +5214,9 @@ You are in a square room with exits to the south and north. On one wall is an in
 
 **Also seen in its text:**
 
-- In the west wall is a wooden door which is locked. (×232, L16721)
+- In the west wall is a wooden door which is locked. (×234, L16721)
 - On one wall is an inscription that reads: No one may pass through this door unless they can solve this riddle: What goes over land & sea with equal swiftness, carries no rider, and leaves no trace of its path? (×147, L16721)
-- On one wall is an inscription that reads: No one may pass through this door unless they can solve this riddle: The beginning of eternity, The end of time and space, The beginning of every end, And the end of every race. (×133, L79547)
+- On one wall is an inscription that reads: No one may pass through this door unless they can solve this riddle: The beginning of eternity, The end of time and space, The beginning of every end, And the end of every race. (×139, L79547)
 - On one wall is an inscription that reads: No one may pass through this door unless they can solve this riddle: What is as deep as a house is tall, round as a bowl, and all the kings horses couldn't draw it up? (×107, L45570)
 - There is a sinister looking individual leaning against the wall nearby. (×22, L41111)
 - He doesn't look friendly! (×22, L41111)
@@ -5184,10 +5228,10 @@ You are in a square room with exits to the south and north. On one wall is an in
 - `down`: You can't go that way! (×3, L115367)
 - `e`: You can't go that way! (L289913)
 - `east`: You can't go that way! (×3, L115235)
-- `north`: -> Curtain of light (×214, L21740)
-- `south`: -> Magnificant cavern (×73, L21014)
+- `north`: -> Curtain of light (×221, L21740)
+- `south`: -> Magnificant cavern (×75, L21014)
 - `up`: You can't go that way! (×3, L115334)
-- `west`: -> Echo room (×77, L16787) / You can't go that way! (×11, L45636) / You can't go that way! You parry a lightning thrust, and the thief salutes you with a grim nod. (L898582) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (L898588)
+- `west`: -> Echo room (×79, L16787) / You can't go that way! (×11, L45636) / You can't go that way! You parry a lightning thrust, and the thief salutes you with a grim nod. (L898582) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (L898588)
 
 **Commands with a real reply:**
 
@@ -5262,11 +5306,11 @@ There is a shallow river in the center of the room which blocks any exit other t
 **Moves:**
 
 - `down`: As you start to cross the river, you notice that your legs are beginning to freeze off! You quickly scramble back to the bank, but not before you get some damage. (L580796) / -> Carpet room (L975025)
-- `east`: -> Dining room (×22, L580443)
+- `east`: -> Dining room (×24, L580443)
 - `north`: -> Dining room (×3, L797069) / As you start to cross the river, you notice that your legs are beginning to freeze off! You quickly scramble back to the bank, but not before you get some damage. (L580429)
 - `south`: As you start to cross the river, you notice that your legs are beginning to freeze off! You quickly scramble back to the bank, but not before you get some damage. (L580436) / -> Carpet room (L797141)
 - `up`: As you start to cross the river, you notice that your legs are beginning to freeze off! You quickly scramble back to the bank, but not before you get some damage. (L580789) / -> Dining room (L797176)
-- `west`: -> Carpet room (×30, L581033) / As you start to cross the river, you notice that your legs are beginning to freeze off! You quickly scramble back to the bank, but not before you get some damage. (L580782)
+- `west`: -> Carpet room (×32, L581033) / As you start to cross the river, you notice that your legs are beginning to freeze off! You quickly scramble back to the bank, but not before you get some damage. (L580782)
 
 **Commands with a real reply:**
 
@@ -5289,10 +5333,10 @@ You are in a round room where your compass doesn't seem to work properly. There 
 
 **Also seen in its text:**
 
-- Your lamp is getting dim. (×46, L346119)
-- Your lamp is getting dimmer. (×45, L346175)
-- Your lamp is quite dim. (×18, L492564)
-- Your lamp is almost out! (×15, L492611)
+- Your lamp is getting dim. (×49, L346119)
+- Your lamp is getting dimmer. (×47, L346175)
+- Your lamp is quite dim. (×20, L492564)
+- Your lamp is almost out! (×17, L492611)
 - Your candle is out! (×13, L626391)
 - Your candle is very short! (×3, L771475)
 - Your candle is growing shorter. (×2, L764494)
@@ -5302,11 +5346,11 @@ You are in a round room where your compass doesn't seem to work properly. There 
 **Moves:**
 
 - `down`: -> Mine entrance (×2, L350203) / -> Chasm (×2, L431100) / -> Temple (L97242) / -> Deep canyon (L431154)
-- `east`: -> Deep canyon (×728, L54286) / -> Temple (×398, L14277) / -> Chasm (×392, L24017) / -> Mine entrance (×379, L38532) / -> Deep ravine (×365, L23588) / e (L792840)
-- `north`: -> Deep canyon (×404, L8499) / -> Chasm (×217, L60606) / -> Deep ravine (×213, L38598) / -> Mine entrance (×207, L62718) / -> Temple (×194, L61827) / north [typed, not yet sent] north (L1039118)
-- `south`: -> Deep canyon (×310, L15037) / -> Mine entrance (×154, L8664) / -> Deep ravine (×142, L91068) / -> Temple (×136, L8565) / -> Chasm (×127, L60738) / -> Dinosaur room (L766293) / -> Alike maze (L792844) / Deep canyon You are on the south edge of a deep canyon. Passages lead off to the east, south and west. You can hear the sound of flowing water below. south -------------------- screen erased -------------------- (L792844) / south [typed, not yet sent] south (L1243784)
+- `east`: -> Deep canyon (×739, L54286) / -> Temple (×406, L14277) / -> Chasm (×396, L24017) / -> Mine entrance (×386, L38532) / -> Deep ravine (×372, L23588) / e (L792840)
+- `north`: -> Deep canyon (×415, L8499) / -> Chasm (×225, L60606) / -> Deep ravine (×222, L38598) / -> Mine entrance (×212, L62718) / -> Temple (×203, L61827) / north [typed, not yet sent] north (L1039118)
+- `south`: -> Deep canyon (×317, L15037) / -> Mine entrance (×157, L8664) / -> Deep ravine (×145, L91068) / -> Temple (×143, L8565) / -> Chasm (×135, L60738) / -> Dinosaur room (L766293) / -> Alike maze (L792844) / Deep canyon You are on the south edge of a deep canyon. Passages lead off to the east, south and west. You can hear the sound of flowing water below. south -------------------- screen erased -------------------- (L792844) / south [typed, not yet sent] south (L1243784)
 - `up`: -> Deep ravine (×2, L431052) / -> Temple (L356306) / -> Mine entrance (L431000) / -> Deep canyon (L431026)
-- `west`: -> Deep canyon (×654, L9555) / -> Temple (×330, L60804) / -> Deep ravine (×321, L60540) / -> Chasm (×309, L99849) / -> Mine entrance (×307, L23093) / -> (in the dark) (×2, L822845) / west [typed, not yet sent] west (×2, L917105)
+- `west`: -> Deep canyon (×663, L9555) / -> Temple (×336, L60804) / -> Deep ravine (×324, L60540) / -> Chasm (×312, L99849) / -> Mine entrance (×310, L23093) / -> (in the dark) (×2, L822845) / west [typed, not yet sent] west (×2, L917105)
 
 **Commands with a real reply:**
 
@@ -5315,7 +5359,7 @@ You are in a round room where your compass doesn't seem to work properly. There 
 - `[lab]`: You have no damage. Press NEXT (L195931)
 - `drop sword`: There is a large sword here. (×18, L811636)
 - `fie`: Press SHIFT/HELP to quit this game, NEXT to continue fie (L141849)
-- `fill lamp`: You don't have a gas can. (×7, L492579) / Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×5, L680556)
+- `fill lamp`: You don't have a gas can. (×8, L492579) / Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×5, L680556)
 - `i see the light`: Good for you! (L1079742)
 - `inventory`: (inventory page) (L1301145)
 - `kill thief with lamp`: There is no thief ! (L1301204)
@@ -5335,22 +5379,23 @@ You are in a long east/west corridor. A faint rumbling noise can be heard in the
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×23, L56368)
-- He doesn't look friendly! (×23, L56368)
+- There is a sinister looking individual leaning against the wall nearby. (×24, L56368)
+- He doesn't look friendly! (×24, L56368)
 - There is a ruby lying here. (L305248)
 
 **Moves:**
 
 - `down`: You can't go that way! (×2, L128534)
-- `east`: -> Forked path (×174, L56071)
+- `east`: -> Forked path (×176, L56071)
 - `north`: You can't go that way! (×5, L126950) / -> 25 foot n/s canyon (L786708)
 - `south`: You can't go that way! (×3, L126983)
 - `up`: You can't go that way! (×2, L128501)
-- `west`: -> Small pit (×143, L56401)
+- `west`: -> Small pit (×145, L56401)
 
 **Commands with a real reply:**
 
 - `(between commands)`: At your feet is a small pit breathing traces of white mist. An east passage ends here except for a small crack leading on. The crack is far too narrow to squeeze through. There are paths heading north, south and east. (L786701)
+- `[lab]`: You are damaged 11%. (You will heal one point for each turn.) Press NEXT (L1359830)
 - `drop lamp`: There is a large gas lamp. (L201463)
 - `enter crack`: There is a large gas lamp. Sorry, but I don't understand. (L201496)
 - `i see the light`: Good for you! (L1081409)
@@ -5369,8 +5414,8 @@ You are in a secret canyon which here runs east to west. (L536227)
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×3, L608509)
-- He doesn't look friendly! (×3, L608509)
+- There is a sinister looking individual leaning against the wall nearby. (×4, L608509)
+- He doesn't look friendly! (×4, L608509)
 - Your lamp is getting dim. (×2, L1124827)
 - Your lamp is getting dimmer. (L913414)
 - Your lamp is quite dim. (L1289840)
@@ -5378,14 +5423,15 @@ You are in a secret canyon which here runs east to west. (L536227)
 **Moves:**
 
 - `down`: You can't go that way! (L536465)
-- `east`: -> West bank fissure (×58, L536246)
+- `east`: -> West bank fissure (×60, L536246)
 - `north`: You can't go that way! (L536238)
 - `south`: You can't go that way! (L536242)
 - `up`: You can't go that way! (L536461)
-- `west`: -> Tall e/w canyon (×61, L536395)
+- `west`: -> Tall e/w canyon (×63, L536395)
 
 **Commands with a real reply:**
 
+- `[lab]`: You are damaged 34%. (You will heal one point for each turn.) Press NEXT (L1367799)
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (L1289853)
 - `i see the light`: Good for you! (L1089369)
 - `light candle`: You don't have the candle! (L1028382)
@@ -5412,7 +5458,7 @@ You are in a large room carved out of sedimentary rock. The floor and walls are 
 **Moves:**
 
 - `down`: You can't go that way! (×33, L743288) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (×3, L756301)
-- `east`: -> Different mazes (×106, L52109)
+- `east`: -> Different mazes (×108, L52109)
 - `north`: You can't go that way! (×2, L206842)
 - `pray`: -> Sedimentary rock (L362057)
 - `south`: You can't go that way! (×2, L206875)
@@ -5448,7 +5494,7 @@ You are inside a small tool shed. Unfortunately, some previous adventurer has ta
 
 - `down`: You can't go that way! (L230086)
 - `e`: -> Orchard (×17, L1249780)
-- `east`: -> Orchard (×222, L4416) / That what? (L1169187)
+- `east`: -> Orchard (×224, L4416) / That what? (L1169187)
 - `north`: You can't go that way! (L229888)
 - `out`: -> Orchard (L438248)
 - `south`: You can't go that way! (×4, L4747)
@@ -5465,8 +5511,8 @@ You are inside a small tool shed. Unfortunately, some previous adventurer has ta
 - `light candle`: You don't have the candle! (L1041950)
 - `open chest`: Open what? (L81578)
 - `take`: But there is nothing to take! (L1329737)
-- `take candle`: Taken! (×50, L4383) / There is a wrench here. Taken! (×2, L519525)
-- `take wrench`: There is a candle here. Taken! (×192, L295144) / Taken! (×15, L4350) / take wr [typed, not yet sent] take wr (L1169179)
+- `take candle`: Taken! (×52, L4383) / There is a wrench here. Taken! (×2, L519525)
+- `take wrench`: There is a candle here. Taken! (×194, L295144) / Taken! (×15, L4350) / take wr [typed, not yet sent] take wr (L1169179)
 - `wave rod`: Waving the rusty rod does nothing. (L1041941)
 - `xyzzy`: Nothing happens. (L296130)
 
@@ -5485,9 +5531,9 @@ There are skeletons embeded in the walls of this room. It seems that they have b
 - `down`: You can't go that way! (L580623)
 - `east`: You can't go that way! (L580579) / -> Skeleton room (L964818)
 - `north`: You can't go that way! (L580285)
-- `south`: -> Flashing room (×74, L580289)
+- `south`: -> Flashing room (×76, L580289)
 - `up`: You can't go that way! (L580619)
-- `west`: -> Armory (×114, L580583)
+- `west`: -> Armory (×116, L580583)
 
 **Commands with a real reply:**
 
@@ -5498,7 +5544,7 @@ There are skeletons embeded in the walls of this room. It seems that they have b
 - `out`: Which way? (L1262264)
 - `read bible`: The bible in written in an unfamiliar language. (L795149)
 - `take`: But there is nothing to take! (L1334799)
-- `take canary`: Taken! (×17, L580860)
+- `take canary`: Taken! (×18, L580860)
 - `wave rod`: Waving the rusty rod does nothing. (L795161)
 - `xyzzy`: Nothing happens. (L795174)
 
@@ -5523,7 +5569,7 @@ You are in a room with a long very slippery walkway. The path leads to the edge 
 - `up`: You can't go that way! (L234773)
 - `walk east`: -> Lava room (L631889)
 - `walk slowly east`: -> Lava room (L105377)
-- `west`: -> Forked path (×54, L56335)
+- `west`: -> Forked path (×56, L56335)
 
 **Commands with a real reply:**
 
@@ -5541,7 +5587,7 @@ You are in a room with a long very slippery walkway. The path leads to the edge 
 - `read bible`: The bible in written in an unfamiliar language. (L631851)
 - `take`: But there is nothing to take! (L1337563)
 - `take bottle`: There is a ruby lying here. There is a bible laying here. Taken! (L631874)
-- `take ruby`: Taken! (×41, L56302) / Taken! The thief stabs nonchalantly with his stilletto and misses. (L907612)
+- `take ruby`: Taken! (×43, L56302) / Taken! The thief stabs nonchalantly with his stilletto and misses. (L907612)
 - `take shovel`: There is a ruby lying here. Taken! (L1174324)
 - `throw bible`: hits the fall and falls to the floor. There is a bible laying here. (L631865)
 - `throw ruby`: hits the fall and falls to the floor. There is a ruby lying here. The thief, being as descrete as possible, takes everything of value you have and leaves. (L907618) / hits the fall and falls to the floor. There is a ruby lying here. (L908827)
@@ -5559,32 +5605,38 @@ You are inside the small building. You discover that this is a one room house. T
 
 **Also seen in its text:**
 
-- There is a rug heaped in the corner, and an open trap door in the middle of the floor. (×118, L36086)
+- There is a rug heaped in the corner, and an open trap door in the middle of the floor. (×147, L36086)
 - There is a ring of skeleton keys. (×27, L617392)
+- There is a small pocket knife laying here. (×25, L617047)
+- And more! (×22, L617047)
+- There is a faint map. (×21, L617047)
 - A pair of boots are laying here. (×20, L674778)
-- There is a small pocket knife laying here. (×19, L617047)
 - There is a wrench here. (×17, L617047)
-- And more! (×14, L617047)
-- There is a faint map. (×13, L617047)
 - There is a text book on the floor here. (×12, L714510)
 - There is a small brass bell here. (×11, L617392)
 - There is a large shovel here. (×10, L624875)
+- There is a large sword here. (×8, L1374190)
+- There is a burned out lantern here. (×8, L1374190)
 - There is a book of matches. (×7, L617392)
 - There is a small tin cup sitting here. (×6, L617047)
 - There is a rug heaped in the corner, and a closed trap door in the middle of the floor. (×5, L437456)
 - You can't go that way! (×3, L411109)
 - There is a rusty rod laying here with a star on it. (×2, L705367)
+- There is a hand-held mirror covered with diamonds. (×2, L1374190)
+- Your candle is quite short. (×2, L1374937)
 - own Pardon me? (L36086)
 - There is a small gas can sitting here. (L617047)
 - There is a sapphire-encrusted bracelet here. (L1352111)
 - There is a jewel-encrusted egg here. (L1352111)
+- Your candle is out! (L1375435)
+- There is a small brick made of clay here. (L1375895)
 
 **Moves:**
 
 - `cough`: -> South forest (L1326046)
-- `down`: -> Cellar (×235, L511) / You can't go that way! (×2, L423058) / -> Small building (L36086) / -> South forest (L413938) / -> North forest (L419552)
+- `down`: -> Cellar (×239, L511) / You can't go that way! (×2, L423058) / -> Small building (L36086) / -> South forest (L413938) / -> North forest (L419552)
 - `ears`: -> East forest (L1326301)
-- `east`: -> East forest (×350, L227710) / -> Small building (×11, L715578)
+- `east`: -> East forest (×352, L227710) / -> Small building (×11, L715578)
 - `exist`: -> Outside building (L1326361)
 - `exit flimble`: -> Outside building (L448999)
 - `exits`: -> Outside building (L1326391)
@@ -5594,15 +5646,15 @@ You are inside the small building. You discover that this is a one room house. T
 - `look`: -> Small building (×3, L1328996)
 - `mouth`: -> South forest (L1327447)
 - `north`: -> North forest (×18, L228106) / Press SHIFT/HELP to quit this game, NEXT to continue (L418099) / > n -> Small building (L424887) / South forest You are in a dense forest. You have tried to continue onward, but there doesn't seem to be anyway you can continue. I would suggest going back where you came ! -------------------- screen erased -------------------- (L424887) / -> Small building (L424950) / North forest You are in a dense forest. You have tried to continue onward, but there doesn't seem to be anyway you can continue. I would suggest going back where you came ! -------------------- screen erased -------------------- (L424950)
-- `open trap door`: The trap door is open! (×222, L378) / The trap door is already open! (×2, L657644) / -> South forest (L413806) / -> North forest (L419420) / door (L1142120)
+- `open trap door`: The trap door is open! (×223, L378) / The trap door is already open! (×2, L657644) / -> South forest (L413806) / -> North forest (L419420) / door (L1142120)
 - `out`: -> Outside building (×3, L437698)
 - `return`: -> Outside building (L1163878)
 - `rotten`: -> Outside building (L1328016)
-- `south`: -> South forest (×46, L36086) / You can't go that way! -> Small building (×2, L414888) / -> Outside building (L417606) / Press SHIFT/HELP to quit this game, NEXT to continue fie (L418033) / -> North forest (L420800) / You can't go that way! (L423025) / -> Small building (L423155) / (inventory page) (L424798)
+- `south`: -> South forest (×47, L36086) / You can't go that way! -> Small building (×2, L414888) / -> Outside building (L417606) / Press SHIFT/HELP to quit this game, NEXT to continue fie (L418033) / -> North forest (L420800) / You can't go that way! (L423025) / -> Small building (L423155) / (inventory page) (L424798)
 - `take sword`: But there is nothing to take! (L777572) / e swo (L777721) / -> East forest (L785590)
-- `turn on lamp`: There is a rug heaped in the corner, and an open trap door in the middle of the floor. (×57, L26329) / Done. (×48, L36086) / Done. -> Small building (×47, L296394) / -> Small building (L1074546)
+- `turn on lamp`: There is a rug heaped in the corner, and an open trap door in the middle of the floor. (×57, L26329) / Done. -> Small building (×49, L296394) / Done. (×48, L36086) / -> Small building (L1074546)
 - `up`: You can't go that way! (×3, L228370) / You can't go that way! [typed, not yet sent] n (L411142) / -> North forest (L419816)
-- `west`: -> Outside building (×314, L6287) / -> South forest (L407331) / -> North forest (L414268)
+- `west`: -> Outside building (×318, L6287) / -> South forest (L407331) / -> North forest (L414268)
 - `wet`: -> Outside building (L1328839)
 - `why me lord?`: -> South forest (L424666)
 
@@ -5610,6 +5662,7 @@ You are inside the small building. You discover that this is a one room house. T
 
 - `(between commands)`: Press SHIFT/HELP to quit this game, NEXT to continue (×8, L1326184) / You are inside the small building. You discover that this is a one room house. There are broken windows in all four walls. There is debris spread over the entire floor and it is obvious that there hasn't been anyone here for a long time. Over in the corner there is a large open trophy case. There is a rug heaped in the corner, and an open trap door in the middle of the floor. (L1318141)
 - `[help]`: DATA for list of items you are carrying SHIFT/DATA to replot the page LAB for info about your health SHIFT/LAB for list of items in trophy case Terms: 'f/foregnd' to switch to foreground processing 'b/backgnd' to switch to background processing Things to say: 'score' Will give your score so far 'quit' Will terminate this game. 'save' Will let you save your status in the specified common. Press NEXT (L227610)
+- `[shift-lab]`: Items in the trophy case: skeleton keys jade figurine huge diamond bag of coins platinum bar pearl necklace crystal trident torch sapphire bracelet wrench painting pot of gold large emerald brick crystal sphere birds nest jewel-encrusted egg clockwork canary statue pair of boots computer card text book Press NEXT (L1374273) / Items in the trophy case: skeleton keys jade figurine huge diamond bag of coins platinum bar pearl necklace crystal trident torch sapphire bracelet wrench painting pot of gold large emerald crystal sphere birds nest jewel-encrusted egg clockwork canary statue pair of boots computer card text book Press NEXT (L1374390) / Items in the trophy case: skeleton keys computer card jade figurine text book huge diamond bag of coins platinum bar pearl necklace crystal trident torch sapphire bracelet grail bell wrench painting pot of gold large emerald crown crystal sphere birds nest jewel-encrusted egg clockwork canary bible pair of boots Press NEXT (L1375026) / Items in the trophy case: pocket knife painting large sword pot of gold skeleton keys large emerald gas lamp shovel matches crown faint map crystal sphere jade figurine birds nest huge diamond jewel-encrusted egg burned-out lantern clockwork canary bag of coins statue platinum bar gas can pearl necklace tin cup hand mirror bottle of water ruby rusty rod crystal trident bible torch atomizer sapphire bracelet pair of boots fancy violin computer card grail text book bell candle wrench Press NEXT (L1375861)
 - `abandon every hope`: You have died! Please press NEXT (×2, L1222622)
 - `attack sword`: Fight who? (L777643)
 - `bake`: Taken! (L1325502)
@@ -5639,6 +5692,7 @@ You are inside the small building. You discover that this is a one room house. T
 - `drop bowl`: You don't have the bell! (L1219988)
 - `drop bracelet`: There is a sapphire-encrusted bracelet here. (L1351594)
 - `drop bribe`: You don't have the bible! (L1210874)
+- `drop brick`: There is a small brick made of clay here. (×2, L1374386)
 - `drop bury`: You don't have the ruby! (L1219649)
 - `drop canary`: There is a golden clockwork canary here. (L1352130)
 - `drop candle`: You don't have the candle! (L714490)
@@ -5651,7 +5705,7 @@ You are inside the small building. You discover that this is a one room house. T
 - `drop gild`: You don't have the pot of gold! (L1242217)
 - `drop keys`: There is a ring of skeleton keys. (×6, L714486)
 - `drop kindle`: You don't have the candle! (L1210715)
-- `drop knife`: There is a small pocket knife laying here. (×4, L1042348) / You don't have the pocket knife! (L1043655)
+- `drop knife`: There is a small pocket knife laying here. (×5, L1042348) / You don't have the pocket knife! (L1043655)
 - `drop lamp`: There is a large gas lamp. (L1329058)
 - `drop latin`: You don't have the burned-out lantern! (L1210117)
 - `drop march`: You don't have the matches! (L1210107)
@@ -5669,6 +5723,7 @@ You are inside the small building. You discover that this is a one room house. T
 - `drop sceptre`: You don't have the crystal sphere! (L1219875)
 - `drop shovel`: There is a large shovel here. (×6, L706276)
 - `drop spectre`: You don't have the crystal sphere! (L1210112)
+- `drop statue`: There is a beautiful statue here. (L1374966)
 - `drop statuette`: You don't have the statue! (L1222141)
 - `drop text book`: There is a text book on the floor here. (L714478)
 - `drop torch`: You don't have the torch! (L1210102)
@@ -5738,7 +5793,7 @@ You are inside the small building. You discover that this is a one room house. T
 - `lick`: Eat what? (L1327259)
 - `lift`: Move what? (L1329312)
 - `light`: Light what? (L1329316)
-- `light candle`: You don't have the candle! (L1041607)
+- `light candle`: You don't have the candle! (L1041607) / The candle is lit. -> Small building (L1373620)
 - `light lamp`: There is a rug heaped in the corner, and an open trap door in the middle of the floor. (L478)
 - `light sword`: Turn on a large sword? (L777610)
 - `lights`: Light what? (L1327271)
@@ -6933,7 +6988,7 @@ You are inside the small building. You discover that this is a one room house. T
 - `move route`: Move what? (L1238105)
 - `move rubber`: Move what? (L1236165)
 - `move rubble rudder`: Move what? (L1236169)
-- `move rug`: With a great effort, you move the rug into the corner of the room. You now see a trap door that was hidden by the rug. (×224, L345)
+- `move rug`: With a great effort, you move the rug into the corner of the room. You now see a trap door that was hidden by the rug. (×225, L345)
 - `move ruin`: Move what? (L1240355)
 - `move ruler rumor`: Move what? (L1238113)
 - `move rumble`: Move what? (L1236181)
@@ -7407,18 +7462,22 @@ You are inside the small building. You discover that this is a one room house. T
 - `put`: Drop what? (L1329384)
 - `put bag in case`: Done! (×15, L674162)
 - `put bar in case`: Done! (×15, L674150)
+- `put bell in case`: Done! (L1374980)
+- `put bible in case`: Done! (L1374994)
 - `put bracelet in case`: Done! (×35, L535492) / You don't have the sapphire bracelet! (×18, L580015)
+- `put brick in case`: Done! (L1376120)
 - `put bulb in lantern`: Taken! put b I'm still confused. (L425131)
 - `put canary in case`: Done! (×13, L617070)
 - `put card in case`: You don't have the computer card! (×3, L617082)
-- `put crown in case`: Done! (×22, L59121)
+- `put crown in case`: Done! (×23, L59121)
 - `put diamond in case`: Done! (×15, L674138)
 - `put egg in case`: Done! (×41, L580020) / You don't have the jewel-encrusted egg! (×5, L657635)
 - `put emerald in case`: Done! (×15, L674166)
 - `put figurine in case`: Done! (×15, L674142)
 - `put gold in case`: Done! (×15, L674158)
-- `put grail in case`: Done! (×4, L702964)
+- `put grail in case`: Done! (×5, L702964)
 - `put lamp in case`: Done! (×2, L777261)
+- `put matches in case`: Done! (L1373638)
 - `put mirror in case`: Done! (×22, L59187)
 - `put necklace in case`: Done! (×13, L617074)
 - `put nest in case`: Done! (×13, L617078)
@@ -7449,28 +7508,37 @@ You are inside the small building. You discover that this is a one room house. T
 - `stab sword`: Fight who? (L777635)
 - `take`: But there is nothing to take! (×4, L1329012) / That what? (×2, L1329066) / Taken! (L1328983)
 - `take all`: All taken. (L1242387)
-- `take bell`: There is a small pocket knife laying here. There is a ring of skeleton keys. There is a book of matches. There is a faint map. There is a wrench here. And more! Taken! (L1126536) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a wrench here. There is a large shovel here. There is a small tin cup sitting here. And more! Taken! (L1142029)
-- `take bible`: There is a small pocket knife laying here. There is a ring of skeleton keys. There is a book of matches. There is a faint map. There is a wrench here. And more! Taken! (L1126546) / There is no bible here. (L1142039)
+- `take bell`: There is a small pocket knife laying here. There is a ring of skeleton keys. There is a book of matches. There is a faint map. There is a wrench here. And more! Taken! (L1126536) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a wrench here. There is a large shovel here. There is a small tin cup sitting here. And more! Taken! (L1142029) / There is a small pocket knife laying here. There is a large sword here. There is a large gas lamp. There is a faint map. There is a burned out lantern here. And more! Taken! (L1374970)
+- `take bell from case`: Done! (L1372178)
+- `take bible`: There is a small pocket knife laying here. There is a ring of skeleton keys. There is a book of matches. There is a faint map. There is a wrench here. And more! Taken! (L1126546) / There is no bible here. (L1142039) / There is a small pocket knife laying here. There is a large sword here. There is a large gas lamp. There is a faint map. There is a burned out lantern here. And more! Taken! (L1374984)
 - `take boots`: There is a large shovel here. There is a rusty rod laying here with a star on it. Taken! (L706287)
 - `take bracelet`: There is a ring of skeleton keys. There is a pearl necklace here. Neptune's own crystal trident is here. There is a large shovel here. There is a small birds nest here. And more! Taken! (L1352164)
+- `take brick from case`: Done! (×2, L1374382)
 - `take canary`: There is a ring of skeleton keys. There is a pearl necklace here. Neptune's own crystal trident is here. There is a large shovel here. There is a small birds nest here. And more! Taken! (L1352174)
 - `take candle`: There is no candle here. (L1142049)
+- `take candle from case`: Done! (L1372170)
+- `take crown`: There is a small pocket knife laying here. There is a large sword here. There is a large gas lamp. There is a faint map. There is a burned out lantern here. And more! Taken! (L1375012)
 - `take cup`: There is no tin cup here. (L423058)
 - `take egg`: There is a ring of skeleton keys. There is a pearl necklace here. Neptune's own crystal trident is here. There is a sapphire-encrusted bracelet here. There is a large shovel here. And more! Taken! (L1352154)
 - `take everything`: All taken. (L1242585)
+- `take grail`: There is a small pocket knife laying here. There is a large sword here. There is a large gas lamp. There is a faint map. There is a burned out lantern here. And more! Taken! (L1374998)
 - `take keys`: There is a large shovel here. There is a rusty rod laying here with a star on it. A pair of boots are laying here. Taken! (L706280)
-- `take lamp`: Taken! (×440, L312) / Taken! move r (L36086) / But there is nothing to take! (L777277) / There is a small pocket knife laying here. Taken! (L1242453)
-- `take lamp from case`: Done! (×2, L777281)
+- `take knife from case`: Done! (L1374265)
+- `take lamp`: Taken! (×443, L312) / Taken! move r (L36086) / But there is nothing to take! (L777277) / There is a small pocket knife laying here. Taken! (L1242453)
+- `take lamp from case`: Done! (×3, L777281)
 - `take lantern`: There is no burned-out lantern here. -> North forest (L424981)
 - `take map`: There is a small pocket knife laying here. There is no faint map here. (L1242486)
 - `take matches`: There is a small pocket knife laying here. There is a ring of skeleton keys. There is a faint map. There is a wrench here. There is a large shovel here. And more! Taken! (L1126556) / There is no matches here. (L1142044)
+- `take matches from case`: Done! (L1372174)
 - `take necklace`: There is a ring of skeleton keys. Neptune's own crystal trident is here. There is a large shovel here. There is a small birds nest here. A pair of boots are laying here. Taken! (L1352184)
 - `take nest`: There is a ring of skeleton keys. There is a large shovel here. A pair of boots are laying here. Taken! (L1352201)
+- `take rope from case`: Done! (L1372162)
 - `take shovel`: There is a small pocket knife laying here. There is a small brass bell here. There is a wrench here. There is a small tin cup sitting here. Taken! (L1042514)
+- `take statue from case`: Done! (L1374962)
 - `take sword from case`: The large sword is not in the case! (L777928)
 - `take trident`: There is a ring of skeleton keys. There is a large shovel here. There is a small birds nest here. A pair of boots are laying here. Taken! (L1352193)
 - `throw sword`: hits the fall and falls to the floor. There is a large sword here. (L777716)
-- `turn off lamp`: Your gas lamp is now ! (L59253)
+- `turn off lamp`: Your gas lamp is now ! (×3, L59253)
 - `turn off sword`: Turn off a large sword? (L777600)
 - `turn on sword`: Turn on a large sword? (L777605)
 - `type sword`: But there is nothing to take! (L777568)
@@ -7499,7 +7567,7 @@ You are in a small chamber filled with large boulders. The walls are very warm, 
 - `north`: You can't go that way! (×3, L127841)
 - `south`: You can't go that way! (×3, L127874)
 - `up`: You can't go that way! (×2, L234938)
-- `west`: -> Warm walls (×146, L127643)
+- `west`: -> Warm walls (×148, L127643)
 
 **Commands with a real reply:**
 
@@ -7516,7 +7584,7 @@ You are in a small chamber filled with large boulders. The walls are very warm, 
 - `out`: Which way? (L458758)
 - `read bible`: The bible in written in an unfamiliar language. (L915028)
 - `take`: But there is nothing to take! (L1330012)
-- `take bell`: Taken! (×126, L127775) / Taken! The thief, being as descrete as possible, takes everything of value you have and leaves. (L529043) / There is a bible laying here. Taken! (L915065)
+- `take bell`: Taken! (×128, L127775) / Taken! The thief, being as descrete as possible, takes everything of value you have and leaves. (L529043) / There is a bible laying here. Taken! (L915065)
 - `take bible`: Taken! (L915070)
 - `take matches`: But there is nothing to take! (L143090)
 - `turn off candle`: Your candle is now ! (L915090)
@@ -7532,23 +7600,25 @@ You are in a small crawlway going east to west. There is a spiral staircase goin
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×20, L8333)
-- He doesn't look friendly! (×20, L8333)
+- There is a sinister looking individual leaning against the wall nearby. (×23, L8333)
+- He doesn't look friendly! (×23, L8333)
 - Your lamp is getting dim. (×3, L630306)
 - Your lamp is getting dimmer. (×2, L630372)
 - Your lamp is quite dim. (L913512)
+- Your candle is very short! (L1375173)
 
 **Moves:**
 
 - `down`: You can't go that way! (L357356)
-- `east`: -> West end vast hall (×135, L7574) / -> Small crawlway (L775474) / Above dome You are at the periphery of a large dome, which forms the ceiling of another room below. Protecting you from a precipitous drop is a wooden railing which circles the dome. Hanging down from the railing is a role which ends about 10 feet from the floor. ea -------------------- screen erased -------------------- (L775474) / w (L775987) / -> Above dome (L775991)
+- `east`: -> West end vast hall (×139, L7574) / -> Small crawlway (L775474) / Above dome You are at the periphery of a large dome, which forms the ceiling of another room below. Protecting you from a precipitous drop is a wooden railing which circles the dome. Hanging down from the railing is a role which ends about 10 feet from the floor. ea -------------------- screen erased -------------------- (L775474) / w (L775987) / -> Above dome (L775991)
 - `north`: You can't go that way! (L357348)
 - `south`: You can't go that way! (L357352)
-- `up`: -> Deep ravine (×91, L8366)
-- `west`: -> Above dome (×217, L8267) / eas (L775980)
+- `up`: -> Deep ravine (×97, L8366)
+- `west`: -> Above dome (×227, L8267) / eas (L775980)
 
 **Commands with a real reply:**
 
+- `[lab]`: You have no damage. Press NEXT (×3, L1372327)
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (L913526)
 - `i see the light`: Good for you! (L1084741)
 - `inventory`: (inventory page) (L357337)
@@ -7575,8 +7645,8 @@ At your feet is a small pit breathing traces of white mist. An east passage ends
 **Moves:**
 
 - `down`: You can't go that way! (×2, L125498) / You can't go that way! Shifting in the midst of a thrust, the thief knocks you unconscious with the haft of his stilletto. down You have died! Please press NEXT (L56567)
-- `east`: -> Rumbling east/west (×173, L56038)
-- `north`: -> 25 foot n/s canyon (×156, L53988)
+- `east`: -> Rumbling east/west (×175, L56038)
+- `north`: -> 25 foot n/s canyon (×158, L53988)
 - `south`: -> Underground reservoir (×12, L56434)
 - `up`: You can't go that way! (×2, L125465)
 - `west`: You can't go that way! (×2, L125432)
@@ -7687,7 +7757,7 @@ You are in a splendid chamber thirty feet high. The walls are frozen rivers of o
 - `north`: You can't go that way! (×13, L76921)
 - `south`: You can't go that way! (×7, L292532)
 - `up`: You can't go that way! (×11, L76690)
-- `west`: -> Windy room (×136, L52506)
+- `west`: -> Windy room (×138, L52506)
 
 **Commands with a real reply:**
 
@@ -7730,7 +7800,7 @@ A large stalactite extends from the roof and almost reaches the floor below. You
 
 **Moves:**
 
-- `down`: -> Sedimentary rock (×103, L52076)
+- `down`: -> Sedimentary rock (×105, L52076)
 - `east`: You can't go that way! (L361860)
 - `north`: -> Intersecting corridors (×13, L43159)
 - `south`: You can't go that way! (L361856)
@@ -7739,9 +7809,9 @@ A large stalactite extends from the roof and almost reaches the floor below. You
 
 **Commands with a real reply:**
 
-- `(between commands)`: Stalactite room A large stalactite extends from the roof and almost reaches the floor below. You could climb down it, and jump safely to the floor, but having done so you would not be able to reach it to climb back up. There is a path leading north. (×82, L533149) / Stalactite room A large stalactite extends from the roof and almost reaches the floor below. You could climb down it, and jump safely to the floor, but having done so you would not be able to reach it to climb back up. There is a path leading north. There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×4, L569691)
+- `(between commands)`: Stalactite room A large stalactite extends from the roof and almost reaches the floor below. You could climb down it, and jump safely to the floor, but having done so you would not be able to reach it to climb back up. There is a path leading north. (×84, L533149) / Stalactite room A large stalactite extends from the roof and almost reaches the floor below. You could climb down it, and jump safely to the floor, but having done so you would not be able to reach it to climb back up. There is a path leading north. There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×4, L569691)
 - `i see the light`: Good for you! (×2, L1085136)
-- `inventory`: (inventory page) (×87, L531002) / tor (×5, L872845) / or (×4, L780726) / nto (×2, L1108377) / ntor (L803952) / nt (L1067995) / to (L1171914) / inve (L1289130)
+- `inventory`: (inventory page) (×89, L531002) / tor (×5, L872845) / or (×4, L780726) / nto (×2, L1108377) / ntor (L803952) / nt (L1067995) / to (L1171914) / inve (L1289130)
 - `light candle`: You don't have the candle! (L1026647)
 - `move stalactite`: Move what? (L464130)
 - `move stalagmite`: Move what? (L464146)
@@ -7759,20 +7829,21 @@ You are in a hallway of stone which exits to the east and south. (L615902)
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (L796678)
-- He doesn't look friendly! (L796678)
+- There is a sinister looking individual leaning against the wall nearby. (×2, L796678)
+- He doesn't look friendly! (×2, L796678)
 
 **Moves:**
 
 - `down`: You can't go that way! (L616322)
-- `east`: -> Carpet room (×17, L615946)
+- `east`: -> Carpet room (×19, L615946)
 - `north`: You can't go that way! (L615913)
-- `south`: -> Padded room (×29, L615917)
+- `south`: -> Padded room (×31, L615917)
 - `up`: You can't go that way! (L616318)
 - `west`: You can't go that way! (L616314)
 
 **Commands with a real reply:**
 
+- `[lab]`: You have no damage. Press NEXT (L1383884)
 - `i see the light`: Good for you! (L1104673)
 - `light candle`: You don't have the candle! (L1044849)
 - `light matches`: Done. (L796720)
@@ -7792,10 +7863,10 @@ The river divides here and flows from the south to the north and west. The curre
 
 - `down`: You can't go that way! (L383337)
 - `east`: You can't go that way! (L383329)
-- `north`: -> Foggy mist (×243, L5638)
-- `south`: -> Wide stream (×34, L6914)
+- `north`: -> Foggy mist (×245, L5638)
+- `south`: -> Wide stream (×36, L6914)
 - `up`: You can't go that way! (L383333)
-- `west`: -> Narrows (×57, L6749)
+- `west`: -> Narrows (×59, L6749)
 
 **Commands with a real reply:**
 
@@ -7819,14 +7890,14 @@ There is a grating in the dirt here that the water flows into. The area is surro
 
 **Also seen in its text:**
 
-- The grate is locked. (×57, L6782)
+- The grate is locked. (×59, L6782)
 - Your lamp is getting dimmer. (L706359)
 - Your lamp is quite dim. (L797093)
 
 **Moves:**
 
-- `down`: -> Dining room (×42, L580224) / Done. -> Stream grate (×5, L589557) / You can't go that way! (×3, L59484)
-- `east`: -> Narrows (×40, L6848)
+- `down`: -> Dining room (×44, L580224) / Done. -> Stream grate (×5, L589557) / You can't go that way! (×3, L59484)
+- `east`: -> Narrows (×42, L6848)
 - `north`: You can't go that way! (×10, L383376)
 - `south`: You can't go that way! (L383380)
 - `up`: You can't go that way! (×10, L383384)
@@ -7840,9 +7911,9 @@ There is a grating in the dirt here that the water flows into. The area is surro
 - `open sword`: The book is now open. (L777481)
 - `out`: Which way? (L438488)
 - `take`: But there is nothing to take! (L1334687)
-- `turn off lamp`: Your gas lamp is now ! (×11, L674658)
-- `turn on lamp`: Done. -> Stream grate (×32, L580211) / Done. (×5, L1262008) / Your gas lamp is already lit! (L615747)
-- `unlock grate`: The grate is unlocked and open. (×40, L580203) / You don't have the skeleton keys! (×3, L295911) / The grate is already open. (×3, L706355)
+- `turn off lamp`: Your gas lamp is now ! (×12, L674658)
+- `turn on lamp`: Done. -> Stream grate (×34, L580211) / Done. (×5, L1262008) / Your gas lamp is already lit! (L615747)
+- `unlock grate`: The grate is unlocked and open. (×42, L580203) / You don't have the skeleton keys! (×3, L295911) / The grate is already open. (×3, L706355)
 - `unlock grate with lamp`: You can't unlock a gate with a gas lamp! (L777452)
 - `unlock grate with sword`: You can't unlock a gate with a large sword! (L777447)
 - `unlock grate with wrench`: You can't unlock a gate with a wrench! (L295917)
@@ -7860,12 +7931,14 @@ You have emerged on the surface. To the north is a vast desert. As you turn to l
 **Also seen in its text:**
 
 - Your lamp is getting dimmer. (×2, L706095)
+- Your candle is quite short. (L1374614)
+- Your candle is out! (L1375261)
 
 **Moves:**
 
 - `down`: You can't go that way! (×37, L547699)
 - `east`: You can't go that way! (×37, L547707)
-- `north`: -> Desert maze (×82, L534868)
+- `north`: -> Desert maze (×87, L534868)
 - `south`: You can't go that way! (×37, L547703)
 - `up`: You can't go that way! (×37, L547695)
 - `west`: You can't go that way! (×38, L547691)
@@ -7879,8 +7952,9 @@ You have emerged on the surface. To the north is a vast desert. As you turn to l
 - `out`: Which way? (L1261707)
 - `read bible`: The bible in written in an unfamiliar language. (L1003553)
 - `take`: But there is nothing to take! (L1334378)
-- `take egg`: Taken! (×59, L547682) / But there is nothing to take! (L785046)
-- `turn off lamp`: Your gas lamp is now ! (×79, L547686)
+- `take egg`: Taken! (×61, L547682) / But there is nothing to take! (×2, L785046)
+- `turn off candle`: Your candle is now ! (L1374630)
+- `turn off lamp`: Your gas lamp is now ! (×82, L547686)
 - `wave bell`: Waving the bell does nothing. (L1003557)
 - `wave rod`: Waving the rusty rod does nothing. (L1041170)
 - `xyzzy`: Nothing happens. (L1003541)
@@ -7902,11 +7976,11 @@ You are in a tall east/west canyon. A low tight crawl goes 3 feet north and drop
 **Moves:**
 
 - `down`: -> Alcove (×3, L536514)
-- `east`: -> Secret canyon (×58, L536450)
-- `north`: -> Alcove (×57, L536406)
+- `east`: -> Secret canyon (×60, L536450)
+- `north`: -> Alcove (×59, L536406)
 - `south`: You can't go that way! (L536446)
 - `up`: You can't go that way! (L536510)
-- `west`: -> End of canyon (×64, L536480)
+- `west`: -> End of canyon (×66, L536480)
 
 **Commands with a real reply:**
 
@@ -7931,8 +8005,8 @@ You are in what appears to be a holy temple. On three walls there are fine inscr
 
 - There is a sinister looking individual leaning against the wall nearby. (×54, L140397)
 - He doesn't look friendly! (×54, L140397)
-- Your lamp is getting dim. (×6, L346102)
-- Your lamp is getting dimmer. (×6, L710535)
+- Your lamp is getting dimmer. (×8, L710535)
+- Your lamp is getting dim. (×7, L346102)
 - Your candle is out! (×4, L626523)
 - Your lamp is quite dim. (×3, L640914)
 - Your lamp is almost out! (×2, L650057)
@@ -7940,11 +8014,11 @@ You are in what appears to be a holy temple. On three walls there are fine inscr
 **Moves:**
 
 - `down`: You can't go that way! (×5, L61200)
-- `east`: -> Dinosaur room (×121, L14310)
-- `north`: -> Round room (×994, L8631)
+- `east`: -> Dinosaur room (×124, L14310)
+- `north`: -> Round room (×1022, L8631)
 - `south`: You can't go that way! (×3, L61134)
 - `up`: You can't go that way! (×11, L8598)
-- `west`: -> Altar (×39, L14739)
+- `west`: -> Altar (×41, L14739)
 
 **Commands with a real reply:**
 
@@ -7998,7 +8072,7 @@ You are on top of the rainbow. Far below you lies the area you have been walking
 - `north`: You can't go that way! (×29, L312352) / You can't go that way! A house falls to the ground somewhere below you. (×2, L334867)
 - `south`: You can't go that way! (×27, L312356) / You can't go that way! A house falls to the ground somewhere below you. (×3, L330949)
 - `up`: You can't go that way! (L393259)
-- `west`: -> West end rainbow (×43, L312392)
+- `west`: -> West end rainbow (×45, L312392)
 
 **Commands with a real reply:**
 
@@ -8025,7 +8099,7 @@ You are at the top of a steep incline above a large room. You could climb down h
 **Moves:**
 
 - `down`: -> Egyptian tomb (×19, L64873)
-- `east`: -> Anteroom (×115, L43753) / -> (in the dark) (L43654) / -> Giant room (L790855)
+- `east`: -> Anteroom (×117, L43753) / -> (in the dark) (L43654) / -> Giant room (L790855)
 - `north`: You can't go that way! (L361936)
 - `south`: You can't go that way! (L361940)
 - `up`: You can't go that way! (L361948)
@@ -8070,7 +8144,7 @@ You are in an oblong room with two rows of chairs along the full length of the r
 - `down`: You can't go that way! (×24, L31907)
 - `east`: You can't go that way! (×41, L11174)
 - `north`: You can't go that way! (×616, L31973)
-- `out`: -> Platform (×178, L11339) / From a moving subway? (×4, L322631) / button The room stops moving immediately. -> Platform (L1066983)
+- `out`: -> Platform (×180, L11339) / From a moving subway? (×4, L322631) / button The room stops moving immediately. -> Platform (L1066983)
 - `south`: You can't go that way! (×609, L32468) / -> Platform (×4, L32006)
 - `up`: You can't go that way! (×25, L11306)
 - `west`: You can't go that way! (×33, L318564)
@@ -8093,7 +8167,7 @@ You are in an oblong room with two rows of chairs along the full length of the r
 - `plover`: That's silly. enter had (L1006915)
 - `push button`: Which button? (×4, L322574)
 - `push go button`: THe room jumps forward. (×5, L465732) / Pushing the "GO" button does nothing. (×2, L147899)
-- `push stop button`: The room stops moving immediately. (×183, L11273) / utton The room stops moving immediately. (×2, L798464) / top button The room stops moving immediately. (L830541) / p (L1066983) / push stop button The room stops moving immediately. (L1133671)
+- `push stop button`: The room stops moving immediately. (×185, L11273) / utton The room stops moving immediately. (×2, L798464) / top button The room stops moving immediately. (L830541) / p (L1066983) / push stop button The room stops moving immediately. (L1133671)
 - `read bible`: The bible in written in an unfamiliar language. (×5, L625930)
 - `read inscription`: Read what? (×3, L322668)
 - `read map`: You don't have the faint map! (L475507)
@@ -8101,7 +8175,7 @@ You are in an oblong room with two rows of chairs along the full length of the r
 - `south-east`: Pardon me? south-w (L1271891)
 - `take`: Taken! (L1340949)
 - `take atomizer`: But there is nothing to take! (×2, L344327)
-- `take cup`: Taken! (×152, L11207) / But there is nothing to take! (L471220)
+- `take cup`: Taken! (×154, L11207) / But there is nothing to take! (L471220)
 - `take platinum bar`: Taken! (×16, L28937) / There is no platinum bar here. (L35755)
 - `take sphere`: But there is nothing to take! (×2, L398707)
 - `throw rope`: You don't have the coil or rope! (L475454)
@@ -8119,27 +8193,27 @@ You are in a room with passages leading in all directions. There are large scrat
 
 **Also seen in its text:**
 
-- A nasty-looking troll, brandishing a bloody axe, blocks all passages out of this room. (×294, L544)
+- A nasty-looking troll, brandishing a bloody axe, blocks all passages out of this room. (×296, L544)
 - Your lamp is getting dim. (×9, L496847)
 - Your lamp is getting dimmer. (×8, L241177)
 - Your lamp is quite dim. (×2, L43984)
 - Your candle is out! (×2, L626364)
+- Your candle is quite short. (×2, L764553)
 - You have a score of 58 points (in 25 turns). (L1469)
 - This ranks you as a Novice Adventurer. (L1469)
 - Your lamp is almost out! (L44116)
 - Your candle is growing shorter. (L642380)
-- Your candle is quite short. (L764553)
 - I see the light Good for you! (L1074330)
 
 **Moves:**
 
 - `down`: You can't go that way! (×6, L10051)
-- `east`: -> Cave below mountain (×72, L9985) / The troll is blocking your path! The troll seems to be afraid to come near you. (L55045)
+- `east`: -> Cave below mountain (×74, L9985) / The troll is blocking your path! The troll seems to be afraid to come near you. (L55045)
 - `fie`: -> Deep ravine (L354692)
-- `north`: -> Deep ravine (×632, L9919)
-- `south`: -> Chasm (×287, L14211) / The troll is blocking your path! The axe gets you right in the side. Ouch! (L643) / The troll is blocking your path! The troll's axe swings down hard and gashes your leg. (L55012)
+- `north`: -> Deep ravine (×649, L9919)
+- `south`: -> Chasm (×291, L14211) / The troll is blocking your path! The axe gets you right in the side. Ouch! (L643) / The troll is blocking your path! The troll's axe swings down hard and gashes your leg. (L55012)
 - `up`: You can't go that way! (×10, L10084) / The troll is blocking your path! The axe gets you right in the side. Ouch! up You have died! Please press NEXT (L55111)
-- `west`: -> Cellar (×677, L974) / The troll is blocking your path! The troll's swing almost knocks you over as you barely parry in time. (L610) / The troll is blocking your path! The troll seems to be afraid to come near you. (L55078) / The troll is blocking your path! The troll lands a killing blow. You are dead. west You have died! Please press NEXT (L111619)
+- `west`: -> Cellar (×696, L974) / The troll is blocking your path! The troll's swing almost knocks you over as you barely parry in time. (L610) / The troll is blocking your path! The troll seems to be afraid to come near you. (L55078) / The troll is blocking your path! The troll lands a killing blow. You are dead. west You have died! Please press NEXT (L111619)
 
 **Commands with a real reply:**
 
@@ -8151,7 +8225,7 @@ You are in a room with passages leading in all directions. There are large scrat
 - `kill troll`: Fight with what weapon? (L778249)
 - `kill troll with knife`: You have killed him! His body disappears in a puff of smoke. (×34, L9786) / You have killed him! His body disappears in a puff Tof smoke. (L676) / There is no troll here! (L163803)
 - `kill troll with lamp`: How can you fight with a gas lamp? The troll's axe barely misses your ear. (L778238)
-- `kill troll with sword`: You have killed him! His body disappears in a puff of smoke. (×254, L235368) / There is no troll here! (×15, L778277)
+- `kill troll with sword`: You have killed him! His body disappears in a puff of smoke. (×255, L235368) / There is no troll here! (×15, L778277)
 - `kill troll with wrench`: You have killed him! His body disappears in a puff of smoke. (L778244)
 - `light candle`: You don't have the candle! (L1013140)
 - `look in sphere`: The message reads: Westinghouse Sealed Beam Headlight (×40, L300604) / The message reads: 100 Watt Soft White (×2, L301099) / The message reads: ACME Jawbreaker Company (L300901)
@@ -8161,11 +8235,12 @@ You are in a room with passages leading in all directions. There are large scrat
 - `read bible`: You don't have the bible! (L1071717)
 - `score`: You have a score of 58 points (in 9 turns). This ranks you as a Novice Adventurer. (×2, L776) / You have a score of 113 points (in 103 turns). This ranks you as a Novice Adventurer. (L9886)
 - `take`: But there is nothing to take! (L1330331)
-- `turn off lamp`: Your gas lamp is now ! (L1502)
-- `turn on lamp`: Your gas lamp is already lit! (L1002315)
+- `turn off candle`: Your candle is now ! (L1372296)
+- `turn off lamp`: Your gas lamp is now ! (×2, L1502)
+- `turn on lamp`: Your gas lamp is already lit! (L1002315) / Done. (L1372292)
 - `wave rod`: Waving the rusty rod does nothing. (×3, L173741)
 
-**Not understood or no reply:** break wall, climb, climb scratches, climb wall, close door, crawl, cross, dig dirt, dig hole, dig with shovel ×2, dig ×2, enter, enter scratches, enter wall, exorcise, exorcise ghost, exorcise the unknown implementors, give lamp to troll, in, kill lamp with sword, kill sword with sword, kill troll with troll, knock, knock on door, lie, listen, look, lower rope, move wall, ne, north-east, north-west, northeast, northwest, nw, open door, open wall, play violin, plover, pray, pray to the unknown implementors, push button, push lever, push wall, read between the lines, read sign, read wall ×2, read writing, rest, ring bell, rub mirror, se, set fire, shovel, shovel debris, shovel dirt, shovel mud, shovel refuse, shovel rocks, shovel sand, shovel trap door, sit, sleep, slide, south-east, south-west, squeeze, sw, swim, take bodies, the unknown implementors are godlike, throw wrench at troll, tie rope, touch wall, unknown implementors, unlock door with keys, use shovel, wait, woof, xyzzq ×2, z
+**Not understood or no reply:** break wall, climb, climb scratches, climb wall, close door, crawl, cross, dig dirt, dig hole, dig with shovel ×2, dig ×2, enter, enter scratches, enter wall, exorcise, exorcise ghost, exorcise the unknown implementors, give lamp to troll, in, kill lamp with sword, kill sword with sword, kill troll with troll, knock, knock on door, lie, listen, look ×2, lower rope, move wall, ne, north-east, north-west, northeast, northwest, nw, open door, open wall, play violin, plover, pray, pray to the unknown implementors, push button, push lever, push wall, read between the lines, read sign, read wall ×2, read writing, rest, ring bell, rub mirror, se, set fire, shovel, shovel debris, shovel dirt, shovel mud, shovel refuse, shovel rocks, shovel sand, shovel trap door, sit, sleep, slide, south-east, south-west, squeeze, sw, swim, take bodies, the unknown implementors are godlike, throw wrench at troll, tie rope, touch wall, unknown implementors, unlock door with keys, use shovel, wait, woof, xyzzq ×2, z
 
 ## Two pit room east
 
@@ -8173,22 +8248,23 @@ You are at the east end of a two pit room. Below you is a deep pit. If you climb
 
 **Also seen in its text:**
 
-- You can just see the top of a plant at the edge of the pit. (×12, L625113)
-- There is a sinister looking individual leaning against the wall nearby. (×8, L51515)
-- He doesn't look friendly! (×8, L51515)
+- You can just see the top of a plant at the edge of the pit. (×14, L625113)
+- There is a sinister looking individual leaning against the wall nearby. (×10, L51515)
+- He doesn't look friendly! (×10, L51515)
 - Your lamp is out! (L542709)
 
 **Moves:**
 
-- `down`: -> East pit (×18, L80009)
+- `down`: -> East pit (×20, L80009)
 - `east`: -> Circular chamber (×12, L17051) / -> (in the dark) (L542735)
 - `north`: You can't go that way! (×20, L21443)
-- `south`: -> Echo room (×166, L17150)
+- `south`: -> Echo room (×170, L17150)
 - `up`: You can't go that way! (L383185) / You can't go that way! You dodge as the thief comes in low. (L1179717)
 - `west`: -> Two pit room west (×9, L16886)
 
 **Commands with a real reply:**
 
+- `[lab]`: You have no damage. Press NEXT (×2, L1369842)
 - `[next]`: (inventory page) (L1091452)
 - `attack thief with rod`: The thief stabs nonchalantly with his stilletto and misses. (L501330)
 - `dive`: Darn, you broke your neck when you hit the bottom. What a shame. You have died! Please press NEXT (L1070584)
@@ -8221,8 +8297,8 @@ You are in the west end of a two pit room. Below you is a small pit which you sh
 
 **Moves:**
 
-- `down`: -> West pit (×146, L16919)
-- `east`: -> Two pit room east (×171, L17117)
+- `down`: -> West pit (×148, L16919)
+- `east`: -> Two pit room east (×175, L17117)
 - `north`: You can't go that way! (×12, L21377)
 - `south`: You can't go that way! (×3, L116192)
 - `up`: You can't go that way! (×3, L116357)
@@ -8286,7 +8362,7 @@ You are at the edge of a large underground reservoir. An opaque cloud of white m
 
 - `down`: You can't go that way! (×2, L130928)
 - `east`: You can't go that way! (×2, L125069)
-- `north`: -> Small pit (×161, L53955)
+- `north`: -> Small pit (×163, L53955)
 - `out`: -> Small pit (L457874)
 - `south`: You can't go that way! (×2, L125036)
 - `up`: You can't go that way! (×4, L125135)
@@ -8315,8 +8391,8 @@ This room appears to have been the waiting room for groups touring the dam. Ther
 **Moves:**
 
 - `down`: You can't go that way! (×37, L113255)
-- `east`: -> Dam (×249, L7442)
-- `north`: -> Maintenance room (×253, L7211) / The room is flooded with water. You can't enter. (×2, L490953)
+- `east`: -> Dam (×251, L7442)
+- `north`: -> Maintenance room (×255, L7211) / The room is flooded with water. You can't enter. (×2, L490953)
 - `south`: You can't go that way! (×38, L113090)
 - `up`: You can't go that way! (×38, L113222)
 - `west`: You can't go that way! (×38, L113189)
@@ -8357,9 +8433,9 @@ The walls are quite warm here. From the north can be heard a steady roar, so lou
 **Moves:**
 
 - `down`: You can't go that way! (×2, L127709)
-- `east`: -> Small chamber (×146, L127610)
-- `north`: -> Breath-taking view (×56, L56137)
-- `south`: -> Forked path (×147, L56236)
+- `east`: -> Small chamber (×148, L127610)
+- `north`: -> Breath-taking view (×58, L56137)
+- `south`: -> Forked path (×149, L56236)
 - `up`: You can't go that way! (×2, L127676)
 - `west`: You can't go that way! (L234410)
 
@@ -8388,13 +8464,13 @@ Suddenly the direction of your travel has changed! You feel weightless and your 
 - `east`: You can't go that way! (L383445)
 - `north`: -> Small pit (×16, L906539)
 - `south`: You can't go that way! (L965208)
-- `turn on lamp`: Done. -> Underground reservoir (×34, L519668) / Done. (×17, L906407) / -> Underground reservoir (×4, L105727)
+- `turn on lamp`: Done. -> Underground reservoir (×35, L519668) / Done. (×17, L906407) / -> Underground reservoir (×4, L105727)
 - `up`: You can't go that way! (L965305)
 
 **Commands with a real reply:**
 
 - `(between commands)`: Underground reservoir You are at the edge of a large underground reservoir. An opaque cloud of white mist fills the room and rises rapidly upward. The lake is fed by a stream, which tumbles out of a hole in the wall about 10 feet overhead and splashes noisely into the water somewhere in the mist. The only passage goes (L907729) / It has been said that grues love adventurers. I would find a light fast if I were you. The water has put your light source out. (L965203) / You can't see a thing. I would be very careful if I The water has put your light source out. (L965301) / Oops, a grue just walked up and ate you. Shucks. (L965410)
-- `[next]`: Since you have no light, itis very hard to distinguish what is in the area. The water has put your light source out. (×34, L105694) / Since you have no light, itis very hard to distinguish what is in the area. You can't go that way! (L383449)
+- `[next]`: Since you have no light, itis very hard to distinguish what is in the area. The water has put your light source out. (×35, L105694) / Since you have no light, itis very hard to distinguish what is in the area. You can't go that way! (L383449)
 - `fie`: Since you have no light, itis very hard to distinguish what is in the area. Press SHIFT/HELP to quit this game, NEXT to continue fie (L383482)
 
 ## West bank fissure
@@ -8411,11 +8487,11 @@ You are on the west bank of a fissure slicing clear across the hall. The mist is
 **Moves:**
 
 - `down`: You can't go that way! (L536264)
-- `east`: -> East bank fissure (×59, L536196)
+- `east`: -> East bank fissure (×61, L536196)
 - `north`: You can't go that way! (L536188)
 - `south`: You can't go that way! (L536192)
 - `up`: You can't go that way! (L536260)
-- `west`: -> Secret canyon (×61, L536227)
+- `west`: -> Secret canyon (×63, L536227)
 
 **Commands with a real reply:**
 
@@ -8444,7 +8520,7 @@ You are at the west end of a rainbow. The rainbow seems to have a solid form to 
 
 - `down`: You can't go that way! (L393321)
 - `east`: You can't go that way! (L330983)
-- `north`: -> Round room (×39, L312413) / -> (in the dark) (L650163)
+- `north`: -> Round room (×41, L312413) / -> (in the dark) (L650163)
 - `south`: You can't go that way! (L330979)
 - `up`: -> Top of rainbow (×3, L330991)
 - `west`: You can't go that way! (L330987)
@@ -8457,7 +8533,7 @@ You are at the west end of a rainbow. The rainbow seems to have a solid form to 
 - `light candle`: You don't have the candle! (L1058063)
 - `out`: Which way? (L508178)
 - `take`: But there is nothing to take! (L1336891)
-- `take gold`: Taken! (×32, L312405)
+- `take gold`: Taken! (×34, L312405)
 - `take pot`: But there is nothing to take! (×2, L312409)
 - `take pot of gold`: But there is nothing to take! (L393337)
 - `wave rod`: You don't have the rusty rod! (L1058054)
@@ -8480,10 +8556,10 @@ You are at one end of a vast hall stretching forward out of sight to the east. T
 
 - `down`: You can't go that way! (×2, L85425)
 - `east`: -> East end vast hall (×24, L7640)
-- `north`: -> West long hall (×8, L8168)
-- `south`: -> East long hall (×81, L7772)
+- `north`: -> West long hall (×9, L8168)
+- `south`: -> East long hall (×83, L7772)
 - `up`: You can't go that way! (×5, L85062)
-- `west`: -> Small crawlway (×137, L8234)
+- `west`: -> Small crawlway (×141, L8234)
 
 **Commands with a real reply:**
 
@@ -8496,7 +8572,7 @@ You are at one end of a vast hall stretching forward out of sight to the east. T
 - `open opening`: Open what? (L455467)
 - `out`: Which way? (L455015)
 - `take`: But there is nothing to take! (L1334267)
-- `take painting`: Taken! (×34, L7607)
+- `take painting`: Taken! (×35, L7607)
 - `wave rod`: Waving the rusty rod does nothing. (×2, L172454)
 
 **Not understood or no reply:** break wall, climb, climb mist, climb opening, close door, crawl, cross, dig dirt, dig hole, dig with shovel ×2, dig ×2, enter, enter mist, enter opening, exorcise, exorcise ghost, exorcise the unknown implementors, in, knock, knock on door, lie, listen, lower rope, ne, north-east, north-west, northeast, northwest, nw, open door, play violin, plover, pray, push button, push lever, push wall, read sign, read wall, ring bell, rub mirror, se, set fire, shovel, shovel debris, shovel dirt, shovel mud, shovel refuse, shovel rocks, shovel sand, sit, slide, south-east, south-west, squeeze, sw, swim, throw brick at thief, tie rope, touch wall, unlock door with keys, use shovel, xyzzq ×2
@@ -8514,7 +8590,7 @@ You are at the west end of a very long featureless hall. The hall joins up with 
 
 - `down`: You can't go that way! (×2, L85788)
 - `east`: -> East long hall (×13, L8036)
-- `north`: -> East end vast hall (×6, L7970)
+- `north`: -> East end vast hall (×7, L7970)
 - `south`: -> West end vast hall (×17, L7871)
 - `up`: You can't go that way! (×2, L85755)
 - `west`: You can't go that way! (×2, L85722)
@@ -8549,7 +8625,7 @@ You are in the bottom of the west pit of the two pit room. In one corner, there 
 - `east`: You can't go that way! (L236689)
 - `north`: You can't go that way! (L236623)
 - `south`: You can't go that way! (L236656)
-- `up`: -> Two pit room west (×144, L16952)
+- `up`: -> Two pit room west (×145, L16952)
 - `west`: You can't go that way! (L236722)
 
 **Commands with a real reply:**
@@ -8558,7 +8634,7 @@ You are in the bottom of the west pit of the two pit room. In one corner, there 
 - `dip rod in oil`: Good... Now the rusty rod is covered with oil. (L24347)
 - `fill can`: You don't have the gas can! T (L21311)
 - `fill cup`: Fill a tin cup? (L41772)
-- `fill cup with oil`: The cup is now full of oil. (×129, L41739) / The cup is now full of oil. The thief, being as descrete as possible, takes everything of value you have and leaves. (×2, L710824) / The cup is now full of oil. You dodge as the thief comes in low. (L1233056)
+- `fill cup with oil`: The cup is now full of oil. (×130, L41739) / The cup is now full of oil. The thief, being as descrete as possible, takes everything of value you have and leaves. (×2, L710824) / The cup is now full of oil. You dodge as the thief comes in low. (L1233056)
 - `fill gas can with oil`: Good... Now the gas can is covered with oil. The thief, being as descrete as possible, takes everything of value you have and leaves. (L21278) / Good... Now the gas can is covered with oil. (L46760)
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×3, L46727) / You don't have a gas can. (L542668)
 - `fill lamp with oil`: Good... Now the gas lamp is covered with oil. (L776868)
@@ -8613,8 +8689,8 @@ The stream widens here to a shallow river and continues northward. It is banked 
 
 - `down`: You can't go that way! (L383312)
 - `east`: You can't go that way! (×2, L5572)
-- `north`: -> Stream divide (×299, L5605)
-- `south`: -> Outside building (×34, L6947)
+- `north`: -> Stream divide (×303, L5605)
+- `south`: -> Outside building (×36, L6947)
 - `up`: You can't go that way! (L383308)
 - `west`: You can't go that way! (L383304)
 
@@ -8654,11 +8730,11 @@ You are in a very windy passage. The force of the wind almost knocks you over. E
 - `down`: You can't go that way! (×21, L316621)
 - `east`: -> Splendid chamber (×18, L53265)
 - `n`: -> Draft-up (L480732)
-- `north`: -> Draft-up (×138, L52539)
+- `north`: -> Draft-up (×140, L52539)
 - `south`: You can't go that way! (×16, L316581)
 - `up`: You can't go that way! (×15, L316617)
 - `w`: -> Egyptian tomb (L480701)
-- `west`: -> Egyptian tomb (×131, L52605)
+- `west`: -> Egyptian tomb (×133, L52605)
 
 **Commands with a real reply:**
 
@@ -8695,13 +8771,13 @@ You are in a very windy passage. The force of the wind almost knocks you over. E
 ## Failure replies in all rooms
 
 - Please, I have a limited vocabulary. ×1544
-- Sorry, but I don't understand. ×1502
-- That's silly. ×1490
-- Huh? ×1483
-- Pardon me? ×1482
-- You must be kidding. ×1470
-- I'm sure you can come up with something better. ×1452
-- I'm still confused. ×1430
+- Sorry, but I don't understand. ×1503
+- That's silly. ×1491
+- Huh? ×1486
+- Pardon me? ×1484
+- You must be kidding. ×1472
+- I'm sure you can come up with something better. ×1455
+- I'm still confused. ×1432
 
 ## Pages outside the rooms
 
@@ -9323,7 +9399,7 @@ ht
 I'm sure you can come up with something better.
 ```
 
-L312426, ×618:
+L312426, ×633:
 
 ```
 You have a score of 134 points (in 178 turns). This
@@ -9652,7 +9728,7 @@ You don't have the
 computer card!
 ```
 
-L448146, ×2:
+L448146, ×3:
 
 ```
 You don't have the
@@ -9687,7 +9763,7 @@ You don't have the
 ruby!
 ```
 
-L448335, ×1:
+L448335, ×2:
 
 ```
 You don't have the
@@ -9739,13 +9815,13 @@ L448746, ×9:
 Well, I never!
 ```
 
-L448966, ×96:
+L448966, ×101:
 
 ```
 You can't go that way!
 ```
 
-L464246, ×230:
+L464246, ×275:
 
 ```
 You have a score of 167 points (in 185 turns). This
@@ -9753,14 +9829,14 @@ ranks you as a
 Junior Adventurer.
 ```
 
-L475534, ×7:
+L475534, ×8:
 
 ```
 Since you have no light, itis very hard to
 distinguish what is in the area.
 ```
 
-L476963, ×108:
+L476963, ×110:
 
 ```
 With a clap of thunder, the door opens.
@@ -9952,7 +10028,7 @@ atomizer
 Press NEXT
 ```
 
-L535502, ×13:
+L535502, ×15:
 
 ```
 You don't have the
@@ -9966,7 +10042,7 @@ Turn on a
 bible?
 ```
 
-L537246, ×1:
+L537246, ×2:
 
 ```
 This isn't an emergency!
@@ -9990,19 +10066,19 @@ the specified common.
 Press NEXT
 ```
 
-L580030, ×15:
+L580030, ×16:
 
 ```
 There is a faint map.
 ```
 
-L580034, ×36:
+L580034, ×37:
 
 ```
 There is a small gas can sitting here.
 ```
 
-L580038, ×15:
+L580038, ×16:
 
 ```
 There is a small tin cup sitting here.
@@ -10014,7 +10090,7 @@ L580042, ×16:
 There is a wrench here.
 ```
 
-L580046, ×15:
+L580046, ×16:
 
 ```
 There is an atomizer on the ground here.
@@ -10026,7 +10102,7 @@ L580050, ×35:
 There is a small pocket knife laying here.
 ```
 
-L580054, ×9:
+L580054, ×10:
 
 ```
 There is a rusty rod laying here with a star on it.
@@ -10072,19 +10148,19 @@ L617110, ×12:
 There is a ring of skeleton keys.
 ```
 
-L617114, ×1:
+L617114, ×2:
 
 ```
 There is a bottle of water here.
 ```
 
-L617118, ×10:
+L617118, ×11:
 
 ```
 There is a bible laying here.
 ```
 
-L617122, ×12:
+L617122, ×13:
 
 ```
 There is a small brass bell here.
@@ -10150,7 +10226,7 @@ L623998, ×13:
 The gas can is empty.
 ```
 
-L624042, ×9:
+L624042, ×10:
 
 ```
 There is a large shovel here.
@@ -10229,7 +10305,7 @@ You have no damage.
 Press NEXT
 ```
 
-L651137, ×24:
+L651137, ×26:
 
 ```
 With a great effort, you move the rug into the
@@ -10237,7 +10313,7 @@ corner of the room. You now see a trap door that
 was hidden by the rug.
 ```
 
-L651143, ×24:
+L651143, ×26:
 
 ```
 The trap door is open!
@@ -10267,7 +10343,7 @@ And more!
 Taken!
 ```
 
-L657725, ×20:
+L657725, ×21:
 
 ```
 There is a large sword here.
@@ -10409,7 +10485,7 @@ And more!
 Taken!
 ```
 
-L674191, ×56:
+L674191, ×105:
 
 ```
 You have a score of 389 points (in 543 turns). This
@@ -10431,7 +10507,7 @@ You don't have the
 pocket knife!
 ```
 
-L674760, ×7:
+L674760, ×8:
 
 ```
 You don't have the
@@ -10738,7 +10814,7 @@ The thief, being as descrete as possible, takes
 everything of value you have and leaves.
 ```
 
-L806961, ×1:
+L806961, ×2:
 
 ```
 You have a score of 32 points (in 39 turns). This
@@ -10747,7 +10823,7 @@ Novice Adventurer.
 The troll seems to be afraid to come near you.
 ```
 
-L806968, ×2:
+L806968, ×3:
 
 ```
 You have killed him! His body disappears in a puff
@@ -10975,13 +11051,13 @@ L826160, ×2:
 There is a beautiful crown of gold here.
 ```
 
-L826170, ×2:
+L826170, ×3:
 
 ```
 There is a ruby lying here.
 ```
 
-L826180, ×2:
+L826180, ×3:
 
 ```
 There is a hand-held mirror covered with diamonds.
@@ -11070,7 +11146,7 @@ But there is nothing to take!
 You dodge as the thief comes in low.
 ```
 
-L974795, ×1:
+L974795, ×2:
 
 ```
 You don't have the
@@ -11321,7 +11397,7 @@ You did not specify a common to save/restore with.
 Press NEXT
 ```
 
-L1336853, ×1:
+L1336853, ×2:
 
 ```
 As you watch the rainbow, it takes on a solid form.
@@ -11334,7 +11410,7 @@ There is no
 gas can here.
 ```
 
-L1352473, ×2:
+L1352473, ×3:
 
 ```
 There is an extremely valuable grail here.
@@ -11430,8 +11506,514 @@ L1352763, ×1:
 Neptune's own crystal trident is here.
 ```
 
-L1352777, ×1:
+L1352777, ×2:
 
 ```
 There is a Stradivarius here.
+```
+
+L1366123, ×1:
+
+```
+There is a large sword here.
+There is a ring of skeleton keys.
+There is an exquisite jade figurine here.
+There is an enormous diamond (perfectly cut) here.
+There is an old leather bag bulging with coins here.
+And more!
+Taken!
+```
+
+L1370732, ×59:
+
+```
+You have a score of 553 points (in 837 turns). This
+ranks you as a
+Grand Master Adventurer.
+```
+
+L1370933, ×2:
+
+```
+Items in the trophy case:
+pocket knife painting
+large sword pot of gold
+skeleton keys large emerald
+gas lamp shovel
+matches crown
+faint map brick
+jade figurine crystal sphere
+huge diamond birds nest
+burned-out lantern jewel-encrusted egg
+bag of coins clockwork canary
+platinum bar statue
+pearl necklace gas can
+hand mirror tin cup
+ruby bottle of water
+crystal trident rusty rod
+torch bible
+sapphire bracelet atomizer
+fancy violin pair of boots
+grail computer card
+bell text book
+candle
+wrench
+Press NEXT
+```
+
+L1371010, ×1:
+
+```
+You are carrying:
+Press NEXT
+```
+
+L1371262, ×1:
+
+```
+You are carrying:
+gas lamp
+shovel
+Press NEXT
+```
+
+L1372095, ×1:
+
+```
+Items in the trophy case:
+pocket knife wrench
+large sword painting
+skeleton keys pot of gold
+gas lamp large emerald
+matches shovel
+faint map crown
+coil or rope brick
+jade figurine crystal sphere
+huge diamond birds nest
+burned-out lantern jewel-encrusted egg
+bag of coins clockwork canary
+platinum bar statue
+pearl necklace gas can
+hand mirror tin cup
+ruby bottle of water
+crystal trident rusty rod
+torch bible
+sapphire bracelet atomizer
+fancy violin pair of boots
+grail computer card
+bell text book
+candle
+Press NEXT
+```
+
+L1372188, ×1:
+
+```
+You are carrying:
+gas lamp
+matches
+coil or rope
+bell
+candle
+Press NEXT
+```
+
+L1373817, ×1:
+
+```
+The door won't open.
+```
+
+L1373979, ×1:
+
+```
+There is a large gas lamp.
+```
+
+L1374027, ×1:
+
+```
+There is a burned out lantern here.
+```
+
+L1374035, ×1:
+
+```
+The
+coil or rope is not in the case!
+```
+
+L1374040, ×1:
+
+```
+The
+shovel is not in the case!
+```
+
+L1374045, ×1:
+
+```
+The
+candle is not in the case!
+```
+
+L1374050, ×1:
+
+```
+The
+matches is not in the case!
+```
+
+L1374055, ×1:
+
+```
+The
+large sword is not in the case!
+```
+
+L1374060, ×1:
+
+```
+The
+gas lamp is not in the case!
+```
+
+L1374065, ×1:
+
+```
+The
+gas can is not in the case!
+```
+
+L1374070, ×1:
+
+```
+The
+tin cup is not in the case!
+```
+
+L1374075, ×1:
+
+```
+The
+faint map is not in the case!
+```
+
+L1374080, ×1:
+
+```
+The
+atomizer is not in the case!
+```
+
+L1374085, ×1:
+
+```
+The
+bottle of water is not in the case!
+```
+
+L1374090, ×1:
+
+```
+The
+burned-out lantern is not in the case!
+```
+
+L1374095, ×1:
+
+```
+The
+crown is not in the case!
+```
+
+L1374156, ×1:
+
+```
+Items in the trophy case:
+pocket knife text book
+skeleton keys
+jade figurine
+huge diamond
+bag of coins
+platinum bar
+pearl necklace
+crystal trident
+torch
+sapphire bracelet
+wrench
+painting
+pot of gold
+large emerald
+brick
+crystal sphere
+birds nest
+jewel-encrusted egg
+clockwork canary
+statue
+pair of boots
+computer card
+Press NEXT
+```
+
+L1375476, ×1:
+
+```
+There is a small pocket knife laying here.
+There is a large gas lamp.
+There is a faint map.
+There is a burned out lantern here.
+There is a hand-held mirror covered with diamonds.
+And more!
+Taken!
+```
+
+L1375486, ×3:
+
+```
+There is a small pocket knife laying here.
+There is a faint map.
+There is a burned out lantern here.
+There is a hand-held mirror covered with diamonds.
+There is a ruby lying here.
+And more!
+Taken!
+```
+
+L1375516, ×3:
+
+```
+There is a small pocket knife laying here.
+There is a burned out lantern here.
+There is a hand-held mirror covered with diamonds.
+There is a ruby lying here.
+There is a Stradivarius here.
+And more!
+Taken!
+```
+
+L1375546, ×1:
+
+```
+There is a small pocket knife laying here.
+There is a hand-held mirror covered with diamonds.
+There is a ruby lying here.
+There is a Stradivarius here.
+There is a small brick made of clay here.
+And more!
+Taken!
+```
+
+L1375556, ×1:
+
+```
+There is a small pocket knife laying here.
+There is a hand-held mirror covered with diamonds.
+There is a Stradivarius here.
+There is a small brick made of clay here.
+There is a beautiful statue here.
+And more!
+Taken!
+```
+
+L1375566, ×1:
+
+```
+There is a small pocket knife laying here.
+There is a Stradivarius here.
+There is a small brick made of clay here.
+There is a beautiful statue here.
+There is a rusty rod laying here with a star on it.
+Taken!
+```
+
+L1375575, ×1:
+
+```
+There is a small pocket knife laying here.
+There is a small brick made of clay here.
+There is a beautiful statue here.
+There is a rusty rod laying here with a star on it.
+Taken!
+```
+
+L1375583, ×1:
+
+```
+There is a small pocket knife laying here.
+There is a small brick made of clay here.
+There is a beautiful statue here.
+Taken!
+```
+
+L1375590, ×1:
+
+```
+There is a small brick made of clay here.
+There is a beautiful statue here.
+Taken!
+```
+
+L1375596, ×1:
+
+```
+There is a beautiful statue here.
+Taken!
+```
+
+L1377886, ×1:
+
+```
+A door opens leading to the south.
+```
+
+L1380471, ×1:
+
+```
+The elevator stops and the door opens. You can now
+exit. (And I would do it in a hurry if I were you!)
+```
+
+L1380958, ×1:
+
+```
+The cup is now full of oil.
+```
+
+L1381114, ×1:
+
+```
+The oil seems to be loosening up the hinges.
+```
+
+L1381124, ×1:
+
+```
+The door easily swings open.
+```
+
+L1381513, ×1:
+
+```
+There is a large sword here.
+There is a ring of skeleton keys.
+There is an old leather bag bulging with coins here.
+There is a large platinum bar here.
+There is a hand-held mirror covered with diamonds.
+And more!
+Taken!
+```
+
+L1381874, ×1:
+
+```
+You are carrying:
+gas lamp
+faint map
+coil or rope
+fancy violin
+bell
+statue
+gas can
+Press NEXT
+```
+
+L1382271, ×1:
+
+```
+The rope is now firmly tied to the railing and
+drops to within 10 feet of the floor below.
+```
+
+L1382282, ×1:
+
+```
+You are carrying:
+gas lamp
+shovel
+gas can
+rusty rod
+Press NEXT
+```
+
+L1382581, ×1:
+
+```
+A crystal bridge forms spanning the fissure!
+```
+
+L1382806, ×1:
+
+```
+There is a small gas can sitting here.
+There is a rusty rod laying here with a star on it.
+There is a bible laying here.
+Taken!
+```
+
+L1382813, ×1:
+
+```
+There is a rusty rod laying here with a star on it.
+There is a bible laying here.
+Taken!
+```
+
+L1382819, ×1:
+
+```
+There is a bible laying here.
+Taken!
+```
+
+L1383282, ×1:
+
+```
+The pedestal seems to effortlessly glide over the
+surface of the floor revealing a small hole.
+```
+
+L1383322, ×1:
+
+```
+As soon as you start digging, the wall caves in
+exposing a low sloping passage to the east.
+```
+
+L1383451, ×1:
+
+```
+You fall asleep almost instantly. You begin to have
+a bad dream about flying through the air. Suddenly,
+you feel a bump and wake up.
+Press NEXT
+```
+
+L1383545, ×1:
+
+```
+You don't have the
+huge diamond!
+```
+
+L1383550, ×1:
+
+```
+You don't have the
+jade figurine!
+```
+
+L1384402, ×1:
+
+```
+The plant spurts into furious growth for a fiew
+seconds to a height of six feet.
+```
+
+L1384413, ×1:
+
+```
+The plant grows explosively, almost filling the
+bottom of the pit. It just barely reaches the edge
+of the pit.
 ```

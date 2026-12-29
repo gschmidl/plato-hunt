@@ -2,13 +2,15 @@
 
 Dec 29, 2026
 
-This route puts all 21 treasures in the trophy case for 456 points, but it doesn’t win the game: the way to Hades, the Tomb and VICTORY! is still unknown. It follows the best game played, which took 807 turns to get there. Only wandering, dead ends and three unneeded steps are left out.
+This route puts all 21 treasures in the trophy case for 456 points. The 22 other objects bring that to 821, but nothing wins the game: the way to Hades, the Tomb and VICTORY! is still unknown. An unknown player’s record of 1000 points in 848 turns shows that more is there. The route follows an earlier game, which took 807 turns to bring the treasures home. Only wandering, dead ends and three unneeded steps are left out.
 
 ## Before you start
 
-- **The store** is the Curtain of light. The thief steals what you carry, but he never enters this lit room. “Store it” below means: walk back there and drop it. It is only a halfway stop; treasures score in the trophy case alone.
+**Fetch the clay brick first; it opens a short way home.** From the start go east, `take lamp`, west, west, south to the Desert, `take brick`, north, east, east, then `put brick in case`, `move rug`, `open trap door`. As long as the brick is in the trophy case, the open trap door is within reach from the Cellar, so `up` takes you home with any load. Without the brick it is too far up. From the store it is north, north, up.
+
+- **The store** is the Curtain of light. The thief steals what you carry, but he never enters this lit room. “Store it” below means: walk back there and drop it. It is only a halfway stop; objects score in the trophy case alone.
 - **Way back to the store:** reach the Troll room (north from the Chasm, south from the Deep ravine, west from the Cave below mountain), then go west, south, south.
-- **Thief:** if he is in the room, just leave. Anything else you type gives him a turn.
+- **Thief:** if he is in the room, press LAB, then NEXT. The room is drawn again without him; it worked 24 times out of 24. Leaving works too, but anything else you type gives him a turn.
 - **Round room:** every exit is random: one try in three leads to the Deep canyon, one in six to each of the other four rooms. If you land in the wrong place, step back in and try again: east from the Deep canyon, west from the Deep ravine, south from the Chasm or the Mine entrance, north from the Temple.
 - **Lamp:** type `fill lamp` when it gets dim. The gas can is good for one refill.
 - **Never type `detect`:** it crashes the lesson.
@@ -118,6 +120,8 @@ The directions you take in the maze don’t matter: about one move in 25 leads o
 
 ### 9. First trip home
 
+With the brick in the trophy case, first carry everything from the store home: north, north, up, as often as needed. Then make this trip only once, with lamp and shovel, for the egg and the bracelet. The table shows the long way without the brick.
+
 | Go | Type | Why |
 | --- | --- | --- |
 | Store | Take the keys, diamond, figurine, painting, bar, sphere, gold, bag, emerald, statue and torch | With lamp and shovel, that is as much as you can bring and still have room for two more treasures. |
@@ -128,9 +132,9 @@ The directions you take in the maze don’t matter: about one move in 25 leads o
 | north into the desert | `take bracelet`, if you see it | Treasure; it turns up at random, about once in eight screens. |
 | Desert | Any direction, following the hints below | Only the trees mentioned now and then show the way, and the heat kills at step 50. |
 | Oasis | `rest`, NEXT | You dream of flying and wake up near the house. |
-| north, east, east to the Small building | `put diamond in case`, and so on for each treasure | Each one scores 6 points here, and nothing anywhere else. |
+| north, east, east to the Small building | `put diamond in case`, and so on for each treasure | Each one scores 4 or 6 points here, the statue 30, and nothing anywhere else. |
 
-Desert hints: trees to the west, go west (works about every second time); trees to the south, go north; trees to the east, go south.
+Desert hints: trees to the west, go west or east (either works about every second time); trees to the south, go north; trees to the east, go south.
 
 ### 10. Under the stream grate
 
@@ -153,9 +157,7 @@ Desert hints: trees to the west, go west (works about every second time); trees 
 | down, south, south, south, west, north, down to the East pit | `take grail` | Treasure. |
 | Same place | `water plant`, `water plant` | It grows until you can climb out; the rope doesn’t help here. |
 | up, south, east, north to the store | `take crown`, `take ruby`, `take mirror`, `take violin` | The last treasures in the store. |
-| north, north, east, north, down, west, down to the Pedestal room | `push pedestal` | It has to be pushed again on every trip. |
-| down, south | `take shovel`, `dig with shovel` | The passage has to be dug again too. |
-| east, north through the desert (take the bracelet if you still need it), `rest`, NEXT, north, east, east | `put grail in case`, and so on | All 21 treasures are home at 456 points, and nothing more happens. |
+| north, north, up to the Small building (without the brick: over the dome and through the desert again) | `put grail in case`, and so on | All 21 treasures are home, and nothing more happens. |
 
 ### Side puzzles
 
@@ -171,14 +173,41 @@ These are solved, but the treasures don’t need them.
 | Computer room (east from the Aura room) | `put card in slot`, `read screen` | The screen says “Every adventurer should have boots.” |
 | Anywhere, with the text book | `open text book`, `turn page 361`, `read text book` | It gives the formula for freon, which is the label on the atomizer. |
 
+## Points in the trophy case
+
+All 43 objects score, not only the treasures, and together they are worth 490 points. Taking an object out takes its points away again.
+
+| Points each | Objects |
+| --- | --- |
+| 30 | Statue |
+| 20 | Pocket knife, large sword, skeleton keys, gas lamp, matches, faint map, rope, clay brick, burned-out lantern, shovel, gas can, tin cup, bottle of water, atomizer, boots, computer card |
+| 8 | Rusty rod |
+| 6 | Diamond, jade figurine, painting, crystal sphere, emerald, torch, egg, bracelet, canary, necklace, bird’s nest, trident, crown, ruby, hand mirror, violin |
+| 4 | Platinum bar, pot of gold, bag of coins, grail, bell, candle, bible, text book, wrench |
+
+The rope can come home too: `untie rope` at the dome puts it back in your hand.
+
+The rank rises with the score: Novice, Junior from 150 points, Master from 350, Grand Master from 550.
+
+## Other points
+
+| Points | For |
+| --- | --- |
+| 1 | Each room, on the first visit |
+| 10 each | `xyzzy` in the Debris room, the blue button, turning the bolt, the card in the slot, walking through the curtain, the cable, the elevator button, `why me lord`, the solid rainbow, `echo`, filling the cup with oil, the crystal bridge, watering the plant the second time |
+| 10 each, on the first visit | The climb down from the Deep ravine, the way to the Large steel door, the wing behind it, the climb down the rope at the dome |
+| 46 to 55 | Killing the troll; the number seems to be drawn at random |
+| 0 | The riddle, the hinges and the steel door, the red button, the grate, the pedestal, digging, `rest`, `woof`, and taking anything |
+
+Everything known adds up to about 855 points. As the troll’s share varies, the unknown player’s exact 1000 is more likely a limit or the reward for winning than a plain sum.
+
 ## Items with no known use
 
 | Item | Found in | What is known |
 | --- | --- | --- |
-| Clay brick | Desert | An explosive in Zork, but fire and throwing do nothing here. |
-| Burned-out lantern | Cellar | It can’t be lit, filled or repaired. |
+| Burned-out lantern | Cellar | It can’t be lit, filled or repaired, but it scores 20 points in the trophy case. |
 | Bible | End of canyon | It is “written in an unfamiliar language”, and nothing makes it readable. |
-| Candle | Shed | It burns and gives light, but the lamp does that better. |
+| Candle | Shed | It gives light like the lamp, but burns out after about 55 commands. |
 | Matches | Dark-room | They only light the candle. |
 
 These do something, but nothing depends on it:
@@ -189,7 +218,7 @@ These do something, but nothing depends on it:
 - **Pocket knife:** it kills the troll, but the sword does so more safely.
 - **Wrench:** the bolt also turns without it.
 - **Faint map:** it shows the way out of the maze, which wandering finds too.
-- **All 21 treasures:** they only score, and only in the trophy case. All 21 together at the Curtain of light do nothing either. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
+- **All 21 treasures:** they only score, and only in the trophy case. All 21 together at the Curtain of light do nothing either, and nor do all 43 objects in the case. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
 
 Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades needs, so they may belong to the part nobody has found.
 
@@ -230,9 +259,9 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 
 | Impediment | Effect | Way around it |
 | --- | --- | --- |
-| Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (17%) or kills (16%) | Leave at once; about 130 blows have never hurt him. After a robbery, look through the nearby rooms: now and then he drops a stolen piece |
+| Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (17%) or kills (16%) | LAB, then NEXT, or leave at once; about 130 blows have never hurt him. After a robbery, look through the nearby rooms: now and then he drops a stolen piece |
 | Darkness | A grue can kill on any move without light | Keep the lamp lit: about 275 commands, then about 540 after the refill |
-| Weight limit | 25 units, too little for all the treasures at once | Two trips home |
+| Weight limit | 25 units, too little for all the treasures at once | Several short trips home through the Cellar |
 | Troll | Blocks every exit of his room | Sword |
 | Dam buttons | Each works once; blue before red locks the dam and the dome for the whole game | Red first, then blue |
 | Flood in the Maintenance room | Drowns you about six turns after the red button | Leave quickly |
