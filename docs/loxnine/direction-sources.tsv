@@ -1,0 +1,847 @@
+Room	Input	Sample result	Log file	Room display starts	Input line	Response starts
+"""L"" shaped room"	N	Circular chamber (below the dome)	pterm-cyberserv.org-8005-20261229-064505.txt	39898	39914	39918
+"""L"" shaped room"	E	Surface room	pterm-cyberserv.org-8005-20261229-064505.txt	9319	9326	9330
+"""L"" shaped room"	S	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39898	39908	39910
+"""L"" shaped room"	W	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39898	39911	39913
+"""L"" shaped room"	UP	Blocked	plato-hunt 5dc6c9a7 play-log	537108	537152	537153
+"""L"" shaped room"	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39898	39905	39907
+25 foot N/S canyon	N	Outer edge cavern	pterm-cyberserv.org-8005-20261229-064505.txt	20978	20992	20995
+25 foot N/S canyon	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	19795	19812	19814
+25 foot N/S canyon	S	Small pit	pterm-cyberserv.org-8005-20261229-064505.txt	42287	42301	42304
+25 foot N/S canyon	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	19795	19809	19811
+25 foot N/S canyon	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	19795	19815	19817
+25 foot N/S canyon	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	42228	42242	42244
+Above dome	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	6676	6684	6685
+Above dome	E	Small crawlway	pterm-cyberserv.org-8005-20261229-064505.txt	136714	136722	136726
+Above dome	S	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	6676	6687	6688
+Above dome	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	2676	2684	2685
+Above dome	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	6676	6689	6691
+Above dome	D	Pedestal room	pterm-cyberserv.org-8005-20261229-064505.txt	15360	15369	15372
+Alcove	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	536409	536419	536420
+Alcove	E	Eerie light room	pterm-cyberserv.org-8005-20261228-211207.txt	4399	4414	4418
+Alcove	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	536409	536423	536424
+Alcove	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	536853	536869	536870
+Alcove	U	Tall E/W canyon	pterm-cyberserv.org-8005-20261229-064505.txt	60725	60733	60736
+Alcove	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	536517	536527	536528
+Alike maze	N	Deep canyon	pterm-cyberserv.org-8005-20261229-064505.txt	74843	74849	74853
+Alike maze	E	Deep canyon	pterm-cyberserv.org-8005-20261229-064505.txt	23763	23769	23773
+Alike maze	S	Deep canyon	pterm-cyberserv.org-8005-20261229-064505.txt	76098	76104	76108
+Alike maze	W	Deep canyon	pterm-cyberserv.org-8005-20261229-064505.txt	90589	90595	90598
+Alike maze	U	Deep canyon	pterm-cyberserv.org-8005-20261229-064505.txt	12582	12588	12591
+Alike maze	D	Deep canyon	pterm-cyberserv.org-8005-20261229-064505.txt	517	523	526
+Altar	N	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	32834	32847	32849
+Altar	E	Temple	pterm-cyberserv.org-8005-20261229-064505.txt	1787	1794	1797
+Altar	S	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	32834	32850	32852
+Altar	W	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	32834	32844	32846
+Altar	U	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	32889	32896	32898
+Altar	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	14479	14486	14487
+Animal room	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	581116	581127	581128
+Animal room	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	581146	581159	581160
+Animal room	S	Clay hall	pterm-cyberserv.org-8005-20261229-064505.txt	108422	108430	108433
+Animal room	W	Brick hall	pterm-cyberserv.org-8005-20261229-064505.txt	6930	6938	6941
+Animal room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	616144	616154	616155
+Animal room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	73312	73329	73330
+Anteroom	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8274	8283	8285
+Anteroom	E	Giant room	pterm-cyberserv.org-8005-20261229-064505.txt	97011	97020	97023
+Anteroom	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8274	8286	8288
+Anteroom	W	Top steep incline	pterm-cyberserv.org-8005-20261229-064505.txt	40634	40643	40646
+Anteroom	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8274	8289	8291
+Anteroom	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39344	39353	39354
+Armory	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	580586	580597	580598
+Armory	E	Skeleton room	pterm-cyberserv.org-8005-20261229-064505.txt	745	757	761
+Armory	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	580586	580601	580602
+Armory	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	580630	580641	580642
+Armory	UP	Blocked	plato-hunt 5dc6c9a7 play-log	580630	580645	580646
+Armory	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	73526	73538	73539
+Aura room	N	Blocked	pterm-cyberserv.org-8005-20261229-053901.txt	846	871	872
+Aura room	E	Computer room	pterm-cyberserv.org-8005-20261229-064505.txt	55165	55172	55175
+Aura room	S	Blocked	pterm-cyberserv.org-8005-20261229-053901.txt	846	877	879
+Aura room	W	Hissing room	pterm-cyberserv.org-8005-20261229-064505.txt	1142	1149	1153
+Aura room	U	Blocked	pterm-cyberserv.org-8005-20261229-053901.txt	846	856	858
+Aura room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	62427	62438	62439
+Bag room	N	Platform	pterm-cyberserv.org-8005-20261229-064505.txt	3537	3546	3549
+Bag room	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	9528	9543	9545
+Bag room	S	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	9528	9537	9539
+Bag room	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	9528	9540	9542
+Bag room	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	9528	9546	9548
+Bag room	D	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	7193	7202	7204
+Bat room	N	Computer room	pterm-cyberserv.org-8005-20261229-064505.txt	97927	97934	97938
+Bat room	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	580524	580537	580538
+Bat room	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	580524	580533	580534
+Bat room	W	Flashing room	pterm-cyberserv.org-8005-20261229-064505.txt	55224	55231	55235
+Bat room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	580682	580691	580692
+Bat room	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	580682	580695	580696
+Bottom of shaft	N	Dingy box room	pterm-cyberserv.org-8005-20261229-064505.txt	158013	158020	158023
+Bottom of shaft	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5218	5225	5227
+Bottom of shaft	S	Broken timbers	pterm-cyberserv.org-8005-20261229-064505.txt	66912	66919	66922
+Bottom of shaft	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5218	5228	5230
+Bottom of shaft	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	1606	1613	1615
+Bottom of shaft	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	33047	33054	33055
+Breath-taking view	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6269	6285	6287
+Breath-taking view	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6269	6288	6290
+Breath-taking view	S	Warm walls	pterm-cyberserv.org-8005-20261229-064505.txt	195690	195705	195709
+Breath-taking view	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6269	6291	6293
+Breath-taking view	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6269	6294	6296
+Breath-taking view	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	24559	24575	24576
+Brick hall	N	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	108794	108815	108817
+Brick hall	E	Animal room	pterm-cyberserv.org-8005-20261229-064505.txt	6777	6783	6786
+Brick hall	S	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	108794	108819	108820
+Brick hall	W	Carpet room	pterm-cyberserv.org-8005-20261229-064505.txt	108538	108544	108547
+Brick hall	UP	Blocked	plato-hunt 5dc6c9a7 play-log	616096	616104	616105
+Brick hall	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	108794	108821	108823
+Brink of pit	N	Different mazes	pterm-cyberserv.org-8005-20261202-114017.txt	13676	13688	13692
+Brink of pit	E	Different mazes	pterm-cyberserv.org-8005-20261211-103051.txt	2882	2891	2894
+Brink of pit	S	Different mazes	pterm-cyberserv.org-8005-20261202-213744.txt	10432	10441	10445
+Brink of pit	W	Different mazes	pterm-cyberserv.org-8005-20261204-082739.txt	7894	7903	7907
+Brink of pit	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	10592	10601	10603
+Brink of pit	D	Splendid chamber	pterm-cyberserv.org-8005-20261229-064505.txt	125388	125397	125400
+Broken timbers	N	Bottom of shaft	pterm-cyberserv.org-8005-20261229-064505.txt	2553	2561	2564
+Broken timbers	E	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	5045	5053	5054
+Broken timbers	S	Blocked	pterm-cyberserv.org-8005-20261204-082739.txt	6768	6776	6777
+Broken timbers	W	Coal room	pterm-cyberserv.org-8005-20261229-064505.txt	8051	8059	8062
+Broken timbers	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5013	5039	5041
+Broken timbers	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	33064	33075	33077
+Carpet room	N	River room	pterm-cyberserv.org-8005-20261229-064505.txt	13409	13415	13418
+Carpet room	E	Brick hall	pterm-cyberserv.org-8005-20261229-064505.txt	45156	45162	45165
+Carpet room	S	Glass hall	pterm-cyberserv.org-8005-20261229-064505.txt	17638	17644	17647
+Carpet room	W	Stone all	pterm-cyberserv.org-8005-20261229-064505.txt	45066	45072	45075
+Carpet room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	615949	615957	615958
+Carpet room	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	615949	615961	615962
+Cave below mountain	N	Dam	pterm-cyberserv.org-8005-20261229-064505.txt	183746	183754	183758
+Cave below mountain	E	East-west passage	pterm-cyberserv.org-8005-20261229-064505.txt	201	209	212
+Cave below mountain	S	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	40017	40026	40028
+Cave below mountain	W	Troll room	pterm-cyberserv.org-8005-20261229-064505.txt	547	555	558
+Cave below mountain	U	Mountain	pterm-cyberserv.org-8005-20261229-064505.txt	40167	40176	40179
+Cave below mountain	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	32468	32476	32477
+Cellar	N	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	19068	19076	19078
+Cellar	E	Troll room	pterm-cyberserv.org-8005-20261229-064505.txt	58443	58451	58454
+Cellar	S	North-south passage	pterm-cyberserv.org-8005-20261229-064505.txt	62106	62114	62117
+Cellar	W	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	19068	19079	19081
+Cellar	U	Small building	pterm-cyberserv.org-8005-20261229-064505.txt	50909	50917	50920
+Cellar	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	53685	53693	53695
+Chasm	N	Troll room	pterm-cyberserv.org-8005-20261229-064505.txt	14589	14597	14600
+Chasm	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5820	5828	5830
+Chasm	S	Round room	pterm-cyberserv.org-8005-20261229-064505.txt	2095	2103	2106
+Chasm	W	Large steel door	pterm-cyberserv.org-8005-20261229-064505.txt	29605	29613	29616
+Chasm	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5820	5832	5833
+Chasm	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	13881	13889	13890
+Circular chamber (near pits)	N	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	33324	33342	33344
+Circular chamber (near pits)	E	Two pit room west	pterm-cyberserv.org-8005-20261229-064505.txt	33324	33346	33349
+Circular chamber (near pits)	S	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	33324	33340	33341
+Circular chamber (near pits)	W	Two pit room east	pterm-cyberserv.org-8005-20261229-064505.txt	55771	55781	55785
+Circular chamber (near pits)	U	Blocked	pterm-cyberserv.org-8005-20261204-082739.txt	8770	8783	8785
+Circular chamber (near pits)	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	33324	33336	33338
+Circular chamber (below the dome)	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	534555	534563	534564
+Circular chamber (below the dome)	E	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	14197	14206	14208
+Circular chamber (below the dome)	S	"""L"" shaped room"	pterm-cyberserv.org-8005-20261229-064505.txt	37478	37484	37487
+Circular chamber (below the dome)	W	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	14197	14209	14211
+Circular chamber (below the dome)	U	Pedestal room	pterm-cyberserv.org-8005-20261229-064505.txt	9198	9204	9207
+Circular chamber (below the dome)	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	14136	14142	14143
+Clay hall	N	Animal room	pterm-cyberserv.org-8005-20261229-064505.txt	80470	80475	80478
+Clay hall	E	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	108840	108860	108861
+Clay hall	S	Library	pterm-cyberserv.org-8005-20261229-064505.txt	207585	207590	207593
+Clay hall	W	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	108840	108856	108858
+Clay hall	UP	Blocked	plato-hunt 5dc6c9a7 play-log	616200	616215	616216
+Clay hall	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	108840	108862	108864
+Coal room	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	1478	1486	1488
+Coal room	E	Broken timbers	pterm-cyberserv.org-8005-20261229-064505.txt	5035	5042	5045
+Coal room	S	Mine shaft	pterm-cyberserv.org-8005-20261229-064505.txt	2657	2664	2668
+Coal room	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5076	5084	5086
+Coal room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5076	5087	5089
+Coal room	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5076	5090	5092
+Computer room	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	580341	580350	580351
+Computer room	E	Aura room	pterm-cyberserv.org-8005-20261229-064505.txt	108294	108301	108305
+Computer room	S	Bat room	pterm-cyberserv.org-8005-20261229-064505.txt	62444	62451	62454
+Computer room	W	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	127240	127253	127254
+Computer room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	580702	580715	580716
+Computer room	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	580702	580719	580720
+Corridor room 0	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22583	22591	22593
+Corridor room 0	E	Corridor room 1	pterm-cyberserv.org-8005-20261229-064505.txt	151092	151100	151104
+Corridor room 0	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22583	22594	22596
+Corridor room 0	W	Corridor room 9	pterm-cyberserv.org-8005-20261229-064505.txt	95847	95855	95859
+Corridor room 0	U	Platform	pterm-cyberserv.org-8005-20261229-064505.txt	28165	28172	28176
+Corridor room 0	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22583	22597	22599
+Corridor room 1	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22605	22612	22614
+Corridor room 1	E	Corridor room 2	pterm-cyberserv.org-8005-20261229-064505.txt	96568	96575	96579
+Corridor room 1	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22605	22615	22617
+Corridor room 1	W	Corridor room 0	pterm-cyberserv.org-8005-20261229-064505.txt	103025	103032	103035
+Corridor room 1	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22605	22618	22620
+Corridor room 1	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22605	22622	22624
+Corridor room 2	N	Corridor room 3	pterm-cyberserv.org-8005-20261229-064505.txt	152256	152264	152268
+Corridor room 2	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	7027	7035	7037
+Corridor room 2	S	Elevator	pterm-cyberserv.org-8005-20261229-064505.txt	4284	4297	4301
+Corridor room 2	W	Corridor room 1	pterm-cyberserv.org-8005-20261229-064505.txt	95433	95444	95448
+Corridor room 2	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22632	22640	22642
+Corridor room 2	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22632	22643	22645
+Corridor room 3	N	Corridor room 4	pterm-cyberserv.org-8005-20261229-064505.txt	102977	102983	102987
+Corridor room 3	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22650	22656	22658
+Corridor room 3	S	Corridor room 2	pterm-cyberserv.org-8005-20261204-082739.txt	6266	6272	6275
+Corridor room 3	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22650	22659	22661
+Corridor room 3	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22650	22662	22664
+Corridor room 3	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22650	22666	22668
+Corridor room 4	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22673	22680	22682
+Corridor room 4	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22673	22683	22685
+Corridor room 4	S	Corridor room 3	pterm-cyberserv.org-8005-20261202-213744.txt	19546	19552	19556
+Corridor room 4	W	Corridor room 5	pterm-cyberserv.org-8005-20261204-082739.txt	620	627	631
+Corridor room 4	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22673	22686	22688
+Corridor room 4	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22673	22691	22692
+Corridor room 5	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22697	22703	22705
+Corridor room 5	E	Corridor room 4	pterm-cyberserv.org-8005-20261211-103051.txt	3939	3945	3948
+Corridor room 5	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22697	22706	22708
+Corridor room 5	W	Corridor room 6	pterm-cyberserv.org-8005-20261229-064505.txt	96158	96168	96171
+Corridor room 5	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22697	22709	22711
+Corridor room 5	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22989	22995	22997
+Corridor room 6	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22966	22972	22974
+Corridor room 6	E	Corridor room 5	pterm-cyberserv.org-8005-20261229-064505.txt	140725	140731	140735
+Corridor room 6	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22966	22975	22977
+Corridor room 6	W	Corridor room 7	pterm-cyberserv.org-8005-20261204-082739.txt	641	647	651
+Corridor room 6	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22966	22978	22980
+Corridor room 6	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22966	22982	22984
+Corridor room 7	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22942	22949	22951
+Corridor room 7	E	Corridor room 6	pterm-cyberserv.org-8005-20261204-082739.txt	683	690	694
+Corridor room 7	S	Corridor room 8	pterm-cyberserv.org-8005-20261229-064505.txt	95885	95895	95899
+Corridor room 7	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22942	22953	22954
+Corridor room 7	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22942	22955	22957
+Corridor room 7	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22942	22959	22961
+Corridor room 8	N	Corridor room 7	pterm-cyberserv.org-8005-20261229-064505.txt	163612	163618	163622
+Corridor room 8	E	Corridor room 9	pterm-cyberserv.org-8005-20261202-114017.txt	8115	8121	8125
+Corridor room 8	S	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	7320	7326	7328
+Corridor room 8	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22922	22928	22930
+Corridor room 8	U	Blocked	pterm-cyberserv.org-8005-20261204-191437.txt	3130	3136	3137
+Corridor room 8	D	Blocked	pterm-cyberserv.org-8005-20261204-191437.txt	3130	3138	3140
+Corridor room 9	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22899	22905	22907
+Corridor room 9	E	Corridor room 0	pterm-cyberserv.org-8005-20261202-114017.txt	7334	7340	7344
+Corridor room 9	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22899	22908	22910
+Corridor room 9	W	Corridor room 8	pterm-cyberserv.org-8005-20261229-064505.txt	95859	95868	95872
+Corridor room 9	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22899	22911	22913
+Corridor room 9	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22899	22915	22917
+Curtain of light	N	North-south passage	pterm-cyberserv.org-8005-20261229-064505.txt	1497	1505	1508
+Curtain of light	E	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	33202	33215	33216
+Curtain of light	S	Riddle room	pterm-cyberserv.org-8005-20261229-064505.txt	13596	13604	13607
+Curtain of light	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	896	904	906
+Curtain of light	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5925	5936	5938
+Curtain of light	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	129197	129205	129207
+Dam	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	6071	6081	6083
+Dam	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	12788	12801	12803
+Dam	S	Cave below mountain	pterm-cyberserv.org-8005-20261229-064505.txt	149898	149908	149912
+Dam	W	Waiting room	pterm-cyberserv.org-8005-20261229-064505.txt	56380	56390	56393
+Dam	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	3953	3963	3965
+Dam	D	Deep ravine	pterm-cyberserv.org-8005-20261229-064505.txt	78936	78946	78949
+Dark-room	N	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39755	39766	39767
+Dark-room	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	536746	536768	536769
+Dark-room	S	Eerie light room	pterm-cyberserv.org-8005-20261229-064505.txt	39790	39797	39801
+Dark-room	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	536746	536772	536773
+Dark-room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	536746	536776	536777
+Dark-room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	15565	15572	15574
+Debris room	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6380	6389	6391
+Debris room	E	Outer edge cavern	pterm-cyberserv.org-8005-20261229-064505.txt	131737	131746	131750
+Debris room	S	Low window	pterm-cyberserv.org-8005-20261229-064505.txt	54317	54326	54329
+Debris room	WEST	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	89940	89949	89951
+Debris room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6380	6392	6394
+Debris room	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6380	6395	6397
+Deep canyon	NORTH	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	2759	2766	2768
+Deep canyon	E	Round room	pterm-cyberserv.org-8005-20261229-064505.txt	7284	7291	7294
+Deep canyon	S	Alike maze	pterm-cyberserv.org-8005-20261229-064505.txt	12401	12408	12411
+Deep canyon	W	East-west passage	pterm-cyberserv.org-8005-20261229-064505.txt	5150	5157	5160
+Deep canyon	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5790	5800	5801
+Deep canyon	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	26370	26377	26378
+Deep hole	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5191	5199	5201
+Deep hole	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5191	5202	5204
+Deep hole	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5191	5205	5207
+Deep hole	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5191	5208	5210
+Deep hole	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5191	5211	5213
+Deep hole	D	Bottom of shaft	pterm-cyberserv.org-8005-20261229-064505.txt	15162	15170	15174
+Deep ravine	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5730	5736	5737
+Deep ravine	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5730	5738	5740
+Deep ravine	S	Troll room	pterm-cyberserv.org-8005-20261229-064505.txt	88396	88402	88406
+Deep ravine	W	Round room	pterm-cyberserv.org-8005-20261229-064505.txt	66477	66483	66486
+Deep ravine	U	Dam	pterm-cyberserv.org-8005-20261229-064505.txt	117427	117433	117436
+Deep ravine	D	Small crawlway	pterm-cyberserv.org-8005-20261229-064505.txt	5371	5378	5381
+Desert	N	Fork in road	pterm-cyberserv.org-8005-20261229-064505.txt	9426	9433	9436
+Desert	E	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	19534	19541	19543
+Desert	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	25961	25969	25971
+Desert	W	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	19534	19544	19546
+Desert	U	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	19534	19547	19549
+Desert	D	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	19534	19550	19552
+Desert maze	N	Oasis	pterm-cyberserv.org-8005-20261229-064505.txt	9400	9407	9410
+Desert maze	E	Desert maze	pterm-cyberserv.org-8005-20261229-064505.txt	223184	223191	223195
+Desert maze	S	Oasis	pterm-cyberserv.org-8005-20261229-064505.txt	169729	169736	169739
+Desert maze	W	Desert maze	pterm-cyberserv.org-8005-20261229-064505.txt	6093	6098	6101
+Desert maze	UP	Desert maze	plato-hunt 5dc6c9a7 play-log	534912	534919	534922
+Desert maze	DOWN	Desert maze	plato-hunt 5dc6c9a7 play-log	534922	534929	534932
+Different mazes	N	Brink of pit	pterm-cyberserv.org-8005-20261211-103051.txt	2618	2625	2628
+Different mazes	E	Brink of pit	pterm-cyberserv.org-8005-20261229-064505.txt	180232	180239	180243
+Different mazes	S	Brink of pit	pterm-cyberserv.org-8005-20261229-064505.txt	60239	60246	60249
+Different mazes	W	Brink of pit	pterm-cyberserv.org-8005-20261229-064505.txt	82734	82741	82744
+Different mazes	U	Brink of pit	pterm-cyberserv.org-8005-20261229-064505.txt	173589	173598	173602
+Different mazes	D	Brink of pit	pterm-cyberserv.org-8005-20261229-064505.txt	213972	213979	213983
+Dingy box room	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	1549	1564	1566
+Dingy box room	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	1549	1585	1587
+Dingy box room	S	Bottom of shaft	pterm-cyberserv.org-8005-20261229-064505.txt	118080	118093	118096
+Dingy box room	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	1549	1588	1590
+Dingy box room	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	1549	1580	1582
+Dingy box room	D	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	1549	1591	1593
+Dining room	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	580227	580238	580239
+Dining room	E	Hissing room	pterm-cyberserv.org-8005-20261229-064505.txt	17497	17506	17509
+Dining room	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	580227	580242	580243
+Dining room	W	River room	pterm-cyberserv.org-8005-20261229-064505.txt	24022	24031	24034
+Dining room	U	Stream grate	pterm-cyberserv.org-8005-20261229-064505.txt	6972	6981	6984
+Dining room	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	580473	580484	580485
+Dinosaur room	N	Ice room	pterm-cyberserv.org-8005-20261229-064505.txt	94178	94188	94191
+Dinosaur room	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5502	5512	5514
+Dinosaur room	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5502	5515	5517
+Dinosaur room	W	Temple	pterm-cyberserv.org-8005-20261229-064505.txt	81282	81292	81296
+Dinosaur room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5502	5518	5520
+Dinosaur room	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5502	5521	5523
+Draft-up	N	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	38998	39032	39034
+Draft-up	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	13574	13584	13586
+Draft-up	S	Windy room	pterm-cyberserv.org-8005-20261229-064505.txt	40764	40778	40782
+Draft-up	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	13574	13587	13589
+Draft-up	U	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	38998	39029	39031
+Draft-up	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	30644	30655	30657
+East bank fissure	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	534319	534328	534329
+East bank fissure	E	Pedestal room	pterm-cyberserv.org-8005-20261229-064505.txt	5692	5700	5703
+East bank fissure	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	534319	534332	534333
+East bank fissure	W	West bank fissure	pterm-cyberserv.org-8005-20261229-064505.txt	109369	109377	109380
+East bank fissure	UP	Blocked	plato-hunt 5dc6c9a7 play-log	536271	536281	536282
+East bank fissure	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	69379	69398	69400
+East end rainbow	N	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	87807	87822	87823
+East end rainbow	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	20048	20058	20060
+East end rainbow	S	Moss room	pterm-cyberserv.org-8005-20261229-064505.txt	87807	87824	87828
+East end rainbow	W	Blocked	pterm-cyberserv.org-8005-20261204-082739.txt	7025	7035	7036
+East end rainbow	U	Top of rainbow	pterm-cyberserv.org-8005-20261229-064505.txt	158331	158338	158342
+East end rainbow	D	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	20048	20064	20066
+East end vast hall	N	East long hall	pterm-cyberserv.org-8005-20261229-064505.txt	91756	91767	91771
+East end vast hall	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	6500	6508	6509
+East end vast hall	S	West long hall	pterm-cyberserv.org-8005-20261229-064505.txt	162308	162316	162319
+East end vast hall	W	West end vast hall	pterm-cyberserv.org-8005-20261229-064505.txt	44152	44174	44178
+East end vast hall	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	6556	6564	6566
+East end vast hall	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	44152	44171	44173
+East forest	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5589	5597	5599
+East forest	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5589	5600	5602
+East forest	S	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	3867	3880	3881
+East forest	W	Small building	pterm-cyberserv.org-8005-20261229-064505.txt	97604	97615	97619
+East forest	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5589	5603	5605
+East forest	D	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	3867	3883	3884
+East long hall	N	West end vast hall	pterm-cyberserv.org-8005-20261229-064505.txt	183874	183884	183888
+East long hall	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	6486	6493	6495
+East long hall	S	East end vast hall	pterm-cyberserv.org-8005-20261202-114017.txt	6486	6497	6500
+East long hall	W	West long hall	pterm-cyberserv.org-8005-20261202-114017.txt	6574	6581	6585
+East long hall	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	6630	6637	6638
+East long hall	D	West end vast hall	pterm-cyberserv.org-8005-20261229-064505.txt	97348	97358	97361
+East pit	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	21014	21025	21027
+East pit	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	21014	21028	21030
+East pit	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	21014	21031	21033
+East pit	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	21014	21034	21036
+East pit	U	Two pit room east	pterm-cyberserv.org-8005-20261229-064505.txt	16092	16107	16111
+East pit	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	16092	16100	16102
+East-west passage	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	1135	1142	1143
+East-west passage	E	Deep canyon	pterm-cyberserv.org-8005-20261229-064505.txt	212	219	222
+East-west passage	S	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5773	5780	5782
+East-west passage	W	Cave below mountain	pterm-cyberserv.org-8005-20261229-064505.txt	537	544	547
+East-west passage	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5773	5783	5785
+East-west passage	D	Chasm	pterm-cyberserv.org-8005-20261229-064505.txt	13918	13925	13929
+Echo room	N	Two pit room east	pterm-cyberserv.org-8005-20261229-064505.txt	45457	45466	45469
+Echo room	E	Riddle room	pterm-cyberserv.org-8005-20261229-064505.txt	20512	20521	20524
+Echo room	S	Two pit room west	pterm-cyberserv.org-8005-20261229-064505.txt	4391	4400	4403
+Echo room	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	4574	4585	4587
+Echo room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	4574	4588	4590
+Echo room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	16031	16040	16041
+Eerie light room	N	Dark-room	pterm-cyberserv.org-8005-20261229-064505.txt	60689	60696	60699
+Eerie light room	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	536695	536708	536709
+Eerie light room	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	536695	536704	536705
+Eerie light room	WEST	Alcove	plato-hunt 5dc6c9a7 play-log	536695	536712	536715
+Eerie light room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	763843	763852	763853
+Eerie light room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39741	39748	39750
+Egyptian tomb	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	18210	18239	18241
+Egyptian tomb	E	Windy room	pterm-cyberserv.org-8005-20261229-064505.txt	4876	4885	4889
+Egyptian tomb	S	Granite wall	pterm-cyberserv.org-8005-20261229-064505.txt	4832	4841	4845
+Egyptian tomb	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	18210	18242	18244
+Egyptian tomb	U	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39050	39062	39064
+Egyptian tomb	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	32241	32250	32252
+Elevator	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22445	22462	22464
+Elevator	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22445	22494	22496
+Elevator	S	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	67989	68005	68007
+Elevator	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22445	22502	22504
+Elevator	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22445	22478	22480
+Elevator	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22445	22486	22488
+End of canyon	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	536483	536491	536492
+End of canyon	E	Tall E/W canyon	pterm-cyberserv.org-8005-20261229-064505.txt	15612	15620	15624
+End of canyon	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	536483	536495	536496
+End of canyon	W	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	69717	69730	69732
+End of canyon	UP	Blocked	plato-hunt 5dc6c9a7 play-log	536545	536557	536558
+End of canyon	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	15612	15617	15619
+Factory	N	Glass hall	pterm-cyberserv.org-8005-20261229-064505.txt	864	870	874
+Factory	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	616020	616033	616034
+Factory	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	616020	616029	616030
+Factory	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	616020	616037	616038
+Factory	UP	Blocked	plato-hunt 5dc6c9a7 play-log	616020	616041	616042
+Factory	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	616020	616045	616046
+Featureless room	N	Bag room	pterm-cyberserv.org-8005-20261229-064505.txt	34603	34609	34613
+Featureless room	E	Bag room	pterm-cyberserv.org-8005-20261229-064505.txt	120919	120930	120934
+Featureless room	S	Bag room	pterm-cyberserv.org-8005-20261229-064505.txt	113891	113897	113901
+Featureless room	W	Bag room	pterm-cyberserv.org-8005-20261229-064505.txt	27240	27248	27252
+Featureless room	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	8625	8634	8636
+Featureless room	D	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	8625	8631	8633
+Fire station	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	616463	616472	616473
+Fire station	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	616463	616480	616481
+Fire station	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	616463	616476	616477
+Fire station	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	616463	616484	616485
+Fire station	U	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	215427	215437	215439
+Fire station	D	Manhole	pterm-cyberserv.org-8005-20261229-064505.txt	207939	207946	207950
+Flashing room	N	Skeleton room	pterm-cyberserv.org-8005-20261229-064505.txt	22861	22868	22871
+Flashing room	E	Bat room	pterm-cyberserv.org-8005-20261229-064505.txt	90887	90894	90897
+Flashing room	S	Hissing room	pterm-cyberserv.org-8005-20261229-064505.txt	17571	17578	17581
+Flashing room	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	580544	580553	580554
+Flashing room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	580544	580557	580558
+Flashing room	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	580544	580561	580562
+Foggy mist	N	Waterfall	pterm-cyberserv.org-8005-20261229-064505.txt	10787	10795	10798
+Foggy mist	E	Waterfall	pterm-cyberserv.org-8005-20261202-213744.txt	47933	47941	47945
+Foggy mist	S	Waterfall	pterm-cyberserv.org-8005-20261228-211207.txt	311	319	322
+Foggy mist	W	Waterfall	pterm-cyberserv.org-8005-20261202-213744.txt	41277	41285	41289
+Foggy mist	U	Waterfall	pterm-cyberserv.org-8005-20261202-213744.txt	44204	44212	44216
+Foggy mist	D	Waterfall	pterm-cyberserv.org-8005-20261202-213744.txt	48193	48201	48205
+Fork in road	N	Orchard	pterm-cyberserv.org-8005-20261229-064505.txt	31895	31903	31906
+Fork in road	E	Outside building	pterm-cyberserv.org-8005-20261229-064505.txt	6311	6319	6322
+Fork in road	S	Desert	pterm-cyberserv.org-8005-20261229-064505.txt	45	53	56
+Fork in road	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	781	789	791
+Fork in road	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5460	5472	5473
+Fork in road	D	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5460	5474	5476
+Forked path	N	Warm walls	pterm-cyberserv.org-8005-20261229-064505.txt	3108	3116	3119
+Forked path	E	Slippery room	pterm-cyberserv.org-8005-20261229-064505.txt	54117	54125	54128
+Forked path	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6076	6084	6086
+Forked path	W	Rumbling east/west	pterm-cyberserv.org-8005-20261229-064505.txt	68541	68549	68552
+Forked path	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6179	6187	6189
+Forked path	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6179	6190	6192
+Giant room	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8249	8258	8260
+Giant room	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8249	8261	8263
+Giant room	S	Paper room	pterm-cyberserv.org-8005-20261229-064505.txt	39359	39367	39370
+Giant room	W	Anteroom	pterm-cyberserv.org-8005-20261229-064505.txt	217537	217545	217548
+Giant room	U	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39326	39334	39336
+Giant room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	217458	217467	217468
+Glass hall	N	Carpet room	pterm-cyberserv.org-8005-20261229-064505.txt	21996	22002	22005
+Glass hall	E	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	13302	13327	13329
+Glass hall	S	Factory	pterm-cyberserv.org-8005-20261229-064505.txt	75135	75141	75144
+Glass hall	W	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	13302	13330	13332
+Glass hall	U	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	13302	13337	13338
+Glass hall	D	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	13302	13333	13335
+Granite wall	N	Egyptian tomb	pterm-cyberserv.org-8005-20261229-064505.txt	49608	49617	49621
+Granite wall	E	Different mazes	pterm-cyberserv.org-8005-20261229-064505.txt	212914	212923	212927
+Granite wall	S	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	35469	35478	35479
+Granite wall	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	13635	13644	13646
+Granite wall	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	15654	15671	15673
+Granite wall	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	35469	35481	35482
+Hissing room	N	Flashing room	pterm-cyberserv.org-8005-20261229-064505.txt	17509	17517	17520
+Hissing room	E	Aura room	pterm-cyberserv.org-8005-20261229-064505.txt	1112	1120	1124
+Hissing room	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	580304	580314	580315
+Hissing room	W	Dining room	pterm-cyberserv.org-8005-20261229-064505.txt	785	793	796
+Hissing room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	580491	580501	580502
+Hissing room	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	580491	580505	580506
+Hose room	N	Padded room	pterm-cyberserv.org-8005-20261229-064505.txt	184723	184729	184733
+Hose room	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	616409	616417	616418
+Hose room	S	Spiral room	pterm-cyberserv.org-8005-20261229-064505.txt	80381	80387	80390
+Hose room	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	616409	616421	616422
+Hose room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	616409	616425	616426
+Hose room	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	616409	616429	616430
+Ice room	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	1269	1278	1279
+Ice room	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	21406	21415	21417
+Ice room	S	Dinosaur room	pterm-cyberserv.org-8005-20261229-064505.txt	87839	87848	87852
+Ice room	W	Moss room	pterm-cyberserv.org-8005-20261229-064505.txt	105616	105625	105628
+Ice room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	21406	21418	21420
+Ice room	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	21406	21421	21423
+Intersecting corridors	N	Pretty room	pterm-cyberserv.org-8005-20261229-064505.txt	59396	59402	59405
+Intersecting corridors	E	Large steel door	pterm-cyberserv.org-8005-20261229-064505.txt	30663	30669	30672
+Intersecting corridors	S	Stalactite room	pterm-cyberserv.org-8005-20261229-064505.txt	29681	29687	29690
+Intersecting corridors	W	Paper room	pterm-cyberserv.org-8005-20261229-064505.txt	8518	8524	8527
+Intersecting corridors	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8169	8175	8177
+Intersecting corridors	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39423	39429	39431
+Large steel door	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5838	5845	5847
+Large steel door	E	Chasm	pterm-cyberserv.org-8005-20261229-064505.txt	12046	12053	12056
+Large steel door	S	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5838	5848	5850
+Large steel door	W	Intersecting corridors	pterm-cyberserv.org-8005-20261229-064505.txt	62880	62887	62890
+Large steel door	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5838	5851	5853
+Large steel door	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39436	39443	39444
+Library	N	Clay hall	pterm-cyberserv.org-8005-20261229-064505.txt	108504	108513	108517
+Library	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	616226	616242	616243
+Library	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	616226	616238	616239
+Library	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	616226	616246	616247
+Library	UP	Blocked	plato-hunt 5dc6c9a7 play-log	616226	616250	616251
+Library	D	Under drain	pterm-cyberserv.org-8005-20261229-064505.txt	207906	207915	207919
+Low window	N	Debris room	pterm-cyberserv.org-8005-20261229-064505.txt	3300	3314	3317
+Low window	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6402	6417	6419
+Low window	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6402	6420	6422
+Low window	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6402	6423	6425
+Low window	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6402	6426	6428
+Low window	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	28334	28372	28374
+Magnificant cavern	N	Riddle room	pterm-cyberserv.org-8005-20261229-064505.txt	4527	4537	4541
+Magnificant cavern	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5973	5984	5986
+Magnificant cavern	S	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5973	5987	5989
+Magnificant cavern	WEST	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	3070	3081	3083
+Magnificant cavern	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5973	5993	5995
+Magnificant cavern	D	Underground reservoir	pterm-cyberserv.org-8005-20261229-064505.txt	189555	189565	189569
+Maintenance room	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	3990	4003	4005
+Maintenance room	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	3990	4006	4008
+Maintenance room	S	Waiting room	pterm-cyberserv.org-8005-20261229-064505.txt	78846	78860	78864
+Maintenance room	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	3990	4009	4011
+Maintenance room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	3990	4012	4014
+Maintenance room	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	3990	4015	4017
+Manhole	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	616517	616525	616526
+Manhole	E	Under drain	pterm-cyberserv.org-8005-20261229-064505.txt	98232	98238	98241
+Manhole	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	616517	616529	616530
+Manhole	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	616559	616567	616568
+Manhole	U	Fire station	pterm-cyberserv.org-8005-20261229-054544.txt	2255	2261	2265
+Manhole	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	616586	616594	616595
+Mine entrance	N	Mine shaft	pterm-cyberserv.org-8005-20261229-064505.txt	7776	7784	7787
+Mine entrance	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5158	5166	5168
+Mine entrance	S	Round room	pterm-cyberserv.org-8005-20261229-064505.txt	7397	7405	7408
+Mine entrance	W	Mine room	pterm-cyberserv.org-8005-20261229-064505.txt	33013	33021	33024
+Mine entrance	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5158	5169	5171
+Mine entrance	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5158	5172	5174
+Mine room	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5137	5145	5147
+Mine room	E	Mine entrance	pterm-cyberserv.org-8005-20261202-114017.txt	24940	24948	24951
+Mine room	S	Wide room	pterm-cyberserv.org-8005-20261229-064505.txt	58525	58533	58537
+Mine room	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5137	5148	5150
+Mine room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5137	5151	5153
+Mine room	D	Deep hole	pterm-cyberserv.org-8005-20261229-064505.txt	33024	33032	33035
+Mine shaft	N	Coal room	pterm-cyberserv.org-8005-20261229-064505.txt	28674	28682	28685
+Mine shaft	E	Wide room	pterm-cyberserv.org-8005-20261229-064505.txt	171523	171531	171534
+Mine shaft	S	Mine entrance	pterm-cyberserv.org-8005-20261229-064505.txt	28811	28819	28822
+Mine shaft	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5097	5105	5107
+Mine shaft	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5097	5108	5110
+Mine shaft	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5097	5111	5113
+Moss room	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	20031	20038	20040
+Moss room	E	Ice room	pterm-cyberserv.org-8005-20261229-064505.txt	7645	7652	7656
+Moss room	S	East end rainbow	pterm-cyberserv.org-8005-20261229-064505.txt	123577	123584	123587
+Moss room	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	20031	20041	20043
+Moss room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	21428	21435	21437
+Moss room	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	21428	21438	21440
+Mountain	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5376	5384	5386
+Mountain	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	866	874	876
+Mountain	S	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	19204	19215	19217
+Mountain	W	Orchard	pterm-cyberserv.org-8005-20261229-064505.txt	2827	2835	2838
+Mountain	U	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	62014	62022	62024
+Mountain	D	Cave below mountain	pterm-cyberserv.org-8005-20261229-064505.txt	13816	13824	13828
+Narrows	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5876	5882	5884
+Narrows	E	Stream divide	pterm-cyberserv.org-8005-20261229-064505.txt	20315	20321	20324
+Narrows	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5876	5885	5887
+Narrows	W	Stream grate	pterm-cyberserv.org-8005-20261229-064505.txt	23886	23892	23895
+Narrows	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5876	5888	5890
+Narrows	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5876	5891	5893
+North forest	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5625	5633	5634
+North forest	E	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	19335	19343	19345
+North forest	S	Outside building	pterm-cyberserv.org-8005-20261229-064505.txt	56257	56265	56268
+North forest	W	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	19335	19346	19348
+North forest	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	2198	2206	2208
+North forest	D	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	19335	19349	19351
+North-south passage	N	Cellar	pterm-cyberserv.org-8005-20261229-064505.txt	1508	1515	1518
+North-south passage	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5902	5909	5911
+North-south passage	S	Curtain of light	pterm-cyberserv.org-8005-20261229-064505.txt	11073	11080	11083
+North-south passage	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5902	5913	5914
+North-south passage	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5902	5915	5917
+North-south passage	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	14644	14651	14653
+Oasis	N	Desert maze	pterm-cyberserv.org-8005-20261229-064505.txt	222771	222778	222781
+Oasis	E	Desert maze	pterm-cyberserv.org-8005-20261229-064505.txt	222858	222865	222868
+Oasis	SOUTH	Desert maze	plato-hunt 5dc6c9a7 play-log	800398	800407	800411
+Oasis	WEST	Desert maze	plato-hunt 5dc6c9a7 play-log	800627	800636	800639
+Oasis	UP	Desert maze	plato-hunt 5dc6c9a7 play-log	800703	800712	800715
+Oasis	DOWN	Desert maze	plato-hunt 5dc6c9a7 play-log	804738	804747	804750
+Orchard	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	1038	1046	1048
+Orchard	E	Mountain	pterm-cyberserv.org-8005-20261229-064505.txt	91481	91489	91492
+Orchard	S	Fork in road	pterm-cyberserv.org-8005-20261229-064505.txt	6513	6521	6524
+Orchard	W	Shed	pterm-cyberserv.org-8005-20261229-064505.txt	2838	2846	2849
+Orchard	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5400	5411	5413
+Orchard	D	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5400	5414	5416
+Out room	N	Emergency exit refused	pterm-cyberserv.org-8005-20261229-064505.txt	60580	60587	60588
+Out room	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	536312	536325	536326
+Out room	S	Pedestal room	pterm-cyberserv.org-8005-20261229-064505.txt	39566	39573	39577
+Out room	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	536312	536329	536330
+Out room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	536312	536333	536334
+Out room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	15717	15724	15726
+Outer edge cavern	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	19837	19852	19854
+Outer edge cavern	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	19837	19849	19851
+Outer edge cavern	S	25 foot N/S canyon	pterm-cyberserv.org-8005-20261229-064505.txt	206109	206118	206121
+Outer edge cavern	W	Debris room	pterm-cyberserv.org-8005-20261229-064505.txt	55981	55990	55993
+Outer edge cavern	U	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	62264	62273	62274
+Outer edge cavern	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	42249	42258	42260
+Outside building	N	North forest	pterm-cyberserv.org-8005-20261229-064505.txt	56245	56253	56257
+Outside building	E	Small building	pterm-cyberserv.org-8005-20261229-064505.txt	9447	9455	9458
+Outside building	S	South forest	pterm-cyberserv.org-8005-20261228-211207.txt	19356	19364	19367
+Outside building	W	Fork in road	pterm-cyberserv.org-8005-20261229-064505.txt	16473	16481	16484
+Outside building	U	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	19112	19120	19122
+Outside building	D	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	3832	3840	3842
+Padded room	N	Stone all	pterm-cyberserv.org-8005-20261229-064505.txt	25861	25869	25873
+Padded room	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	616358	616368	616369
+Padded room	S	Hose room	pterm-cyberserv.org-8005-20261229-064505.txt	929	938	941
+Padded room	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	616358	616372	616373
+Padded room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	616358	616376	616377
+Padded room	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	616358	616380	616381
+Paper room	N	Giant room	pterm-cyberserv.org-8005-20261229-064505.txt	8940	8947	8950
+Paper room	E	Intersecting corridors	pterm-cyberserv.org-8005-20261229-064505.txt	8962	8969	8973
+Paper room	S	Pretty room	pterm-cyberserv.org-8005-20261229-064505.txt	39395	39402	39406
+Paper room	W	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39264	39286	39288
+Paper room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8229	8239	8241
+Paper room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	109819	109838	109839
+Pedestal room	N	Out room	pterm-cyberserv.org-8005-20261229-064505.txt	63356	63367	63370
+Pedestal room	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	534295	534312	534313
+Pedestal room	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	534295	534308	534309
+Pedestal room	W	East bank fissure	pterm-cyberserv.org-8005-20261229-064505.txt	12263	12274	12277
+Pedestal room	U	Above dome	pterm-cyberserv.org-8005-20261229-064505.txt	50852	50863	50866
+Pedestal room	D	Circular chamber (below the dome)	pterm-cyberserv.org-8005-20261229-064505.txt	31262	31277	31281
+Platform	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	7520	7528	7530
+Platform	E	Must go down first	pterm-cyberserv.org-8005-20261202-114017.txt	9639	9648	9650
+Platform	S	Bag room	pterm-cyberserv.org-8005-20261229-064505.txt	42806	42814	42817
+Platform	W	Must go down first	pterm-cyberserv.org-8005-20261202-114017.txt	9639	9652	9654
+Platform	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	9639	9656	9658
+Platform	D	Train	pterm-cyberserv.org-8005-20261229-064505.txt	162574	162582	162585
+Pretty room	N	Paper room	pterm-cyberserv.org-8005-20261229-064505.txt	8929	8937	8940
+Pretty room	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8114	8141	8143
+Pretty room	S	Intersecting corridors	pterm-cyberserv.org-8005-20261229-064505.txt	97055	97066	97070
+Pretty room	W	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39406	39416	39418
+Pretty room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8185	8196	8198
+Pretty room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39406	39414	39415
+Riddle room	N	Curtain of light	pterm-cyberserv.org-8005-20261229-064505.txt	201016	201027	201030
+Riddle room	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5946	5959	5960
+Riddle room	S	Magnificant cavern	pterm-cyberserv.org-8005-20261229-064505.txt	4473	4484	4488
+Riddle room	W	Echo room	pterm-cyberserv.org-8005-20261229-064505.txt	4377	4388	4391
+Riddle room	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5946	5963	5965
+Riddle room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	16012	16024	16026
+River room	NORTH	Cold river	plato-hunt 5dc6c9a7 play-log	580420	580429	580430
+River room	E	Dining room	pterm-cyberserv.org-8005-20261229-064505.txt	65660	65667	65670
+River room	SOUTH	Cold river	plato-hunt 5dc6c9a7 play-log	580420	580436	580437
+River room	W	Carpet room	pterm-cyberserv.org-8005-20261229-064505.txt	17628	17635	17638
+River room	UP	Cold river	plato-hunt 5dc6c9a7 play-log	580773	580789	580790
+River room	DOWN	Cold river	plato-hunt 5dc6c9a7 play-log	580773	580796	580797
+Round room	NORTH	Deep canyon	pterm-cyberserv.org-8005-20261229-064505.txt	2747	2755	2759
+Round room	E	Deep ravine	pterm-cyberserv.org-8005-20261229-064505.txt	1579	1587	1590
+Round room	S	Deep canyon	pterm-cyberserv.org-8005-20261204-191437.txt	807	815	818
+Round room	W	Deep canyon	pterm-cyberserv.org-8005-20261204-191437.txt	1215	1223	1226
+Round room	U	Chasm	pterm-cyberserv.org-8005-20261202-114017.txt	1822	1830	1834
+Round room	D	Deep canyon	pterm-cyberserv.org-8005-20261202-114017.txt	1800	1808	1811
+Rumbling east/west	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6091	6097	6099
+Rumbling east/west	E	Forked path	pterm-cyberserv.org-8005-20261229-064505.txt	3099	3105	3108
+Rumbling east/west	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6091	6100	6102
+Rumbling east/west	W	Small pit	pterm-cyberserv.org-8005-20261229-064505.txt	45799	45805	45808
+Rumbling east/west	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6163	6169	6171
+Rumbling east/west	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6163	6172	6174
+Secret canyon	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	536230	536238	536239
+Secret canyon	E	West bank fissure	pterm-cyberserv.org-8005-20261229-064505.txt	5671	5677	5680
+Secret canyon	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	536230	536242	536243
+Secret canyon	W	Tall E/W canyon	pterm-cyberserv.org-8005-20261229-064505.txt	5501	5507	5510
+Secret canyon	UP	Blocked	plato-hunt 5dc6c9a7 play-log	536453	536461	536462
+Secret canyon	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39682	39688	39689
+Sedimentary rock	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22105	22113	22115
+Sedimentary rock	E	Different mazes	pterm-cyberserv.org-8005-20261229-064505.txt	47315	47323	47326
+Sedimentary rock	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22105	22116	22118
+Sedimentary rock	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22105	22119	22121
+Sedimentary rock	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22105	22122	22124
+Sedimentary rock	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	22105	22125	22127
+Shed	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5421	5429	5431
+Shed	E	Orchard	pterm-cyberserv.org-8005-20261229-064505.txt	97761	97773	97777
+Shed	S	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5421	5432	5434
+Shed	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5421	5435	5437
+Shed	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5421	5439	5440
+Shed	D	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5421	5441	5443
+Skeleton room	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	580274	580285	580286
+Skeleton room	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	580568	580579	580580
+Skeleton room	S	Flashing room	pterm-cyberserv.org-8005-20261229-064505.txt	159454	159462	159465
+Skeleton room	W	Armory	pterm-cyberserv.org-8005-20261229-064505.txt	17531	17540	17543
+Skeleton room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	580608	580619	580620
+Skeleton room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	108228	108259	108261
+Slippery room	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6041	6051	6053
+Slippery room	E	Lava room	pterm-cyberserv.org-8005-20261229-064505.txt	189811	189821	189824
+Slippery room	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6041	6054	6056
+Slippery room	W	Forked path	pterm-cyberserv.org-8005-20261229-064505.txt	188547	188557	188560
+Slippery room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6041	6057	6059
+Slippery room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	24646	24656	24657
+Small building	N	North forest	pterm-cyberserv.org-8005-20261229-064505.txt	175817	175842	175846
+Small building	E	East forest	pterm-cyberserv.org-8005-20261229-064505.txt	10688	10703	10707
+Small building	S	South forest	pterm-cyberserv.org-8005-20261229-064505.txt	56280	56292	56295
+Small building	W	Outside building	pterm-cyberserv.org-8005-20261229-064505.txt	34133	34144	34147
+Small building	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5571	5582	5584
+Small building	D	Cellar	pterm-cyberserv.org-8005-20261229-064505.txt	9922	9934	9937
+Small chamber	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6208	6230	6232
+Small chamber	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6208	6233	6235
+Small chamber	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6208	6236	6238
+Small chamber	W	Warm walls	pterm-cyberserv.org-8005-20261229-064505.txt	99133	99144	99148
+Small chamber	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6208	6239	6241
+Small chamber	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6208	6242	6244
+Small crawlway	NORTH	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	22881	22888	22889
+Small crawlway	E	West end vast hall	pterm-cyberserv.org-8005-20261229-064505.txt	97292	97299	97302
+Small crawlway	S	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	13988	13995	13997
+Small crawlway	W	Above dome	pterm-cyberserv.org-8005-20261229-064505.txt	5433	5440	5443
+Small crawlway	U	Deep ravine	pterm-cyberserv.org-8005-20261229-064505.txt	12349	12356	12359
+Small crawlway	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	15762	15769	15771
+Small pit	N	25 foot N/S canyon	pterm-cyberserv.org-8005-20261229-064505.txt	62234	62243	62246
+Small pit	E	Rumbling east/west	pterm-cyberserv.org-8005-20261229-064505.txt	34243	34252	34255
+Small pit	S	Underground reservoir	pterm-cyberserv.org-8005-20261229-064505.txt	42304	42313	42317
+Small pit	W	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	42209	42221	42223
+Small pit	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	19773	19788	19790
+Small pit	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	42209	42218	42220
+South forest	N	Small building	pterm-cyberserv.org-8005-20261229-064505.txt	56295	56303	56307
+South forest	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5545	5553	5554
+South forest	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	2334	2342	2344
+South forest	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	2334	2345	2347
+South forest	U	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	19367	19375	19377
+South forest	D	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	19367	19378	19380
+Spiral room	N	Hose room	pterm-cyberserv.org-8005-20261229-054544.txt	3616	3622	3625
+Spiral room	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	616436	616448	616449
+Spiral room	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	616436	616444	616445
+Spiral room	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	616436	616452	616453
+Spiral room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	616436	616456	616457
+Spiral room	D	Fire station	pterm-cyberserv.org-8005-20261229-064505.txt	215397	215403	215406
+Splendid chamber	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	10066	10073	10075
+Splendid chamber	E	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	4796	4803	4804
+Splendid chamber	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	10066	10076	10078
+Splendid chamber	W	Windy room	pterm-cyberserv.org-8005-20261229-064505.txt	48328	48335	48338
+Splendid chamber	U	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	4796	4805	4807
+Splendid chamber	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	39197	39206	39208
+Stalactite room	N	Intersecting corridors	pterm-cyberserv.org-8005-20261229-064505.txt	141904	141913	141916
+Stalactite room	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8398	8407	8409
+Stalactite room	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8398	8410	8412
+Stalactite room	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8398	8413	8415
+Stalactite room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8398	8416	8418
+Stalactite room	D	Sedimentary rock	pterm-cyberserv.org-8005-20261229-064505.txt	104037	104046	104049
+Stone all	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	615905	615913	615914
+Stone all	E	Carpet room	pterm-cyberserv.org-8005-20261229-064505.txt	968	974	977
+Stone all	S	Padded room	pterm-cyberserv.org-8005-20261229-064505.txt	25822	25828	25831
+Stone all	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	616306	616314	616315
+Stone all	UP	Blocked	plato-hunt 5dc6c9a7 play-log	616306	616318	616319
+Stone all	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	616306	616322	616323
+Stream divide	N	Foggy mist	pterm-cyberserv.org-8005-20261229-064505.txt	89465	89473	89476
+Stream divide	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5831	5839	5841
+Stream divide	S	Wide stream	pterm-cyberserv.org-8005-20261229-064505.txt	13467	13475	13478
+Stream divide	W	Narrows	pterm-cyberserv.org-8005-20261229-064505.txt	648	656	659
+Stream divide	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5858	5866	5868
+Stream divide	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5858	5869	5871
+Stream grate	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5898	5905	5907
+Stream grate	E	Narrows	pterm-cyberserv.org-8005-20261229-064505.txt	208248	208255	208258
+Stream grate	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5898	5908	5910
+Stream grate	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5898	5911	5913
+Stream grate	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5898	5914	5916
+Stream grate	D	Dining room	pterm-cyberserv.org-8005-20261229-064505.txt	17487	17494	17497
+Surface room	N	Desert maze	pterm-cyberserv.org-8005-20261229-064505.txt	222638	222648	222652
+Surface room	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	547670	547707	547708
+Surface room	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	547670	547703	547704
+Surface room	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	657365	657377	657378
+Surface room	UP	Blocked	plato-hunt 5dc6c9a7 play-log	547670	547695	547696
+Surface room	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	547670	547699	547700
+Tall E/W canyon	N	Alcove	pterm-cyberserv.org-8005-20261229-064505.txt	31123	31129	31132
+Tall E/W canyon	E	Secret canyon	pterm-cyberserv.org-8005-20261229-064505.txt	147232	147238	147241
+Tall E/W canyon	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	536438	536446	536447
+Tall E/W canyon	W	End of canyon	pterm-cyberserv.org-8005-20261229-064505.txt	15435	15441	15444
+Tall E/W canyon	UP	Blocked	plato-hunt 5dc6c9a7 play-log	536502	536510	536511
+Tall E/W canyon	D	Alcove	pterm-cyberserv.org-8005-20261229-064505.txt	69766	69772	69775
+Temple	N	Round room	pterm-cyberserv.org-8005-20261229-064505.txt	32943	32952	32955
+Temple	E	Dinosaur room	pterm-cyberserv.org-8005-20261229-064505.txt	58793	58802	58805
+Temple	S	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	14423	14435	14437
+Temple	W	Altar	pterm-cyberserv.org-8005-20261229-064505.txt	107660	107669	107673
+Temple	U	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	221909	221918	221920
+Temple	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	14496	14505	14507
+Top of rainbow	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	312343	312352	312353
+Top of rainbow	E	East end rainbow	pterm-cyberserv.org-8005-20261229-064505.txt	158342	158349	158353
+Top of rainbow	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	334854	334863	334864
+Top of rainbow	W	West end rainbow	pterm-cyberserv.org-8005-20261229-064505.txt	105653	105660	105663
+Top of rainbow	UP	Blocked	plato-hunt 5dc6c9a7 play-log	393250	393259	393260
+Top of rainbow	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	71914	71930	71932
+Top steep incline	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8299	8309	8311
+Top steep incline	E	Anteroom	pterm-cyberserv.org-8005-20261229-064505.txt	96996	97007	97011
+Top steep incline	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8299	8314	8316
+Top steep incline	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8299	8317	8319
+Top steep incline	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	8299	8320	8322
+Top steep incline	D	Egyptian tomb	pterm-cyberserv.org-8005-20261229-064505.txt	35273	35281	35284
+Train	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	9462	9481	9483
+Train	E	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	9462	9488	9490
+Train	S	Platform	pterm-cyberserv.org-8005-20261229-064505.txt	216862	216882	216886
+Train	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	9462	9475	9477
+Train	U	Blocked	pterm-cyberserv.org-8005-20261228-211207.txt	9461	9478	9480
+Train	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	322542	322577	322579
+Troll room	N	Deep ravine	pterm-cyberserv.org-8005-20261229-064505.txt	9047	9053	9056
+Troll room	E	Cave below mountain	pterm-cyberserv.org-8005-20261229-064505.txt	12369	12375	12378
+Troll room	S	Chasm	pterm-cyberserv.org-8005-20261229-064505.txt	14866	14872	14875
+Troll room	W	Cellar	pterm-cyberserv.org-8005-20261229-064505.txt	3342	3348	3351
+Troll room	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	5708	5720	5722
+Troll room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	14681	14687	14689
+Two pit room east	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	4598	4610	4612
+Two pit room east	E	Circular chamber (near pits)	pterm-cyberserv.org-8005-20261229-064505.txt	55759	55768	55771
+Two pit room east	S	Echo room	pterm-cyberserv.org-8005-20261229-064505.txt	72642	72651	72654
+Two pit room east	W	Two pit room west	pterm-cyberserv.org-8005-20261229-064505.txt	98800	98814	98818
+Two pit room east	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	4598	4607	4609
+Two pit room east	D	East pit	pterm-cyberserv.org-8005-20261229-064505.txt	18022	18031	18034
+Two pit room west	N	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	741	749	751
+Two pit room west	E	Two pit room east	pterm-cyberserv.org-8005-20261229-064505.txt	68100	68108	68111
+Two pit room west	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	20983	20991	20993
+Two pit room west	W	Circular chamber (near pits)	pterm-cyberserv.org-8005-20261229-064505.txt	103711	103719	103723
+Two pit room west	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	20983	20994	20996
+Two pit room west	D	West pit	pterm-cyberserv.org-8005-20261229-064505.txt	59202	59210	59213
+Under drain	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	616536	616544	616545
+Under drain	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	616536	616552	616553
+Under drain	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	616536	616548	616549
+Under drain	W	Manhole	pterm-cyberserv.org-8005-20261229-064505.txt	138680	138686	138690
+Under drain	U	Library	pterm-cyberserv.org-8005-20261229-064505.txt	207663	207669	207672
+Under drain	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	616601	616613	616614
+Underground reservoir	N	Small pit	pterm-cyberserv.org-8005-20261229-064505.txt	10819	10830	10833
+Underground reservoir	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6120	6131	6133
+Underground reservoir	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6120	6134	6136
+Underground reservoir	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6120	6137	6139
+Underground reservoir	U	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	62201	62223	62225
+Underground reservoir	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	42186	42203	42204
+Waiting room	N	Maintenance room	pterm-cyberserv.org-8005-20261229-064505.txt	113759	113766	113769
+Waiting room	E	Dam	pterm-cyberserv.org-8005-20261229-064505.txt	2044	2051	2054
+Waiting room	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	3970	3977	3979
+Waiting room	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	12771	12781	12783
+Waiting room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	3970	3980	3982
+Waiting room	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	3970	3983	3985
+Warm walls	N	Breath-taking view	pterm-cyberserv.org-8005-20261229-064505.txt	120033	120040	120043
+Warm walls	E	Small chamber	pterm-cyberserv.org-8005-20261229-064505.txt	3119	3126	3129
+Warm walls	S	Forked path	pterm-cyberserv.org-8005-20261229-064505.txt	3146	3153	3156
+Warm walls	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6249	6256	6258
+Warm walls	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	6249	6259	6261
+Warm walls	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	24595	24602	24603
+West bank fissure	NORTH	Blocked	plato-hunt 5dc6c9a7 play-log	536169	536188	536189
+West bank fissure	E	East bank fissure	pterm-cyberserv.org-8005-20261229-064505.txt	5680	5689	5692
+West bank fissure	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	536169	536192	536193
+West bank fissure	W	Secret canyon	pterm-cyberserv.org-8005-20261229-064505.txt	15413	15422	15425
+West bank fissure	UP	Blocked	plato-hunt 5dc6c9a7 play-log	536249	536260	536261
+West bank fissure	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	69424	69440	69442
+West end rainbow	N	Round room	pterm-cyberserv.org-8005-20261229-064505.txt	145293	145301	145305
+West end rainbow	EAST	Blocked	plato-hunt 5dc6c9a7 play-log	330965	330983	330984
+West end rainbow	SOUTH	Blocked	plato-hunt 5dc6c9a7 play-log	330965	330979	330980
+West end rainbow	WEST	Blocked	plato-hunt 5dc6c9a7 play-log	330965	330987	330988
+West end rainbow	U	Top of rainbow	pterm-cyberserv.org-8005-20261229-064505.txt	158382	158410	158413
+West end rainbow	DOWN	Blocked	plato-hunt 5dc6c9a7 play-log	393311	393321	393322
+West end vast hall	N	West long hall	pterm-cyberserv.org-8005-20261229-064505.txt	91725	91738	91742
+West end vast hall	E	East end vast hall	pterm-cyberserv.org-8005-20261229-064505.txt	177027	177037	177041
+West end vast hall	S	East long hall	pterm-cyberserv.org-8005-20261229-064505.txt	48629	48638	48642
+West end vast hall	W	Small crawlway	pterm-cyberserv.org-8005-20261229-064505.txt	48656	48665	48668
+West end vast hall	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	6537	6546	6548
+West end vast hall	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	44124	44145	44147
+West long hall	N	East end vast hall	pterm-cyberserv.org-8005-20261229-064505.txt	91742	91752	91756
+West long hall	E	East long hall	pterm-cyberserv.org-8005-20261229-064505.txt	56527	56534	56537
+West long hall	S	West end vast hall	pterm-cyberserv.org-8005-20261228-211207.txt	13988	13995	13998
+West long hall	W	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	6610	6617	6619
+West long hall	U	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	6610	6621	6622
+West long hall	D	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	6610	6623	6625
+West pit	N	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	20904	20910	20912
+West pit	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	20904	20913	20915
+West pit	S	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	20904	20916	20918
+West pit	W	Blocked	pterm-cyberserv.org-8005-20261204-082739.txt	7229	7238	7239
+West pit	U	Two pit room west	pterm-cyberserv.org-8005-20261229-064505.txt	28519	28528	28532
+West pit	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	33362	33370	33371
+Wide room	N	Mine room	pterm-cyberserv.org-8005-20261229-064505.txt	123350	123356	123360
+Wide room	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5118	5124	5126
+Wide room	S	Blocked	pterm-cyberserv.org-8005-20261202-114017.txt	1453	1459	1461
+Wide room	W	Mine shaft	pterm-cyberserv.org-8005-20261229-064505.txt	58537	58543	58546
+Wide room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5118	5127	5129
+Wide room	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5118	5130	5132
+Wide stream	N	Stream divide	pterm-cyberserv.org-8005-20261229-064505.txt	637	645	648
+Wide stream	E	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5783	5791	5793
+Wide stream	S	Outside building	pterm-cyberserv.org-8005-20261229-064505.txt	38358	38366	38369
+Wide stream	W	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5810	5818	5820
+Wide stream	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5810	5821	5823
+Wide stream	D	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	5810	5824	5826
+Windy room	N	Draft-up	pterm-cyberserv.org-8005-20261229-064505.txt	30634	30641	30644
+Windy room	E	Splendid chamber	pterm-cyberserv.org-8005-20261229-064505.txt	4785	4792	4796
+Windy room	S	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	32330	32337	32339
+Windy room	W	Egyptian tomb	pterm-cyberserv.org-8005-20261229-064505.txt	212861	212868	212871
+Windy room	U	Blocked	pterm-cyberserv.org-8005-20261202-213744.txt	10049	10056	10058
+Windy room	D	Blocked	pterm-cyberserv.org-8005-20261229-064505.txt	30572	30579	30580

@@ -1,0 +1,13 @@
+Approach from	Input at river	Destination	Input line	Room title line
+Dining room	N	Carpet room	223530	223534
+Dining room	E	Dining room	224097	224102
+Dining room	S	Carpet room	223965	223970
+Dining room	W	Carpet room	223619	223624
+Dining room	U	Carpet room	224010	224015
+Dining room	D	Carpet room	224053	224058
+Carpet room	N	Dining room	223595	223600
+Carpet room	E	Dining room	223802	223807
+Carpet room	S	Dining room	223639	223644
+Carpet room	W	Carpet room	223847	223851
+Carpet room	U	Dining room	223682	223687
+Carpet room	D	Dining room	223758	223763

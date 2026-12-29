@@ -1,0 +1,142 @@
+Room	North	East	South	West	Up	Down
+"""L"" shaped room"	Circular chamber (below the dome)	Surface room	Blocked	Blocked	Blocked	Blocked
+25 foot N/S canyon	Outer edge cavern	Blocked	Small pit	Blocked	Blocked	Blocked
+Above dome	Blocked	Small crawlway	Blocked	Blocked	Blocked	Pedestal room
+Alcove	Blocked	Eerie light room	Blocked	Blocked	Tall E/W canyon	Blocked
+Alike maze	Deep canyon	Deep canyon	Deep canyon	Deep canyon	Deep canyon	Deep canyon
+Altar	Blocked	Temple	Blocked	Blocked	Blocked	Blocked
+Animal room	Blocked	Blocked	Clay hall	Brick hall	Blocked	Blocked
+Anteroom	Blocked	Giant room	Blocked	Top steep incline	Blocked	Blocked
+Armory	Blocked	Skeleton room	Blocked	Blocked	Blocked	Blocked
+Aura room	Blocked	Computer room	Blocked	Hissing room	Blocked	Blocked
+Bag room	Platform	Blocked	Blocked	Blocked	Blocked	Blocked
+Bat room	Computer room	Blocked	Blocked	Flashing room	Blocked	Blocked
+Bottom of shaft	Dingy box room	Blocked	Broken timbers	Blocked	Blocked	Blocked
+Breath-taking view	Blocked	Blocked	Warm walls	Blocked	Blocked	Blocked
+Brick hall	Blocked	Animal room	Blocked	Carpet room	Blocked	Blocked
+Brink of pit	Different mazes	Different mazes	Different mazes	Different mazes	Blocked	Splendid chamber
+Broken timbers	Bottom of shaft	Blocked	Blocked	Coal room	Blocked	Blocked
+Carpet room	River room	Brick hall	Glass hall	Stone all	Blocked	Blocked
+Cave below mountain	Dam	East-west passage	Blocked	Troll room	Mountain	Blocked
+Cellar	Blocked	Troll room	North-south passage	Blocked	Small building	Blocked
+Chasm	Troll room	Blocked	Round room	Large steel door	Blocked	Blocked
+Circular chamber (near pits)	Blocked	Two pit room west	Blocked	Two pit room east	Blocked	Blocked
+Circular chamber (below the dome)	Blocked	Blocked	"""L"" shaped room"	Blocked	Pedestal room	Blocked
+Clay hall	Animal room	Blocked	Library	Blocked	Blocked	Blocked
+Coal room	Blocked	Broken timbers	Mine shaft	Blocked	Blocked	Blocked
+Computer room	Blocked	Aura room	Bat room	Blocked	Blocked	Blocked
+Corridor room 0	Blocked	Corridor room 1	Blocked	Corridor room 9	Platform	Blocked
+Corridor room 1	Blocked	Corridor room 2	Blocked	Corridor room 0	Blocked	Blocked
+Corridor room 2	Corridor room 3	Blocked	Elevator	Corridor room 1	Blocked	Blocked
+Corridor room 3	Corridor room 4	Blocked	Corridor room 2	Blocked	Blocked	Blocked
+Corridor room 4	Blocked	Blocked	Corridor room 3	Corridor room 5	Blocked	Blocked
+Corridor room 5	Blocked	Corridor room 4	Blocked	Corridor room 6	Blocked	Blocked
+Corridor room 6	Blocked	Corridor room 5	Blocked	Corridor room 7	Blocked	Blocked
+Corridor room 7	Blocked	Corridor room 6	Corridor room 8	Blocked	Blocked	Blocked
+Corridor room 8	Corridor room 7	Corridor room 9	Blocked	Blocked	Blocked	Blocked
+Corridor room 9	Blocked	Corridor room 0	Blocked	Corridor room 8	Blocked	Blocked
+Curtain of light	North-south passage	Blocked	Riddle room	Blocked	Blocked	Blocked
+Dam	Blocked	Blocked	Cave below mountain	Waiting room	Blocked	Deep ravine
+Dark-room	Blocked	Blocked	Eerie light room	Blocked	Blocked	Blocked
+Debris room	Blocked	Outer edge cavern	Low window	Blocked	Blocked	Blocked
+Deep canyon	Blocked	Round room	Alike maze	East-west passage	Blocked	Blocked
+Deep hole	Blocked	Blocked	Blocked	Blocked	Blocked	Bottom of shaft
+Deep ravine	Blocked	Blocked	Troll room	Round room	Dam	Small crawlway
+Desert	Fork in road	Blocked	Blocked	Blocked	Blocked	Blocked
+Desert maze	Oasis	Desert maze	Oasis	Desert maze	Desert maze	Desert maze
+Different mazes	Brink of pit	Brink of pit	Brink of pit	Brink of pit	Brink of pit	Brink of pit
+Dingy box room	Blocked	Blocked	Bottom of shaft	Blocked	Blocked	Blocked
+Dining room	Blocked	Hissing room	Blocked	River room	Stream grate	Blocked
+Dinosaur room	Ice room	Blocked	Blocked	Temple	Blocked	Blocked
+Draft-up	Blocked	Blocked	Windy room	Blocked	Blocked	Blocked
+East bank fissure	Blocked	Pedestal room	Blocked	West bank fissure	Blocked	Blocked
+East end rainbow	Blocked	Blocked	Moss room	Blocked	Top of rainbow	Blocked
+East end vast hall	East long hall	Blocked	West long hall	West end vast hall	Blocked	Blocked
+East forest	Blocked	Blocked	Blocked	Small building	Blocked	Blocked
+East long hall	West end vast hall	Blocked	East end vast hall	West long hall	Blocked	West end vast hall
+East pit	Blocked	Blocked	Blocked	Blocked	Two pit room east	Blocked
+East-west passage	Blocked	Deep canyon	Blocked	Cave below mountain	Blocked	Chasm
+Echo room	Two pit room east	Riddle room	Two pit room west	Blocked	Blocked	Blocked
+Eerie light room	Dark-room	Blocked	Blocked	Alcove	Blocked	Blocked
+Egyptian tomb	Blocked	Windy room	Granite wall	Blocked	Blocked	Blocked
+Elevator	Blocked	Blocked	Blocked	Blocked	Blocked	Blocked
+End of canyon	Blocked	Tall E/W canyon	Blocked	Blocked	Blocked	Blocked
+Factory	Glass hall	Blocked	Blocked	Blocked	Blocked	Blocked
+Featureless room	Bag room	Bag room	Bag room	Bag room	Blocked	Blocked
+Fire station	Blocked	Blocked	Blocked	Blocked	Blocked	Manhole
+Flashing room	Skeleton room	Bat room	Hissing room	Blocked	Blocked	Blocked
+Foggy mist	Waterfall	Waterfall	Waterfall	Waterfall	Waterfall	Waterfall
+Fork in road	Orchard	Outside building	Desert	Blocked	Blocked	Blocked
+Forked path	Warm walls	Slippery room	Blocked	Rumbling east/west	Blocked	Blocked
+Giant room	Blocked	Blocked	Paper room	Anteroom	Blocked	Blocked
+Glass hall	Carpet room	Blocked	Factory	Blocked	Blocked	Blocked
+Granite wall	Egyptian tomb	Different mazes	Blocked	Blocked	Blocked	Blocked
+Hissing room	Flashing room	Aura room	Blocked	Dining room	Blocked	Blocked
+Hose room	Padded room	Blocked	Spiral room	Blocked	Blocked	Blocked
+Ice room	Blocked	Blocked	Dinosaur room	Moss room	Blocked	Blocked
+Intersecting corridors	Pretty room	Large steel door	Stalactite room	Paper room	Blocked	Blocked
+Large steel door	Blocked	Chasm	Blocked	Intersecting corridors	Blocked	Blocked
+Library	Clay hall	Blocked	Blocked	Blocked	Blocked	Under drain
+Low window	Debris room	Blocked	Blocked	Blocked	Blocked	Blocked
+Magnificant cavern	Riddle room	Blocked	Blocked	Blocked	Blocked	Underground reservoir
+Maintenance room	Blocked	Blocked	Waiting room	Blocked	Blocked	Blocked
+Manhole	Blocked	Under drain	Blocked	Blocked	Fire station	Blocked
+Mine entrance	Mine shaft	Blocked	Round room	Mine room	Blocked	Blocked
+Mine room	Blocked	Mine entrance	Wide room	Blocked	Blocked	Deep hole
+Mine shaft	Coal room	Wide room	Mine entrance	Blocked	Blocked	Blocked
+Moss room	Blocked	Ice room	East end rainbow	Blocked	Blocked	Blocked
+Mountain	Blocked	Blocked	Blocked	Orchard	Blocked	Cave below mountain
+Narrows	Blocked	Stream divide	Blocked	Stream grate	Blocked	Blocked
+North forest	Blocked	Blocked	Outside building	Blocked	Blocked	Blocked
+North-south passage	Cellar	Blocked	Curtain of light	Blocked	Blocked	Blocked
+Oasis	Desert maze	Desert maze	Desert maze	Desert maze	Desert maze	Desert maze
+Orchard	Blocked	Mountain	Fork in road	Shed	Blocked	Blocked
+Out room	Emergency exit refused	Blocked	Pedestal room	Blocked	Blocked	Blocked
+Outer edge cavern	Blocked	Blocked	25 foot N/S canyon	Debris room	Blocked	Blocked
+Outside building	North forest	Small building	South forest	Fork in road	Blocked	Blocked
+Padded room	Stone all	Blocked	Hose room	Blocked	Blocked	Blocked
+Paper room	Giant room	Intersecting corridors	Pretty room	Blocked	Blocked	Blocked
+Pedestal room	Out room	Blocked	Blocked	East bank fissure	Above dome	Circular chamber (below the dome)
+Platform	Blocked	Must go down first	Bag room	Must go down first	Blocked	Train
+Pretty room	Paper room	Blocked	Intersecting corridors	Blocked	Blocked	Blocked
+Riddle room	Curtain of light	Blocked	Magnificant cavern	Echo room	Blocked	Blocked
+River room	Cold river	Dining room	Cold river	Carpet room	Cold river	Cold river
+Round room	Deep canyon	Deep ravine	Deep canyon	Deep canyon	Chasm	Deep canyon
+Rumbling east/west	Blocked	Forked path	Blocked	Small pit	Blocked	Blocked
+Secret canyon	Blocked	West bank fissure	Blocked	Tall E/W canyon	Blocked	Blocked
+Sedimentary rock	Blocked	Different mazes	Blocked	Blocked	Blocked	Blocked
+Shed	Blocked	Orchard	Blocked	Blocked	Blocked	Blocked
+Skeleton room	Blocked	Blocked	Flashing room	Armory	Blocked	Blocked
+Slippery room	Blocked	Lava room	Blocked	Forked path	Blocked	Blocked
+Small building	North forest	East forest	South forest	Outside building	Blocked	Cellar
+Small chamber	Blocked	Blocked	Blocked	Warm walls	Blocked	Blocked
+Small crawlway	Blocked	West end vast hall	Blocked	Above dome	Deep ravine	Blocked
+Small pit	25 foot N/S canyon	Rumbling east/west	Underground reservoir	Blocked	Blocked	Blocked
+South forest	Small building	Blocked	Blocked	Blocked	Blocked	Blocked
+Spiral room	Hose room	Blocked	Blocked	Blocked	Blocked	Fire station
+Splendid chamber	Blocked	Blocked	Blocked	Windy room	Blocked	Blocked
+Stalactite room	Intersecting corridors	Blocked	Blocked	Blocked	Blocked	Sedimentary rock
+Stone all	Blocked	Carpet room	Padded room	Blocked	Blocked	Blocked
+Stream divide	Foggy mist	Blocked	Wide stream	Narrows	Blocked	Blocked
+Stream grate	Blocked	Narrows	Blocked	Blocked	Blocked	Dining room
+Surface room	Desert maze	Blocked	Blocked	Blocked	Blocked	Blocked
+Tall E/W canyon	Alcove	Secret canyon	Blocked	End of canyon	Blocked	Alcove
+Temple	Round room	Dinosaur room	Blocked	Altar	Blocked	Blocked
+Top of rainbow	Blocked	East end rainbow	Blocked	West end rainbow	Blocked	Blocked
+Top steep incline	Blocked	Anteroom	Blocked	Blocked	Blocked	Egyptian tomb
+Train	Blocked	Blocked	Platform	Blocked	Blocked	Blocked
+Troll room	Deep ravine	Cave below mountain	Chasm	Cellar	Blocked	Blocked
+Two pit room east	Blocked	Circular chamber (near pits)	Echo room	Two pit room west	Blocked	East pit
+Two pit room west	Blocked	Two pit room east	Blocked	Circular chamber (near pits)	Blocked	West pit
+Under drain	Blocked	Blocked	Blocked	Manhole	Library	Blocked
+Underground reservoir	Small pit	Blocked	Blocked	Blocked	Blocked	Blocked
+Waiting room	Maintenance room	Dam	Blocked	Blocked	Blocked	Blocked
+Warm walls	Breath-taking view	Small chamber	Forked path	Blocked	Blocked	Blocked
+West bank fissure	Blocked	East bank fissure	Blocked	Secret canyon	Blocked	Blocked
+West end rainbow	Round room	Blocked	Blocked	Blocked	Top of rainbow	Blocked
+West end vast hall	West long hall	East end vast hall	East long hall	Small crawlway	Blocked	Blocked
+West long hall	East end vast hall	East long hall	West end vast hall	Blocked	Blocked	Blocked
+West pit	Blocked	Blocked	Blocked	Blocked	Two pit room west	Blocked
+Wide room	Mine room	Blocked	Blocked	Mine shaft	Blocked	Blocked
+Wide stream	Stream divide	Blocked	Outside building	Blocked	Blocked	Blocked
+Windy room	Draft-up	Splendid chamber	Blocked	Egyptian tomb	Blocked	Blocked
