@@ -71,7 +71,7 @@ Bringing all 21 treasures together changes nothing, neither in the trophy case n
 | [docs/walkthrough.md](docs/walkthrough.md) | Short walkthrough to all 21 treasures, and the open issues in detail |
 | [docs/findings.html](docs/findings.html) | Full write-up: rooms, exits, puzzles, deaths, scoring (download it and open it in a browser) |
 | [docs/plato-adventure.trizbort](docs/plato-adventure.trizbort) | Graphical map for [Trizbort](https://www.trizbort.com/) |
-| [docs/map.md](docs/map.md), [map.json](docs/map.json) | Every exit with how often it led where |
+| [docs/map.md](docs/map.md), [map.json](docs/map.json) | Raw count from the log: where each direction led and how often. It includes a few false hits, mostly the first move of a new game (a lone "east" to the Small building). For the checked exits use the map or the write-up |
 | [docs/room-texts.txt](docs/room-texts.txt) | Room descriptions |
 | [docs/in-game-help.txt](docs/in-game-help.txt) | The game's own help pages, with object and word lists |
 | [docs/vocabulary-check.txt](docs/vocabulary-check.txt) | Which words the parser knows |

@@ -278,7 +278,7 @@
 			<dock index="1" id="23" port="e" />
 		</line>
 		<line id="148" flow="oneWay" midText="follow stream">
-			<dock index="0" id="24" port="w" />
+			<dock index="0" id="24" port="sw" />
 			<dock index="1" id="27" port="e" />
 		</line>
 		<line id="149" flow="twoWay">
@@ -341,8 +341,8 @@
 			<dock index="0" id="15" port="n" />
 			<dock index="1" id="14" port="s" />
 		</line>
-		<line id="164" flow="oneWay" startText="down" midText="falls (relight lamp)">
-			<dock index="0" id="14" port="n" />
+		<line id="164" flow="oneWay" midText="falls (relight lamp)">
+			<dock index="0" id="14" port="ne" />
 			<dock index="1" id="13" port="s" />
 		</line>
 		<line id="165" flow="twoWay">
@@ -501,7 +501,7 @@
 			<dock index="0" id="55" port="s" />
 			<dock index="1" id="60" port="n" />
 		</line>
-		<line id="204" flow="oneWay" midText="random" style="dashed">
+		<line id="204" flow="oneWay" midText="random (1 in 25)" style="dashed">
 			<dock index="0" id="60" port="n" />
 			<dock index="1" id="55" port="s" />
 		</line>
@@ -517,23 +517,23 @@
 			<dock index="0" id="77" port="w" />
 			<dock index="1" id="76" port="e" />
 		</line>
-		<line id="208" flow="oneWay" midText="random" style="dashed">
+		<line id="208" flow="oneWay" midText="random (1 in 3)" style="dashed">
 			<dock index="0" id="44" port="e" />
 			<dock index="1" id="55" port="w" />
 		</line>
-		<line id="209" flow="oneWay" midText="random" style="dashed">
+		<line id="209" flow="oneWay" midText="random (1 in 6)" style="dashed">
 			<dock index="0" id="44" port="se" />
 			<dock index="1" id="59" port="nw" />
 		</line>
-		<line id="210" flow="oneWay" midText="random" style="dashed">
+		<line id="210" flow="oneWay" midText="random (1 in 6)" style="dashed">
 			<dock index="0" id="44" port="e" />
 			<dock index="1" id="69" port="w" />
 		</line>
-		<line id="211" flow="oneWay" midText="random" style="dashed">
+		<line id="211" flow="oneWay" midText="random (1 in 6)" style="dashed">
 			<dock index="0" id="44" port="w" />
 			<dock index="1" id="49" port="e" />
 		</line>
-		<line id="212" flow="oneWay" midText="random" style="dashed">
+		<line id="212" flow="oneWay" midText="random (1 in 6)" style="dashed">
 			<dock index="0" id="44" port="e" />
 			<dock index="1" id="45" port="w" />
 		</line>
@@ -573,7 +573,7 @@
 			<dock index="0" id="40" port="e" />
 			<dock index="1" id="41" port="w" />
 		</line>
-		<line id="222" flow="oneWay">
+		<line id="222" flow="twoWay" endText="up" midText="up again: fatal fall">
 			<dock index="0" id="40" port="w" />
 			<dock index="1" id="39" port="e" />
 		</line>
@@ -634,7 +634,7 @@
 			<dock index="1" id="72" port="n" />
 		</line>
 		<line id="237" flow="oneWay" midText="walk through curtain">
-			<dock index="0" id="65" port="w" />
+			<dock index="0" id="65" port="sw" />
 			<dock index="1" id="87" port="ne" />
 		</line>
 		<line id="238" flow="twoWay">
@@ -685,9 +685,9 @@
 			<dock index="0" id="97" port="s" />
 			<dock index="1" id="102" port="n" />
 		</line>
-		<line id="250" flow="twoWay" midText="down when parked">
-			<dock index="0" id="97" port="n" />
-			<dock index="1" id="98" port="s" />
+		<line id="250" flow="twoWay" startText="down" endText="out" midText="down when the train is in, out (or south) after STOP">
+			<dock index="0" id="97" port="e" />
+			<dock index="1" id="98" port="w" />
 		</line>
 		<line id="251" flow="twoWay">
 			<dock index="0" id="102" port="e" />
@@ -793,11 +793,11 @@
 			<dock index="0" id="88" port="e" />
 			<dock index="1" id="89" port="w" />
 		</line>
-		<line id="277" flow="oneWay" midText="random" style="dashed">
+		<line id="277" flow="oneWay" midText="random (1 in 25)" style="dashed">
 			<dock index="0" id="89" port="e" />
 			<dock index="1" id="90" port="w" />
 		</line>
-		<line id="278" flow="oneWay" style="dashed">
+		<line id="278" flow="oneWay" midText="n, s, e, w" style="dashed">
 			<dock index="0" id="90" port="w" />
 			<dock index="1" id="89" port="e" />
 		</line>
@@ -869,8 +869,8 @@
 			<dock index="0" id="118" port="n" />
 			<dock index="1" id="119" port="s" />
 		</line>
-		<line id="296" flow="oneWay" midText="random" style="dashed">
-			<dock index="0" id="119" port="e" />
+		<line id="296" flow="oneWay" midText="trees west: w (1 in 2), south: n, east: s">
+			<dock index="0" id="119" port="ne" />
 			<dock index="1" id="120" port="w" />
 		</line>
 		<line id="297" flow="oneWay" midText="rest">
