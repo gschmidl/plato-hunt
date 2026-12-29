@@ -1,6 +1,6 @@
 # PLATO Adventure: Walkthrough and Loose Ends
 
-Dec 28, 2026
+Dec 29, 2026
 
 This route puts all 21 treasures in the trophy case for 456 points, but it doesn’t win the game: the way to Hades, the Tomb and VICTORY! is still unknown. It follows the best game played, which took 807 turns to get there. Only wandering, dead ends and three unneeded steps are left out.
 
@@ -106,7 +106,7 @@ Check that you have the bell: without it, the only way out is deadly.
 | north, east, north to the Draft-up | `north-east` | The up-draft carries you out; type it only if the text says the bell rang once from the wind. |
 | east, east, north, west, south, south to the store | `drop statue`, `drop violin`, `drop bell` | The thief can’t get them here; keep the rope. |
 
-If the maze lets you out at the Granite wall instead, take the rope first and the statue on the way north.
+The directions you take in the maze don’t matter: about one move in 25 leads out, always to the Brink of pit. The changing wording of the text marks no places. The violin shows on about one screen in five.
 
 ### 8. Dome
 
