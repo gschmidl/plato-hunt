@@ -57,10 +57,11 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 
 **Impediments:**
 
-- The thief robs, wounds or kills, and about 130 blows have never hurt him. Press LAB, then NEXT, and he is gone (24 times out of 24), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
+- The thief robs, wounds or kills, and about 160 blows have never hurt him, not even as Grand Master. Press LAB, then NEXT, and he is gone (24 times out of 24), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
 - The parser answers unknown words and wrong ideas with the same random refusals. Try everything twice.
 - The lamp lasts about 275 commands, then about 540 more after its only refill.
 - You can carry 25 units, and many exits are random.
+- `put all in case` gives no points. `take all from case` is a slip in the original: in the Small building it puts the first 17 objects of the game into your hands, wherever they are, but costs their 210 points.
 - `detect` crashes the lesson, and `hint` is switched off.
 
 Every object scores in the trophy case, not only the treasures. All 43 of them in the case at once change nothing, and neither do all 21 treasures at the Curtain of light.

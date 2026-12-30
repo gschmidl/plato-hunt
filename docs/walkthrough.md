@@ -1,8 +1,8 @@
 # PLATO Adventure: Walkthrough and Loose Ends
 
-Dec 29, 2026
+Dec 30, 2026
 
-This route puts all 21 treasures in the trophy case for 456 points. The 22 other objects bring that to 821, but nothing wins the game: the way to Hades, the Tomb and VICTORY! is still unknown. An unknown player’s record of 1000 points in 848 turns shows that more is there. The route follows an earlier game, which took 807 turns to bring the treasures home. Only wandering, dead ends and three unneeded steps are left out.
+This route puts all 21 treasures in the trophy case for 456 points. The 22 other objects bring that to 821, but nothing wins the game: the way to Hades, the Tomb and VICTORY! is still unknown. An unknown player’s record of 1000 points in 848 turns shows that more is there. The route follows an earlier game, which took 807 turns to bring the treasures home. With the short way home, a later game brought 41 objects home in 517 turns, for 781 points. Only wandering, dead ends and three unneeded steps are left out.
 
 ## Before you start
 
@@ -175,7 +175,7 @@ These are solved, but the treasures don’t need them.
 
 ## Points in the trophy case
 
-All 43 objects score, not only the treasures, and together they are worth 490 points. Taking an object out takes its points away again.
+All 43 objects score, not only the treasures, and together they are worth 490 points. Taking an object out takes its points away again. Put them in one by one, because “put all in case” gives no points. “Take all from case” is a slip in the original program: even in a new game it puts the first 17 objects of the game’s list into your hands, sword, lamp, keys and rope among them, but it costs their 210 points. The weight limit stops it there, so the other 26 stay out of reach.
 
 | Points each | Objects |
 | --- | --- |
@@ -195,7 +195,7 @@ The rank rises with the score: Novice, Junior from 150 points, Master from 350, 
 | --- | --- |
 | 1 | Each room, on the first visit |
 | 10 each | `xyzzy` in the Debris room, the blue button, turning the bolt, the card in the slot, walking through the curtain, the cable, the elevator button, `why me lord`, the solid rainbow, `echo`, filling the cup with oil, the crystal bridge, watering the plant the second time |
-| 10 each, on the first visit | The climb down from the Deep ravine, the way to the Large steel door, the wing behind it, the climb down the rope at the dome |
+| 10 each, on the first visit | Small crawlway, Two pit room east, Intersecting corridors, Pedestal room |
 | 46 to 55 | Killing the troll; the number seems to be drawn at random |
 | 0 | The riddle, the hinges and the steel door, the red button, the grate, the pedestal, digging, `rest`, `woof`, and taking anything |
 
@@ -259,7 +259,7 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 
 | Impediment | Effect | Way around it |
 | --- | --- | --- |
-| Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (17%) or kills (16%) | LAB, then NEXT, or leave at once; about 130 blows have never hurt him. After a robbery, look through the nearby rooms: now and then he drops a stolen piece |
+| Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (17%) or kills (16%) | LAB, then NEXT, or leave at once; about 160 blows have never hurt him, not even as Grand Master. After a robbery, look through the nearby rooms: now and then he drops a stolen piece |
 | Darkness | A grue can kill on any move without light | Keep the lamp lit: about 275 commands, then about 540 after the refill |
 | Weight limit | 25 units, too little for all the treasures at once | Several short trips home through the Cellar |
 | Troll | Blocks every exit of his room | Sword |
