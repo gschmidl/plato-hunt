@@ -2,7 +2,7 @@
 
 Dec 30, 2026
 
-This route puts all 21 treasures in the trophy case for 456 points. The 22 other objects, a visit to every known room and a trip through the whirlpool bring that to as much as 867, but nothing wins the game: the way to Hades, the Tomb and VICTORY! is still unknown. The record, 1000 points in 848 turns, is Loxnine’s: it comes from filling the tin cup with oil fifteen times, at ten points a time, and it opened nothing either. The route follows an earlier game, which took 807 turns to bring the treasures home. With the short way home, a later game brought 41 objects home in 517 turns, for 781 points, and another all 43 in 562 turns, for 848. Only wandering, dead ends and three unneeded steps are left out.
+This route puts all 21 treasures in the trophy case for 456 points. The 22 other objects, a visit to every known room and a trip through the whirlpool bring that to as much as 867, but nothing wins the game: the way to Hades, the Tomb and VICTORY! is still unknown. Points alone don’t either. Loxnine reached 1000 in 848 turns by filling the tin cup with oil fifteen times, at ten points a time, and a later game with all 43 objects, all 142 rooms and 82 cups of oil ended up with 1654. The route follows an earlier game, which took 807 turns to bring the treasures home. With the short way home, a later game brought 41 objects home in 517 turns, for 781 points, and another all 43 in 562 turns, for 848. Only wandering, dead ends and three unneeded steps are left out.
 
 ## Before you start
 
@@ -200,7 +200,7 @@ The rank rises with the score: Novice, Junior from 150 points, Master from 350, 
 | 46 to 55 | Killing the troll; the number seems to be drawn at random |
 | 0 | The riddle, the hinges and the steel door, the red button, the grate, the pedestal, digging, `rest`, `woof`, and taking anything |
 
-Everything known adds up to about 875 points, and one game can have 858 to 867 of them. Only more cups of oil bring more.
+Everything known adds up to about 875 points, and one game can have 858 to 867 of them. Only more cups of oil bring more. If you want the top of the list of records: in the West pit, turn the lamp off and type `fill cup with oil` as often as you like. Turning the lamp off doesn’t draw the page again, so no grue comes, and the lamp isn’t used up. 81 fillings brought 810 points in six minutes.
 
 ## Items with no known use
 

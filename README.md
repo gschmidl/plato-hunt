@@ -34,7 +34,7 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 
 **Rooms never reached:** Entrance to hades, Hades, Tomb, Tomb sub-chamber, VICTORY! (The Lava room is only known as a death.)
 
-**Points:** none are missing any more. The record of 1000 points in 848 turns is [Loxnine's](docs/loxnine/README.md) and holds fifteen cups of oil: the game pays 10 points every time the tin cup is filled in the West pit, even when it is full. Without refills one game can have 858 to 867 points. From 900 points on you are a Dungeon Master, but that opened nothing either.
+**Points:** none are missing any more, and they are not the key. Without refills one game can have 858 to 867 points. The game also pays 10 points every time the tin cup is filled in the West pit, even when it is full: [Loxnine](docs/loxnine/README.md) reached 1000 points in 848 turns with fifteen cups, and a later game 1654 with 82 cups, all 43 objects and all 142 rooms. From 900 points on you are a Dungeon Master, but that opened nothing, and "Last Dungeon Master was:" on the title page is still empty.
 
 **Items with no known use:** burned-out lantern, bible, candle, matches. (The clay brick has one: while it is in the trophy case, `up` leads from the Cellar back to the house. The grail has one, too: with it in hand, `up` leads from the Cave below mountain to the Mountain.) Bell, bible, candle and matches are what Zork's ritual at the gate of Hades needs, but no place for it has been found.
 
@@ -57,7 +57,7 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 
 **Impediments:**
 
-- The thief robs, wounds or kills, and about 180 blows have never hurt him, not even as Grand Master or with an oiled sword. The troll dies at the first blow (323 times out of 323), even from afar (`kill troll with knife` outside the house or inside it, 19 times out of 19); the thief doesn't (30 tries). Press LAB, then NEXT, and he is gone (209 times out of 221; if not, do it again), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
+- The thief robs, wounds or kills, and about 180 blows have never hurt him, not even as Grand Master or with an oiled sword. The troll dies at the first blow (325 times out of 325), even from afar (`kill troll with knife` outside the house or inside it, 19 times out of 19); the thief doesn't (30 tries). Press LAB, then NEXT, and he is gone (209 times out of 221; if not, do it again), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
 - The parser answers unknown words and wrong ideas with the same random refusals. Try everything twice.
 - The lamp lasts 300 turns, then 500 more after its only refill. It warns you during the last 20. Filling it early wastes gas.
 - You can carry 25 units, and many exits are random.
@@ -83,7 +83,7 @@ Every object scores in the trophy case, not only the treasures. All 43 of them i
 | [docs/best-game-commands.txt](docs/best-game-commands.txt) | Every command of the 457-point game |
 | [docs/play-log-condensed.md](docs/play-log-condensed.md) | Every command tried and its reply, by room |
 | [docs/loxnine](docs/loxnine/README.md) | Loxnine's 156 games of December 2026: an interactive map, field notes, tested directions and the logs, the 1000-point game among them |
-| [docs/play-log.zip](docs/play-log.zip) | The complete log, 112,000 commands. "L" numbers elsewhere are its line numbers. |
+| [docs/play-log.zip](docs/play-log.zip) | The complete log, 117,500 commands. "L" numbers elsewhere are its line numbers. |
 | [pterm-6.0.4-win64.zip](pterm-6.0.4-win64.zip) | Modified Pterm for 64-bit Windows 10 and 11 |
 | [pterm-6.0.4-win7-32.zip](pterm-6.0.4-win7-32.zip) | The same for 32-bit Windows 7 and later |
 | [pterm](pterm) | The 64-bit Pterm again, unzipped |
