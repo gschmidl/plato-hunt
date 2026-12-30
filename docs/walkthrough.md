@@ -155,7 +155,7 @@ Desert hints: trees to the west, go west or east (either works about every secon
 | --- | --- | --- |
 | With lamp and bottle, in the Small building | `move rug`, `open trap door` | Needed if you haven’t come this way before. |
 | down, south, south, south, west, north, down to the East pit | `take grail` | Treasure. |
-| Same place | `water plant`, `water plant` | It grows until you can climb out; the rope doesn’t help here. |
+| Same place | `water plant`, `water plant` | It grows until you can climb out; the rope doesn’t help here. Don’t water it a third time, although it asks for more: it shrivels, and you are stuck. |
 | up, south, east, north to the store | `take crown`, `take ruby`, `take mirror`, `take violin` | The last treasures in the store. |
 | north, north, up to the Small building (without the brick: over the dome and through the desert again) | `put grail in case`, and so on | All 21 treasures are home, and nothing more happens. |
 
@@ -218,7 +218,7 @@ These do something, but nothing depends on it:
 - **Pocket knife:** it kills the troll, but the sword does so more safely.
 - **Wrench:** the bolt also turns without it.
 - **Faint map:** it shows the way out of the maze, which wandering finds too.
-- **All 21 treasures:** they only score, and only in the trophy case. All 21 together at the Curtain of light do nothing either, and nor do all 43 objects in the case. With 38 to 41 of them in the case, 135 of the 142 known rooms had no new text; the other seven were not revisited. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
+- **All 21 treasures:** they only score, and only in the trophy case. All 21 together at the Curtain of light do nothing either, and nor do all 43 objects in the case. All 142 known rooms were visited with 38 to 43 of them in the case, and it changed nothing in any of them. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
 
 Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades needs, so they may belong to the part nobody has found.
 
@@ -271,7 +271,7 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 | Freezing river | Damages your legs | Carry the boots |
 | Pendulum in the Hissing room | Kills after about ten seconds | Walk straight through |
 | Desert heat | Kills at step 50 | Follow the tree hints |
-| Deadly spots | Lava (Slippery room, east), whirlpool (Magnificant cavern, down), cold (Ice room), jumping off any edge, a rainbow sprayed long ago | Avoid them |
+| Deadly spots | Lava (Slippery room, east), whirlpool (Magnificant cavern, down), cold (Ice room), jumping off any edge, a rainbow sprayed long ago, the East pit once the plant has been watered four times | Avoid them |
 | Random exits | Round room, both mazes, desert, “xyzzy” | Keep trying |
 | Parser | Its refusals are random, so a wrong word and a wrong place look the same | Try twice before giving up on a phrase |
 | Faults | `detect` crashes the lesson, and `hint` is switched off | None |

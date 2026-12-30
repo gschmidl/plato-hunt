@@ -204,6 +204,7 @@ You are at the east end of a very long hall. There are exits going down, north a
   EXITS D>West end vast hall N>West end vast hall S>East end vast hall W>West long hall
 # East pit
 You are at the bottom of the eastern pit. There is a tiny little plant in the pit, murmuring "water, water, ..." There is an extremely valuable grail here. (L80009)
+  + There is a gigantic beanstalk stretching all the way up to the edge of the pit bellowing "Water, water ..." | There is a shriveled up plant here in the pit. | There is a large angry looking plant here which promptly throws you out of the pit.
   + Done. | W
   EXITS U>Two pit room east
 # East-west passage
