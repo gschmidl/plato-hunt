@@ -2,7 +2,7 @@
 
 Dec 30, 2026
 
-This route puts all 21 treasures in the trophy case for 456 points. The 22 other objects bring that to 821, but nothing wins the game: the way to Hades, the Tomb and VICTORY! is still unknown. An unknown player’s record of 1000 points in 848 turns shows that more is there. The route follows an earlier game, which took 807 turns to bring the treasures home. With the short way home, a later game brought 41 objects home in 517 turns, for 781 points. Only wandering, dead ends and three unneeded steps are left out.
+This route puts all 21 treasures in the trophy case for 456 points. The 22 other objects and a visit to every known room bring that to 849, but nothing wins the game: the way to Hades, the Tomb and VICTORY! is still unknown. An unknown player’s record of 1000 points in 848 turns shows that more is there. The route follows an earlier game, which took 807 turns to bring the treasures home. With the short way home, a later game brought 41 objects home in 517 turns, for 781 points, and another all 43 in 562 turns, for 848. Only wandering, dead ends and three unneeded steps are left out.
 
 ## Before you start
 
