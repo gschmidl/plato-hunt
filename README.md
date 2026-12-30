@@ -36,7 +36,7 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 
 **Points missing:** everything known adds up to about 855 points. The best score on record is exactly 1000 (in 848 turns), by an unknown player; ours is 825.
 
-**Items with no known use:** burned-out lantern, bible, candle, matches. (The clay brick has one: while it is in the trophy case, `up` leads from the Cellar back to the house.) Bell, bible, candle and matches are what Zork's ritual at the gate of Hades needs, but no place for it has been found.
+**Items with no known use:** burned-out lantern, bible, candle, matches. (The clay brick has one: while it is in the trophy case, `up` leads from the Cellar back to the house. The grail has one, too: with it in hand, `up` leads from the Cave below mountain to the Mountain.) Bell, bible, candle and matches are what Zork's ritual at the gate of Hades needs, but no place for it has been found.
 
 **Unsolved:**
 
@@ -57,7 +57,7 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 
 **Impediments:**
 
-- The thief robs, wounds or kills, and about 170 blows have never hurt him, not even as Grand Master. Press LAB, then NEXT, and he is gone (24 times out of 24), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
+- The thief robs, wounds or kills, and about 170 blows have never hurt him, not even as Grand Master. The troll dies even from afar (`kill troll with knife` outside the house or inside it, four times out of four); the thief doesn't (30 tries). Press LAB, then NEXT, and he is gone (24 times out of 24), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
 - The parser answers unknown words and wrong ideas with the same random refusals. Try everything twice.
 - The lamp lasts about 275 commands, then about 540 more after its only refill.
 - You can carry 25 units, and many exits are random.

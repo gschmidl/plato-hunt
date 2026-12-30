@@ -62,8 +62,8 @@ You are in a room with carpeting on all of the walls. There are exits in all fou
   EXITS E>Brick hall N>River room S>Glass hall W>Stone all
 # Cave below mountain
 You are in a cave strewn with the bones of many previous unlucky visitors. The path forks off to the north and east. And there is a low passage heading west with scratches near the opening. (L9621)
-  + The door to the cave slams shut behind you as you enter. | There is light coming from an opening ave you.
-  EXITS E>East-west passage N>Dam out>Cave below mountain W>Troll room
+  + The door to the cave slams shut behind you as you enter. | There is light coming from an opening ave you. (only with the grail in hand; then up leads to the Mountain)
+  EXITS E>East-west passage N>Dam out>Cave below mountain U>Mountain (grail in hand) W>Troll room
 # Cellar
 You are in the wine cellar below the house. There is a open trap door in the ceiling, but it is too far up to reach. There is an opening in the east wall, and a path leads to the south. There is a burned out lantern here. (L511)
   + You are in what looks like a wine cellar below some building. | There is a closed trap door in the ceiling, and it looks as though it locks from above. | There are exits south and east. | Your lamp is quite dim. | Your lamp is almost out! | Your candle is out! | Your candle is growing shorter. | Your candle is quite short.

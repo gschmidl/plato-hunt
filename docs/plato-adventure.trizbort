@@ -313,7 +313,7 @@
 			<dock index="0" id="17" port="e" />
 			<dock index="1" id="18" port="w" />
 		</line>
-		<line id="157" flow="oneWay" startText="down" midText="door slams">
+		<line id="157" flow="twoWay" startText="down" endText="up" midText="door slams; up again with the grail">
 			<dock index="0" id="18" port="se" />
 			<dock index="1" id="53" port="nw" />
 		</line>

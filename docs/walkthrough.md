@@ -10,6 +10,7 @@ This route puts all 21 treasures in the trophy case for 456 points. The 22 other
 
 - **The store** is the Curtain of light. The thief steals what you carry, but he never enters this lit room. “Store it” below means: walk back there and drop it. It is only a halfway stop; objects score in the trophy case alone.
 - **Way back to the store:** reach the Troll room (north from the Chasm, south from the Deep ravine, west from the Cave below mountain), then go west, south, south.
+- **Troll:** `kill troll with knife` kills him from afar, before you have met him. It worked four times out of four, outside the house and inside it, for the usual 46 to 55 points. Do it right at the start.
 - **Thief:** if he is in the room, press LAB, then NEXT. The room is drawn again without him; it worked 24 times out of 24. Leaving works too, but anything else you type gives him a turn.
 - **Round room:** every exit is random: one try in three leads to the Deep canyon, one in six to each of the other four rooms. If you land in the wrong place, step back in and try again: east from the Deep canyon, west from the Deep ravine, south from the Chasm or the Mine entrance, north from the Temple.
 - **Lamp:** type `fill lamp` when it gets dim. The gas can is good for one refill.
@@ -22,7 +23,7 @@ This route puts all 21 treasures in the trophy case for 456 points. The 22 other
 | Go | Type | Why |
 | --- | --- | --- |
 | east to the Small building | `take lamp` | It is the only steady light underground. |
-| east to the East forest | `take sword` | It kills the troll. |
+| east to the East forest | `take sword` | Only needed if the troll is still alive. It scores 20 points in the trophy case. |
 | west, west, follow stream, north, north to the Foggy mist | `turn on lamp` | The current is about to carry you into the dark. |
 | north, over the waterfall, NEXT | `turn on lamp` | The water puts the lamp out, and a grue can strike in the dark. |
 | north, east, east, north, north to the Breath-taking view | `take crown` | Treasure. |
@@ -37,7 +38,7 @@ This route puts all 21 treasures in the trophy case for 456 points. The 22 other
 | --- | --- | --- |
 | Only if you landed in the Small building | `put crown in case`, `put ruby in case`, `put mirror in case` | Three treasures are home already. |
 | Same place | `move rug`, `open trap door` | The rug hides the way down to the Cellar. |
-| down, east (or north from the Chasm) to the Troll room | `kill troll with sword` | He lets nobody leave, so repeat it until he is dead. |
+| down, east (or north from the Chasm) to the Troll room | `kill troll with sword` | Only if he is still alive. He lets nobody leave, so repeat it until he is dead. |
 | north, up, west, north to the Maintenance room | `take gas can` | It refills the lamp once. |
 | Same place | `push red button` | It has to come before blue; it also floods the room, so leave within six turns. |
 | Same place | `push blue button` | It frees the bolt on the dam, and the green bubble there starts to glow. |
@@ -157,7 +158,7 @@ Desert hints: trees to the west, go west or east (either works about every secon
 | down, south, south, south, west, north, down to the East pit | `take grail` | Treasure. |
 | Same place | `water plant`, `water plant` | It grows until you can climb out; the rope doesn’t help here. Don’t water it a third time, although it asks for more: it shrivels, and you are stuck. If it happens, water it once more, and it throws you out at the price of half your health. |
 | up, south, east, north to the store | `take crown`, `take ruby`, `take mirror`, `take violin` | The last treasures in the store. |
-| north, north, up to the Small building (without the brick: over the dome and through the desert again) | `put grail in case`, and so on | All 21 treasures are home, and nothing more happens. |
+| north, north, up to the Small building (without the brick, but with the grail in hand: north, north, east, east, up, west, south, east, east) | `put grail in case`, and so on | All 21 treasures are home, and nothing more happens. |
 
 ### Side puzzles
 
@@ -215,7 +216,7 @@ These do something, but nothing depends on it:
 - **Rusty rod:** its bridge only leads to the bible and the matches.
 - **Computer card:** it only gets the hint about the boots.
 - **Text book:** it only explains the atomizer’s label.
-- **Pocket knife:** it kills the troll, but the sword does so more safely.
+- **Pocket knife:** it kills the troll, even from afar.
 - **Wrench:** the bolt also turns without it.
 - **Faint map:** it shows the way out of the maze, which wandering finds too.
 - **All 21 treasures:** they only score, and only in the trophy case. All 21 together at the Curtain of light do nothing either, and nor do all 43 objects in the case. All 142 known rooms were visited with 38 to 43 of them in the case, and it changed nothing in any of them. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
@@ -262,7 +263,7 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 | Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (17%) or kills (16%) | LAB, then NEXT, or leave at once; about 170 blows have never hurt him, not even as Grand Master. After a robbery, look through the nearby rooms: now and then he drops a stolen piece |
 | Darkness | Without light a grue can kill on any move, and even after a look at the damage or inventory page | Keep the lamp lit: about 275 commands, then about 540 after the refill |
 | Weight limit | 25 units, too little for all the treasures at once | Several short trips home through the Cellar |
-| Troll | Blocks every exit of his room | Sword |
+| Troll | Blocks every exit of his room | `kill troll with knife` from afar, or the sword on the spot |
 | Dam buttons | Each works once; blue before red locks the dam and the dome for the whole game | Red first, then blue |
 | Flood in the Maintenance room | Drowns you about six turns after the red button | Leave quickly |
 | Waterfall | Can kill at random and puts out the lamp | Relight at once |
