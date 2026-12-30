@@ -64,7 +64,7 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 - `put all in case` gives no points. `take all from case` is a slip in the original: in the Small building it puts the first 17 objects of the game into your hands, wherever they are, but costs their 210 points.
 - `down` in the Magnificant cavern is a deadly whirlpool the first time, unless the crystal trident is in your hand. With it you land in the Underground reservoir with your lamp out, 10 points richer.
 - `go west` written out skips checks that `west` makes: it crosses the freezing river without boots and the tight squeeze with a full load. Doors and the troll still stop you.
-- `kiss` works like `kill`. Not recommended.
+- `kiss` works like `kill`, so `kiss me` is the end of you. Not recommended.
 - `detect` crashes the lesson, and `hint` is switched off.
 
 Every object scores in the trophy case, not only the treasures. All 43 of them in the case at once change nothing (all 142 known rooms were visited with 38 to 43 of them in the case, and it made no difference in any), and neither do all 21 treasures at the Curtain of light. Carrying them by hand doesn't help either: 98% of all pairs of object and room have been seen, and only the grail (cave), the bell (Draft-up), the boots (river), the crystal trident (whirlpool) and the size of the load (tight squeeze) make a difference. Ten small changes (altar prayer, drain, manhole, curse sign, overwatered plant and others) were followed by a full tour as well, and no page was different.
