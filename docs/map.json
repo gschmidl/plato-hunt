@@ -40,10 +40,10 @@
   ],
   "exits": {
    "down": {
-    "Pedestal room": 187
+    "Pedestal room": 188
    },
    "east": {
-    "Small crawlway": 130
+    "Small crawlway": 131
    },
    "jump": {
     "*DEATH: fall*": 1
@@ -403,7 +403,7 @@
     "*DEATH*": 1
    },
    "east": {
-    "Troll room": 947
+    "Troll room": 948
    },
    "kill me": {
     "*DEATH*": 1
@@ -484,7 +484,7 @@
     "\"L\" shaped room": 124
    },
    "up": {
-    "Pedestal room": 6
+    "Pedestal room": 7
    }
   }
  },
@@ -783,7 +783,7 @@
   ],
   "exits": {
    "down": {
-    "Deep ravine": 243
+    "Deep ravine": 244
    },
    "jump": {
     "*DEATH: fall*": 1
@@ -792,7 +792,7 @@
     "Cave below mountain": 23
    },
    "west": {
-    "Waiting room": 280
+    "Waiting room": 283
    }
   }
  },
@@ -895,7 +895,7 @@
     "Troll room": 1
    },
    "down": {
-    "Small crawlway": 237
+    "Small crawlway": 238
    },
    "kill thief with knife": {
     "*DEATH: thief*": 1
@@ -910,7 +910,7 @@
     "Troll room": 544
    },
    "up": {
-    "Dam": 243,
+    "Dam": 245,
     "Deep ravine": 1
    },
    "west": {
@@ -1726,7 +1726,7 @@
     "*DEATH: drowned*": 1
    },
    "south": {
-    "Waiting room": 276
+    "Waiting room": 278
    }
   }
  },
@@ -1977,7 +1977,7 @@
   ],
   "exits": {
    "south": {
-    "Pedestal room": 33
+    "Pedestal room": 34
    }
   }
  },
@@ -2084,13 +2084,13 @@
   ],
   "exits": {
    "down": {
-    "Circular chamber (below the dome)": 112
+    "Circular chamber (below the dome)": 113
    },
    "north": {
-    "Out room": 35
+    "Out room": 36
    },
    "up": {
-    "Above dome": 70
+    "Above dome": 71
    },
    "west": {
     "East bank fissure": 87
@@ -2372,7 +2372,7 @@
     "South forest": 1
    },
    "down": {
-    "Cellar": 328,
+    "Cellar": 329,
     "North forest": 1,
     "South forest": 1
    },
@@ -2474,10 +2474,10 @@
     "West end vast hall": 160
    },
    "up": {
-    "Deep ravine": 116
+    "Deep ravine": 117
    },
    "west": {
-    "Above dome": 254
+    "Above dome": 255
    }
   }
  },
@@ -2800,7 +2800,7 @@
     "Deep ravine": 1
    },
    "north": {
-    "Deep ravine": 703
+    "Deep ravine": 704
    },
    "south": {
     "Chasm": 317,
@@ -2909,10 +2909,10 @@
   ],
   "exits": {
    "east": {
-    "Dam": 277
+    "Dam": 279
    },
    "north": {
-    "Maintenance room": 278
+    "Maintenance room": 280
    }
   }
  },

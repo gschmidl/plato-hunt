@@ -10,7 +10,7 @@ This route puts all 21 treasures in the trophy case for 456 points. The 22 other
 
 - **The store** is the Curtain of light. The thief steals what you carry, but he never enters this lit room. “Store it” below means: walk back there and drop it. It is only a halfway stop; objects score in the trophy case alone.
 - **Way back to the store:** reach the Troll room (north from the Chasm, south from the Deep ravine, west from the Cave below mountain), then go west, south, south.
-- **Troll:** `kill troll with knife` kills him from afar, before you have met him. It worked 15 times out of 15, outside the house and inside it, for the usual 46 to 55 points. Do it right at the start.
+- **Troll:** `kill troll with knife` kills him from afar, before you have met him. It worked 16 times out of 16, outside the house and inside it, for the usual 46 to 55 points. Do it right at the start.
 - **Thief:** if he is in the room, press LAB, then NEXT. The room is drawn again, nearly always without him: it worked 209 times out of 221. If he is still there, do it again. Leaving works too, but anything else you type gives him a turn.
 - **Round room:** every exit is random: one try in three leads to the Deep canyon, one in six to each of the other four rooms. If you land in the wrong place, step back in and try again: east from the Deep canyon, west from the Deep ravine, south from the Chasm or the Mine entrance, north from the Temple.
 - **Lamp:** it burns for 300 turns. From turn 280 on, the page warns you that it is getting dim; type `fill lamp` then. The gas can is good for one refill, which lasts 500 turns however much was left, so don’t fill it early.
@@ -229,7 +229,7 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 
 | What | Where | What happens |
 | --- | --- | --- |
-| Emergency exit | Out room | “This isn’t an emergency!” every time. |
+| Emergency exit | Out room | “This isn’t an emergency!” every time, even with the Maintenance room completely flooded. |
 | Immense slab | Circular chamber by the two pits | “The slab is far to heavy to be moved.” |
 | Ghost | Train | He says “Welcome aboard” and vanishes; exorcising him is always refused. |
 | Jeweled coffin | Egyptian tomb | It can’t be moved or opened. |
