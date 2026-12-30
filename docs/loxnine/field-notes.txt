@@ -1,0 +1,782 @@
+PLATO ADVENTURE
+Exploration notes from 2 to 11 December 2026
+=============================================
+
+These notes follow the search through run 83. They record dead ends,
+failed commands and working routes as we found them. For the later
+tests, including the Cellar shortcut, see all-items.txt.
+
+Confirmed puzzle routes
+
+Board the subway with D when the train door opens.
+
+Service elevator: CONNECT CABLE in corridor 7, PUSH BUTTON in corridor 2, S,
+WHY ME LORD, OUT.
+
+Steel door: take the tin cup from the train, FILL CUP WITH OIL at West Pit,
+OIL HINGES, OPEN DOOR.
+
+Rope: from Intersecting Corridors go N,N,N,W,W,D,S to Granite Wall. The drop
+is one-way.
+
+Stream Grate: FOLLOW STREAM from Outside Building, then N,W,W. UNLOCK GRATE
+asks for skeleton keys.
+
+Waterfall: FOLLOW STREAM from Outside Building, then N,N,S. Relight the gas
+lamp after surviving.
+
+Reservoir N,N,N,W reaches Debris Room. READ NOTE gives XYZZY. It has
+transferred to both Chasm and Small Building in live runs.
+
+Slippery Room: east led into fatal lava. The waterfall also proved fatal in
+one repeated attempt.
+
+Run 17 recovered the skeleton keys again after taking the sword from East
+Forest.
+
+The tested cup commands at Magnificant Cavern did not collect water. PRESS
+NEXT remains the verified exit from Dingy Box Room.
+
+Run 18 confirmed S from Wide Stream returns outside the building, and E from
+Warm Walls leads to a chamber with a brass bell.
+
+The Dingy Box Room stayed visible with the gas lamp switched off. Carrying
+only the torch and rope left Draft-up dark.
+
+At Above Dome, TIE ROPE TO RAILING is recognized. A route back from the rope
+area is unresolved.
+
+Run 19 scored 208 in 221 turns. E and EAST at Slippery Room caused fatal lava
+falls with light inventory. D was blocked.
+
+Run 23 used lower-case xyzzy to return to the Small Building and PUT MIRROR
+IN TROPHY CASE. SHIFT-LAB listed the hand mirror.
+
+Run 27 returned with the crown and ruby. SHIFT-LAB verified both in the
+trophy case, and SCORE showed 38 points before deeper exploration.
+
+The thief later killed run 27 at the West Pit. The next attempt reached the
+keys, but the thief killed it during the pickup.
+
+Run 29 verified that the grate commands at Granite Wall failed with the
+skeleton keys in inventory.
+
+The faint map gives instructions in Different Mazes. LOOK AT MAP gave west
+and then up before the thief stole it.
+
+Run 30 picked up the map, used READ MAP each step, and reached the Brink of
+Pit. It later died after entering the dark updraft.
+
+JUMP above the dome was fatal. The live crystal sphere label reads
+Westinghouse Sealed Beam Headlight.
+
+The cup rejected water from the flooded maintenance room. FOLLOW STREAM into
+Magnificant Cavern whirlpool also killed lamp-only runs.
+
+All six directions from East Pit were blocked without a grown plant. The Ice
+and Moss compass checks opened no alternate route.
+
+The service elevator stayed in the same room for compass directions and OUT
+returned to the Curtain of Light.
+
+At the altar, PRAY stopped the chanting and READ ANCIENT BOOK worked. LIGHT
+CANDLE asked for matches.
+
+Eating the orchard fruit did not prevent the lava fall at Slippery Room.
+
+Run 48 put a brick and a burned-out lantern in separate Alike Maze rooms.
+Both appeared together after movement.
+
+The player emerged with the skeleton keys at Deep Canyon. No route from the
+maze to the underside of the grate was found.
+
+Run 48 tried the rusty rod and the four diagonal directions at East End
+Rainbow. Each left the crossing closed.
+
+D from Magnificant Cavern killed the player. D from Low Window returned You
+can't go that way.
+
+Run 50 took the faint map and rope again at Granite Wall. SAY GRATE IN WALL
+did not open a passage.
+
+At Draft-up, DATA confirmed just the gas lamp and coil of rope in inventory.
+With the room still lit, NE killed the player. Run 50 scored 188 in 96 turns.
+
+Run 51 found no new diagonal exit in the Desert, Orchard or Stream Grate. The
+tested wrench commands did not open the grate.
+
+In Dingy Box Room, WHY ME LORD did not activate the elevator. LOOK AT FAN and
+LOOK AT CAN gave the same reply when carrying the can. TURN ON FAN was parsed
+as turning on the gas can. The fumes still prevented entry.
+
+Run 52 tested the Small Pit crack with the lit lamp on the ground and no
+items carried. ENTER CRACK, SQUEEZE THROUGH CRACK, W and D did not open a
+passage. The lamp could be recovered.
+
+Run 52 brought the crown, ruby and hand mirror back together via XYZZY.
+SHIFT-LAB verified all three in the trophy case. SCORE showed 45 points in 39
+turns. At that checkpoint the run was alive in the Small Building.
+
+Run 52 continued after the trophy deposit. Pressing blue, yellow, brown and
+red left the dam bolt stuck. Repeat pushes did nothing and the tested reset
+commands failed. The earlier red, brown, yellow, blue route worked.
+
+ATTACK TROLL WITH WRENCH killed the troll in Run 52. The trial of the train
+controls returned to the same platform.
+
+The thief took carried valuables while we investigated the Anteroom. The jade
+figurine was no longer in inventory afterwards.
+
+Run 52 reopened the steel door with the cup of oil, then took the faint map
+and rope at Granite Wall. The score at Granite Wall was 234 in 170 turns.
+
+The Different Mazes gave repeated west directions. The Stradivarius was found
+and taken. Exit to Brink of Pit was verified using compass moves selected
+from prior observations of the different maze descriptions.
+
+The rope fell to the floor when thrown over the orange column. It was
+retrieved on the next visit to Brink of Pit. The diagonal commands and PLOVER
+opened no additional route there.
+
+At the preceding checkpoint, Run 52 was alive at Brink of Pit with the map,
+rope, Stradivarius and statue. The trophy case still contains the hand
+mirror, ruby and crown. Score 239 in 281 turns, Junior Adventurer. The
+maximum score remains unverified.
+
+Run 52 later tested the updraft carrying just the rope. The lit gas lamp was
+left on the floor in Draft-up, and the room was visible. NE still killed the
+player.
+
+Final Run 52 result: 239 points in 295 turns, Junior Adventurer. DATA showed
+it in third place. The highest recorded score was 661 (454 turns), then 571
+(661 turns). The rules screens did not specify a maximum.
+
+Run 53 opened the dam with the known red, brown, yellow, blue order, then
+collected the shovel and painting.
+
+The thief took the shovel and painting when the north exit from the
+Featureless Room was blocked in Run 53. Returning to East Long Hall verified
+the shovel did not reappear in that run.
+
+Run 54 collected the cup and opened the steel door before collecting the
+shovel. DATA verified the shovel at the recent diggings in the Anteroom. Six
+digging and clearing commands opened no passage.
+
+The Cellar trapdoor stayed shut after OPEN TRAP DOOR and the shovel attempts.
+Up stayed blocked. In Magnificant Cavern, upstream and waterfall commands
+opened no passage and the cup did not fill from the stream. The emerald and
+bag of coins were taken there.
+
+Run 54 took the diamond in Coal Room. Shovel commands at Broken Timbers did
+not open the east passage. Digging down at Bottom of Shaft did not expose
+another exit.
+
+In Dingy Box Room the shovel commands left the refuse and elevator barrier in
+place. REMOVE FOOD REFUSE picked up the rusty rod, as verified in inventory.
+The fumes still forced the player back from the elevator.
+
+At its prior checkpoint, Run 54 was alive at Bottom of Shaft with 217 points
+in 138 turns. The bag of coins, diamond, emerald, shovel, lamp, gas can, cup,
+rod, wrench, knife and atomizer were in inventory.
+
+Run 54 put the diamond, bag of coins and emerald on the floor at Bottom of
+Shaft before looking for the thief. In Coal Room the thief knocked the player
+unconscious during ATTACK THIEF WITH WRENCH. The run ended at 217 points in
+144 turns.
+
+Run 55 opened the house trapdoor from above, took the sword, and entered
+through the mountain. The hatch was visible and open from the Cellar. OUT,
+RETURN and the tested climbing and jumping commands left the player below.
+
+Run 55 took the skeleton keys in Alike Maze and carried them back to Cave
+Below Mountain. DATA verified the keys. The tested unlocking and opening
+commands did not restore the exit up. The Deep Canyon water and descent
+commands did not reach a new area.
+
+The skeleton keys did not open the Large Steel Door. OPEN DOOR identified the
+rusted hinges, consistent with the known tin cup and oil solution.
+
+At its prior checkpoint, Run 55 was alive at Large Steel Door at 61 points in
+75 turns, holding the sword, skeleton keys, pocket knife and lit gas lamp.
+The route bringing the keys back to Stream Grate remains unresolved.
+
+Run 55 entered the Stalactite Room via the steel-door corridor and descended
+to Sedimentary Rock. The attempted ascent and shell commands added no exit or
+item. The route went through Different Mazes to Brink of Pit and reached
+Granite Wall without passing through Paper Room.
+
+Run 55 took the faint map and rope. The tested slide and chute commands did
+not open a route at Granite Wall.
+
+Run 55 left its other equipment in Egyptian Tomb and dropped the lamp at
+Draft-up. DATA showed an empty inventory. Returning from DATA showed
+darkness, even though the screen immediately after DROP LAMP still displayed
+the room. The lamp could not be taken or lit from this state. NE was not
+attempted once darkness was verified. The earlier rope-only death in Run 52
+therefore did not isolate weight from lack of light. Run 55 was ended at 172
+points in 152 turns.
+
+Run 56 tested E at Broken Timbers with just the lamp and then empty-handed.
+The native text log shows a separate You can't go that way response to each
+east command. DATA verified the empty inventory, and the redraw revealed
+darkness. The lamp could not be recovered then. Run 56 was ended at 16 points
+in 47 turns.
+
+Run 57 visited Rumbling east/west from Small Pit with the lamp, returned and
+repeated E empty-handed. The first east move did not add score. The next E
+and two N moves reached a visible Breath-taking View, consistent with the
+same route. The crown was picked up there without a lamp. D was blocked.
+
+Run 57 found Slippery Room dark and a grue killed the player on the return
+toward Small Pit. Final result 13 points in 24 turns. It ended at the results
+screen. No new return route or victory was verified in that run.
+
+Run 58 tested new commands at the suspended canyon mirror, tried TEMPLE and
+TREASURE in Bag Room, and took both the handheld mirror and sphere to Curtain
+of Light. These actions opened no new route. LOOK IN MIRROR produced the
+sphere's headlight label while the sphere was carried. The rod, atomizer, and
+label-word checks did not open the Dingy Box Room elevator.
+
+Run 59 held a wrench and pressed yellow then blue at a fresh dam. The green
+bubble remained off and the bolt refused to turn. Pressing red afterward
+began flooding but still left the bubble off and bolt stuck.
+
+Run 60 verified a shorter dam solution. Press RED, YELLOW, BLUE in that order
+and skip BROWN. Leave Maintenance Room with S and E, then TURN BOLT WITH
+WRENCH. The green bubble glowed, the bolt turned and the staircase opened. D
+and D reached Small Crawlway. This was the live position at that checkpoint.
+
+Run 60 carried the painting and shovel out of the dam wing. Looking at the
+painting while carrying it did not yield a clue. After using red, yellow and
+blue and opening the stairs, Maintenance Room still reported water at the
+ankles on returning and at the shins on the next visit. The gas can did not
+fill with water. Late brown, DIVE and SWIM NORTH did not open a route. Run 60
+ended voluntarily at 44 points in 39 turns.
+
+Run 61 verified an empty inventory in Desert. E, S and W stayed blocked and
+FOLLOW CACTUS SHADOW did not open a route. W from Foggy Mist triggered the
+same waterfall sequence as S in earlier runs. This time the player survived
+and relit the lamp at Underground Reservoir.
+
+Run 61 carried the crown, ruby, hand mirror and brass bell to Debris Room.
+TURN OFF LAMP followed by SHIFT-DATA verified darkness without dropping the
+lamp. XYZZY worked in darkness. Relighting at the destination identified
+Chasm. Turning the lamp off did not guarantee return to the house.
+
+The bell and mirrored-inscription commands gave no new passage in Temple and
+Altar. The crown offering failed and the trophy case was empty after the
+remote deposit attempt. At that checkpoint Run 61 was alive at Altar with the
+four finds still carried. Score 47 points in 69 turns.
+
+Run 61 verified that prayer also removed the chanting from the Temple
+description. The upward exit stayed blocked. The mirror and crown did not
+open East End Rainbow. SHIFT-DATA confirmed that the rainbow room is
+naturally lit with the lamp switched off. CROSS RAINBOW still failed.
+
+The reverse magic-word tests from Chasm did not open a route. A replot
+verified darkness with the lamp still in hand. XYZZY returned Nothing
+happens, and LIGHT LAMP confirmed the player was still at Chasm. Run 61 ended
+voluntarily at 51 points in 91 turns for a fresh dam trial.
+
+Run 62 repeated RED, YELLOW, BLUE and turned the bolt with the wrench. After
+retrieving the rusty rod, WAVE ROD left East End Rainbow closed. WAVE ROD at
+Deep Ravine and Magnificant Cavern also did nothing.
+
+Run 62 collected the emerald and coins. FILL LAMP confirmed that the
+remaining fuel in the can spilled on the ground. The subsequent water
+commands in Magnificant Cavern did not fill the emptied can.
+
+Run 62 reached Granite Wall via Stalactite Room, Sedimentary Rock, Different
+Mazes and Brink of Pit, without visiting Paper Room. It took the map and rope
+and then stashed the map and other equipment. DATA verified that only the lit
+gas lamp and the coil of rope were carried in Draft-up. NE was still fatal.
+The run ended at 227 points in 144 turns.
+
+Run 63 tried PLOVER and the windows in the Small Building without opening a
+route. LOOK BEHIND TROPHY CASE displayed the case contents. The brick and
+other commands did not open Stream Grate. U from Foggy Mist also sent the
+player over the waterfall and this attempt ended at 10 points in 18 turns.
+
+Run 64 verified a two-button route at the dam. It pressed RED then BLUE only.
+The green bubble glowed and TURN BOLT WITH WRENCH opened the spiral
+staircase. D,D reached Small Crawlway. Neither yellow nor brown was pressed
+in this run. At that checkpoint the game was alive at Small Crawlway.
+
+Run 64 reached Circular Chamber from each pit-room approach. The descriptions
+matched, and the score stayed at 123 from the first arrival in 38 turns to
+the second in 40. From the second approach, N, S, U and D were blocked, and
+the shovel did not clear the boulders. The other identically named help-list
+entry remains unverified.
+
+Run 64 collected the burned-out lantern in Cellar. FILL LANTERN WITH OIL in
+West Pit coated its exterior, but LIGHT LANTERN still refused. The gas can
+and wrench did not restore it. The burned-out lantern was left in Waiting
+Room. The grail could not be taken from the top of East Pit with or without a
+shovel.
+
+Run 64 picked up the diamond in Coal Room. At Broken Timbers, DATA verified
+that only the gas lamp was carried. E remained blocked and NE was refused.
+All stashed items were recovered. N still led to Bottom of Shaft.
+
+Run 64 used PRESS NEXT to open the south exit from Dingy Box Room. REMOVE
+FOOD REFUSE took the rusty rod. HOLD BREATH was refused, and ENTER ELEVATOR
+still triggered the fumes. WHY ME LORD did not transport the player from the
+room. At that checkpoint the run was alive at Bottom of Shaft with the
+diamond and rod at 134 points in 122 turns. No new passage was opened in
+these tests.
+
+Run 64 resumed at Bottom of Shaft at 134 points. It returned to Deep Hole
+above the shaft. The visible hint about water below did not yield a route
+with LOOK DOWN, ENTER WATER or SWIM. D returned to Bottom of Shaft. Deep
+Canyon refused the four diagonal directions and WAVE ROD had no effect.
+
+Run 64 recovered the skeleton keys in Alike Maze. UNLOCK GRATE WITH SKELETON
+KEYS was refused in the maze, and XYZZY did nothing there. After leaving via
+Deep Canyon, the keys did not open the mountain door or the closed Cellar
+trap door from below.
+
+Run 64 took the train route to collect the tin cup, platinum bar and
+atomizer. The tin cup took oil in West Pit, and OIL HINGES and OPEN DOOR
+opened the steel door. The run gathered coins and an emerald and refilled the
+lamp from the gas can. It reached Intersecting Corridors at 216 in 221 turns
+and Top Steep Incline at 221 in 228 turns. Neither the diagonals at the
+intersection nor the carpet commands in Pretty Room opened a new route.
+
+Run 64 descended into Egyptian Tomb, picked up the statue, rope, map and
+Stradivarius, and read the map while the thief was present. He stole these
+objects and the other valuables and keys. DATA showed only the knife, gas
+lamp, wrench, tin cup, rusty rod and atomizer afterward. The route E, N, W,
+S, D, N, E from that maze position reached Brink of Pit. That sequence is
+observational and is not a guaranteed route.
+
+A transcript audit found 29 immediately followed west directions from READ
+MAP in Different Mazes. All 29 were still in the maze after the next move.
+Across recorded moves from Different Mazes, D led to Brink of Pit 7 times out
+of 75 and W did so once out of 116. These are recorded outcomes, not measured
+game probabilities. Some visible maze descriptions led to several different
+destinations using the same direction.
+
+Run 64 checked diagonals in Splendid Chamber and Windy Room and revisited the
+original spawn points for the statue, rope and map. The diagonals all failed
+and the stolen objects were absent from those rooms. At that checkpoint the
+run was alive at Granite Wall with 227 points in 255 turns.
+
+Run 64 resumed at Granite Wall. Five consecutive W moves in Different Mazes
+did not return to Granite Wall. The search found the ring of skeleton keys on
+the floor in this maze. It then reached Brink of Pit and entered Different
+Mazes again with E. TAKE KEYS succeeded and DATA verified the recovered keys.
+The subsequent search found none of the other stolen gear. TAKE ALL found no
+objects at the position tested.
+
+Run 64 reached Brink of Pit with D, then D, W, N reached Draft-up. Examining
+the draft and all other diagonals did not open a new route. The run staged
+the regained keys and remaining equipment in Windy Room. DATA showed only the
+gas lamp carried and SHIFT-DATA confirmed light in Draft-up. NE was fatal.
+The run ended at 228 points in 308 turns.
+
+Run 65 tested E from Foggy Mist, Run 66 N, and Run 67 D. All three initiated
+the same Waterfall sequence and died. E and N explicitly showed death by grue
+on landing. S, W and U had initiated Waterfall in earlier runs. Run 68 also
+died after taking S. Run 69 survived S and relit the lamp in Underground
+Reservoir. No alternate compass route out of Foggy Mist was found.
+
+Run 69 found no alternate passage or water bottle by searching the
+Underground Reservoir bank. It then collected the brass bell, crown, ruby and
+hand mirror and used XYZZY from Debris Room to reach the house. Putting the
+bell in the case raised the score from 28 to 32. SHIFT-LAB verified all four
+deposits. At that checkpoint the run was alive at the Small Building with 50
+points in 40 turns.
+
+Run 69 continued from the Small Building with four items deposited. It
+obtained the sword, wrench and candle, used the mountain entrance to leave
+the house trap door open, and recovered the painting and shovel after the
+red-blue dam sequence. Turning the bolt a second time returned that it would
+not budge. The spiral staircase remained visible. The troll was defeated with
+the sword.
+
+Run 69 staged its equipment and painting in Cellar. DATA verified only the
+gas lamp carried. JUMP at the open trap door said the opening could not be
+reached. U was also blocked, and the staged items were all recovered.
+
+Run 69 took the tin cup, platinum bar, crystal sphere and atomizer via the
+train and elevator. It took the emerald and coins at Magnificant Cavern. At
+the cow riddle, uppercase ANSWER COW was recognized but marked incorrect.
+Lowercase answer cow in the same room opened the door. ECHO changed the
+acoustics and the cup was filled with oil. FILL LAMP refueled the lamp. A
+trophy-case check from Curtain of Light verified the hand mirror, ruby, bell
+and crown still in the case. Score 234 in 141 turns at that checkpoint.
+
+Run 69 collected the jade figurine, used PRAY and read the Altar book, and
+reached East End Rainbow. The sphere and headlight commands did not enable a
+crossing. Then it took the diamond in Coal Room. DATA confirmed the diamond,
+jade, coins, platinum bar, painting and emerald were still carried. At that
+checkpoint the run was alive at Mine Entrance at 255 points in 184 turns,
+with no new route to the surface established. This live score exceeded the
+previous recorded 239-point result.
+
+Run 69 resumed at Mine Entrance. At East-West Passage, crawl into hole was
+accepted and led to Chasm, the same destination as D. The climb and diagonal
+commands from Chasm did not open a return route. The oil-filled cup opened
+Large Steel Door, and the tests in Paper Room and Anteroom found no hidden
+passage.
+
+Run 69 descended from Top Steep Incline to Egyptian Tomb. The coffin and
+jewel commands found no opening. It took the statue in the tomb and the rope
+and map from Granite Wall. It left the empty can, cup, candle and atomizer in
+the tomb to make room. At Granite Wall, neither XYZZY after reading the
+original note nor the words from the altar book opened a route. Throwing the
+rope at the incline left it on the floor. It was recovered, and climb up with
+rope still failed.
+
+Run 69 followed three of the map's west hints and found the Stradivarius.
+Further map hints and compass moves did not immediately exit, and the run
+moved away when the thief appeared. DATA confirmed the original six carried
+treasures plus the statue and violin, together with the rope and map.
+
+Using recorded transitions by maze description, E then E reached Brink of Pit
+in this run. This sequence is an observation, not a fixed route. READ MAP at
+Brink of Pit showed meaningless lines and TIE ROPE TO COLUMN was refused. At
+that checkpoint the run was alive there at 277 points in 276 turns with the
+eight carried treasures and the four earlier deposits. No route to the
+surface was found.
+
+Run 69 went down from Brink of Pit to Splendid Chamber. No tested way back up
+the orange column was accepted. It reached Windy Room and Draft-up. The map
+was unreadable in Windy Room, and the rope, wrench and light commands did not
+open a route at Draft-up.
+
+Run 69 threw no equipment into the updraft because THROW SHOVEL NORTHEAST was
+refused. DATA verified the full 25-weight inventory, including all eight
+carried treasures, and SHIFT-DATA showed the lit Draft-up room. NE was fatal
+at that load too. The game recorded a new best of 280 points in 283 turns.
+
+Run 70 took the gas lamp, sword and wrench and tested four dam buttons in two
+stages. BROWN had no visible response and YELLOW caused a hum. Those two left
+the green bubble dark and the bolt stuck. On a second visit, RED began
+flooding and BLUE lit the bubble. Turning the bolt with the wrench opened the
+spiral staircase, and D,D reached Small Crawlway. This verified the
+brown-yellow-red-blue order also worked.
+
+Run 70 collected the painting and shovel. The maintenance tool chest and
+waiting room tests revealed no opening or item. At that checkpoint the run
+was alive in Waiting Room with 45 points in 42 turns.
+
+Run 71 pressed only YELLOW at the dam before visiting the service elevator.
+PUSH BUTTON in Corridor Room 2 produced Click, and S was blocked. CONNECT
+CABLE in Corridor Room 7 turned on the lights. With the held gas lamp
+switched off, SHIFT-DATA still showed the lit corridor and its spliced cable.
+The lamp was relit. On returning to Corridor Room 2, PUSH BUTTON opened the
+door and S entered the elevator. The run took the atomizer and returned to
+Curtain of Light using WHY ME LORD and OUT.
+
+Run 71 searched the maintenance chests while the room was still dry. No
+opening or bottle was found, and a repeat press of YELLOW did nothing. The
+run later used RED then BLUE and the wrench without pressing BROWN. It
+recovered the painting and shovel. At that checkpoint it was alive Above Dome
+at 151 points in 81 turns. The railing look commands revealed no further
+clue.
+
+Run 71 resumed Above Dome. TIE ROPE TO RAILING asked for the rope, and the
+railing searches did not reveal a path. The player returned to West Pit,
+filled the tin cup with oil, took the emerald and coins from Magnificant
+Cavern, and opened Large Steel Door.
+
+Run 71 collected the ivory torch in Giant Room. LIGHT TORCH was refused. DATA
+confirmed the torch and crystal sphere were held, but a redraw with the gas
+lamp switched off showed darkness. Relighting the held lamp restored the
+room. The carpet and velvet searches in Pretty Room found no passage.
+
+Run 71 refueled the gas lamp and descended from Stalactite Room into
+Sedimentary Rock. The shell searches with the shovel and wrench did not
+reveal a pearl or passage. The player found the Stradivarius and reached
+Brink of Pit through Different Mazes, then took the statue in Egyptian Tomb
+and the rope and map at Granite Wall. The new climb and crawl wording still
+did not yield a route back. At that checkpoint the game was alive at Granite
+Wall with 211 points in 151 turns. DATA confirmed the rope, map and treasures
+were still carried.
+
+Run 71 resumed at Granite Wall. UNCOIL ROPE and TIE ROPE TO WALL were refused
+there. USE MAP and FOLLOW MAP were refused in Different Mazes. It placed the
+empty gas can in the maze and saw it again under several different
+descriptions. Going south while it was visible reached Brink of Pit once and
+remained in the maze on two repeat checks. The gas can was recovered, and the
+player moved away on sightings of the thief.
+
+Run 71 later exited to Brink of Pit with U. LOWER ROPE INTO PIT, SECURE ROPE
+TO ORANGE COLUMN and CLIMB DOWN ROPE were refused. D reached Splendid
+Chamber. The written east passage could not be used with EAST, CRAWL EAST or
+ENTER EAST PASSAGE. XYZZY produced Nothing happens. At that checkpoint the
+run was alive in Splendid Chamber at 211 points in 212 turns on its last
+score check. DATA confirmed the rope, map and carried treasures.
+
+Run 71 continued west from Splendid Chamber. The map gave no usable direction
+in Egyptian Tomb or Windy Room. Commands to block or cover the updraft with
+the painting were refused.
+
+Run 71 staged all equipment except the gas lamp in Egyptian Tomb, moved to
+Draft-up and set the lamp down. DATA showed an empty inventory. A redraw
+showed darkness. NE ended the run at 212 points in 242 turns. The dark room
+prevented separating the effect of carrying nothing from the effect of having
+no light.
+
+Run 72 died at the waterfall. Run 73 survived the south route, relit the gas
+lamp in Underground Reservoir and tested swimming and the ceiling fissure
+without finding a passage. The cobbled passage and mud commands in Debris
+Room did not open a route. It obtained the diamond hand mirror at Low Window
+and returned to the house via XYZZY. SHIFT-LAB verified the mirror in the
+trophy case. At that checkpoint the run was alive at Small Building with 28
+points in 21 turns.
+
+Run 73 resumed at the Small Building and kept the diamond hand mirror banked.
+It inspected the surface locations, took a sword in East Forest, the wrench
+and candle in Shed, and the brick in Desert. The new searches did not locate
+matches or the water bottle. UNLOCK GRATE at Stream Grate explicitly
+requested skeleton keys.
+
+Run 73 acquired the skeleton keys in Alike Maze and carried them to Deep Hole
+and Bottom of Shaft. The water and grate commands did not locate a path to
+Stream Grate from either room. It collected the diamond in Coal Room. A
+round-room review found 15 returns to Deep Ravine in 67 recorded north moves
+and 18 in 106 east moves. In this run the north move then reached Deep
+Ravine.
+
+Run 73 tested for matches in the dry dam rooms. TAKE MATCHES at Maintenance
+Room explicitly reported no matches. TAKE MATCHBOOK said Taken but DATA
+showed that it took the gas can. In Waiting Room, TAKE MATCHBOOK with both a
+brick and gas can on the ground took neither. With only the brick on the
+ground, the same command said Taken and DATA showed that the brick was now
+carried. The parser response alone did not confirm that the named object had
+been found. At that checkpoint the run was alive at Waiting Room with 54
+points in 117 turns, with the keys and diamond carried.
+
+Run 73 tested for a drain while carrying the skeleton keys in Maintenance
+Room and checked Deep Ravine after the dam bolt was turned. No alternate
+route to Stream Grate was found. The player picked up the painting and shovel
+and returned through the long halls without losing the carried gear.
+
+At the troll, KILL TROLL WITH BRICK was explicitly refused as an unsuitable
+weapon. KILL TROLL WITH SHOVEL succeeded. The game reported the troll dead
+and the body disappearing. The playthrough stopped at that newly verified
+clue as requested, with the prompt open in Troll Room. No further gameplay
+commands were sent.
+
+Run 73 tested all six exits in Alike Maze with the brick visible and the
+skeleton keys carried. U led to Deep Canyon once, and the other marked
+departures stayed within Alike Maze. UNLOCK GRATE at the marked spot did not
+work. It recovered the brick. The book passage, prayer variants and climbing
+checks in Temple did not reveal a route. Jumping toward the rainbow also
+failed.
+
+Run 73 turned on the yellow dam button, collected the atomizer via the
+service elevator, and reached Dingy Box Room. READ SCREEN supplied the
+instruction for NEXT, which was already a known way to open the south exit.
+The fumes and atomizer tests did not open the elevator. The last verified
+playable location was Dingy Box Room.
+
+Run 73 continuation and live tests, 4 December 2026
+
+The player answered the shadow riddle, filled the cup with oil, opened the
+steel door and descended to Granite Wall. The thief took the rope, map and
+other possessions. The shovel reappeared in Draft-up and was recovered. He
+stole it again after an attack at full health. It subsequently appeared in
+Egyptian Tomb and was recovered there.
+
+DATA verified that the gas lamp was the sole carried item for the final east
+test in Splendid Chamber. East remained blocked. The player recovered the
+staged equipment and was left alive at the prompt in Egyptian Tomb, carrying
+the sword, gas lamp, violin, candle, wrench, shovel, brick, tin cup and
+atomizer. The rope, map and water bottle were still missing. No new puzzle
+solution was verified.
+
+Run 74, End of Canyon investigation, 4 December 2026
+
+Run 73 was ended at 275 points in 489 turns so the next run could reach
+Circular Chamber. Run 74 took the lamp and sword, descended through the house
+trapdoor, answered the SHADOW riddle and used ECHO to reach the Two Pit
+rooms.
+
+CLIMB SLAB was rejected from both recorded approaches to Circular Chamber.
+CLIMB, SLAB, U and READ SLAB opened no passage. No new room appeared.
+
+The player defeated the troll with the sword. SOUTH-WEST and SW in Troll Room
+were rejected. SECRET and SECRET CANYON displayed the same score as SCORE, 84
+points in 27 turns, and left the player in Troll Room. The live run remains
+at that prompt. End of Canyon and Secret Canyon remain unreached.
+
+Run 75, Deep Canyon dam test, 4 December 2026
+
+At the close of Run 74, the Troll Room scratch and wall commands provided no
+new description or exit. In Deep Canyon, LOOK AT WATER returned You must be
+kidding. Run 74 ended at 87 points in 34 turns so a fresh test could collect
+the wrench from the shed.
+
+Run 75 reached Deep Canyon with the lamp lit and wrench carried. D first
+returned You can't go that way with the dam untouched. The player pressed RED
+then BLUE at Maintenance Room, saw the green bubble glow, turned the bolt
+with the wrench, and verified the new spiral staircase in Deep Ravine. The
+player returned through Dam, Cave Below Mountain, and East-West Passage. D at
+Deep Canyon again returned You can't go that way. The player remains alive in
+Deep Canyon with the dam bolt turned. No new route was reached.
+
+Run 75, canyon follow-up and Altar, 4 December 2026
+
+N and U were blocked at Deep Canyon with the dam open. Inspection and the two
+north diagonal commands produced generic refusals. The player collected the
+shovel at East Long Hall and DATA verified it at Deep Canyon. Digging was
+rejected and D stayed blocked.
+
+PUSH YELLOW BUTTON produced a hum below Maintenance Room after the bolt was
+turned. D still returned You can't go that way at Deep Canyon. The player
+returned to Temple through Round Room and visited the Altar. READ ANCIENT
+BOOK showed The unknown implementors are godlike. The uppercase phrase, 361,
+and PAGE 361 produced generic replies and opened no route. Run 75 remains
+alive at the Altar.
+
+Runs 75–77, Ice Room heat and ivory torch, 4 December 2026
+
+Run 75 tested the Dinosaur Room bones and searched the Ice Room. The Ice Room
+warned repeatedly and killed the character while idle, before HEAT UP ICE was
+processed. The results screen showed 63 points in 78 turns.
+
+Run 76 re-entered the Ice Room immediately before sending HEAT UP ICE. The
+response was You must be kidding. HEAT ICE returned Fight who and with what?
+MELT ICE, BURN ICE, and MELT ICE WITH TORCH without the torch opened no
+route. Pterm then crashed in the Cellar on the way to the torch. Windows
+recorded a pterm.exe access violation. The live state was lost and Pterm was
+reopened to start Run 77.
+
+Run 77 retrieved the tin cup on the train, filled it with oil in West Pit,
+and used it on the steel door to reach the ivory torch in Giant Room.
+Inventory confirmed the torch before the Ice Room test. THROW TORCH AT ICE
+returned That's silly. MELT ICE WITH TORCH returned Please, I have a limited
+vocabulary. Dropping the torch placed it on the floor without changing the
+room. A later visit recovered the torch. The character is alive in Dinosaur
+Room with the torch in inventory. No new clue or exit was verified.
+
+Run 77, the Bag Room and coal mine, 4 December 2026
+
+The Dinosaur Room bones, moss, and torch tests at East End Rainbow revealed
+no exit. On this visit to Featureless Room, E and W reported You can't go
+that way. N then reached Bag Room. Earlier entries had accepted E.
+
+LOOK IN BAG without the sphere asked for the crystal sphere. After collecting
+the sphere in Corridor Room 4, LOOK IN BAG and LOOK INTO SPHERE both
+displayed Westinghouse Sealed Beam Headlight. LOOK IN FLOOR gave a generic
+refusal. Searching and moving the bags did not expose an item or route.
+
+With the torch in inventory, BURN TIMBERS, BURN TIMBERS WITH TORCH, and LIGHT
+TIMBERS did not change Broken Timbers. E was still blocked. BURN REFUSE and
+BURN REFUSE WITH TORCH did not clear the Dingy Box Room, and ENTER ELEVATOR
+still caused coughing and forced the character back.
+
+TAKE REFUSE took the rusty rod rather than the refuse. DATA verified the rod
+in inventory, while the room continued to describe the refuse. The same
+command found nothing with no loose item present. After placing the sphere on
+the floor, TAKE REFUSE collected it, verified by DATA. The character remains
+alive in Dingy Box Room with the rod and sphere. No puzzle solution or new
+room was found.
+
+Runs 77 and 78, dam shortcut and surface grate, 4 December 2026
+
+Run 77 retrieved the skeleton keys. The service elevator ignored panel
+inspection and repair commands both while moving and after WHY ME LORD
+stopped it. The carpet and velvet tests in Pretty Room and the ceiling tests
+in Giant Room produced no opening. On entry to Cave Below Mountain from the
+Troll Room, no door slam was described. U and the four diagonal commands
+found no exit. READ SCRATCHES at that cave returned Read what?
+
+At the Dam, TAKE WRENCH in Maintenance Room produced But there is nothing to
+take. PUSH RED BUTTON and PUSH BLUE BUTTON lit the green bubble. TURN BOLT
+WITH ROD and TURN BOLT WITH KNIFE rejected the named tools. TURN BOLT WITH
+WRENCH turned the bolt despite no wrench in inventory. DATA immediately after
+the command verified the absence of a wrench, and the spiral staircase was
+present in Deep Ravine. D at Chasm remained blocked. Climbing-rope commands
+at Above Dome did not descend. Waving the rod at the Vast Hall mist produced
+no change. The shovel was collected in East Long Hall, and digging beneath
+the bones in Dinosaur Room revealed no route.
+
+In the powered subway, U and D were blocked in Corridor Room 8 and U, D, and
+N were blocked in Corridor Room 7. Attempting to connect the sphere to the
+cable produced no change. The train reached the player before he could leave
+Corridor Room 7. Final score was 218 in 280 turns.
+
+A second surface run tested UNLOCK GRATE WITH SKELETON KEYS and UNLOCK GRATE
+WITH KEYS at Stream Grate. Both required the keys in inventory. OPEN GRATE
+WITH SKELETON KEYS was rejected. Digging at the bones and cactus in Desert
+produced no opening. Both windows were closed by the time exploration resumed
+on 11 December.
+
+Run 79, waterfall branch and return to the house, 11 December 2026
+
+A fresh Pterm game descended via the waterfall and relit the lamp in
+Underground Reservoir. WAVE AT FIGURE and attempts to break the mirror or
+window at Low Window gave the figure's mimic response. LOOK IN MIRROR
+unexpectedly asked for the crystal sphere. The hand mirror and brass bell
+were collected. Moving or breaking the Small Chamber boulders did not open an
+exit. Tests at the ceiling fissure of Outer Edge Cavern with a lamp or
+reflected light produced generic replies, and WAVE RUSTY ROD explicitly
+required the rod.
+
+The Debris Room's blocked passage did not open after digging, clearing mud,
+or looking into the passage. NW, SW, and W also failed. The note showed the
+magic word XYZZY. LOOK BEHIND NOTE, READ NOTE IN MIRROR, YZZYX, and SAY XYZZY
+did not teleport the player. The next literal XYZZY reached Small Building
+with the rug still covering the trap door. Depositing the mirror and bell in
+the trophy case increased the score from 26 to 36. The floor and debris
+searches did not reveal an item. The live game is at the Small Building.
+
+A transcript comparison found that Runs 26 and 27 used the same command
+sequence, inventory, number of moves, and trap door state through XYZZY. One
+arrived in Chasm and one in Small Building. The exact cause of the variable
+result remains unknown.
+
+Runs 80 and 81, East Pit water and dam test, 11 December 2026
+
+Run 80 entered East Pit from the east end of Two Pit Room. POUR WATER ON
+PLANT, WATER PLANT WITH BOTTLE, GIVE WATER TO PLANT, USE BOTTLE ON PLANT, and
+POUR WATER received generic refusals. POUR BOTTLE specifically reported that
+the bottle of water was not carried. The grail was collected. DRINK FROM
+GRAIL, POUR GRAIL, POUR GRAIL ON PLANT, and WATER PLANT WITH GRAIL did not
+change the plant. This separate test run was ended and restarted to continue
+the bottle search.
+
+Run 81 explicitly tried TAKE BOTTLE in Magnificant Cavern, Dam, Deep Ravine
+before and after the bolt was turned, and Small Crawlway. No bottle was
+picked up. At the dam, DATA listed only the pocket knife, gas lamp, and gas
+can. TURN BOLT WITH WRENCH worked again after pressing RED then BLUE, and D
+from Deep Ravine descended the resulting staircase. The test run is still in
+Small Crawlway, while Run 79 is at the Small Building.
+
+Run 81: opening the steel door with the cup left at Chasm
+
+OIL HINGES initially asked what to oil the hinges with. In West Pit, the game
+said the gas can was covered with oil. Later retrieved the train cup and
+filled it in West Pit. Dropped the filled cup at Chasm, walked west, typed
+OIL HINGES and OPEN DOOR, and passed west into Intersecting Corridors. The
+cup can be left in another room. The gas can had also touched oil, so the
+underlying condition was not isolated. Stopped at Intersecting Corridors.
+
+Run 81: recover a loose item in Different Mazes without a compass move
+
+Dropped the shovel in Different Mazes. After returning from Brink of Pit with
+E, TAKE SHOVEL reported nothing to take. Opened inventory with DATA and
+returned with NEXT. SCORE then showed 204 points in 169 turns. From this
+baseline five more DATA/NEXT pairs changed the descriptions without any
+movement commands. The fifth displayed the shovel. TAKE SHOVEL returned
+Taken!, inventory listed the shovel, and SCORE showed 204 in 170 turns. The
+five pairs and the successful pickup together advanced the displayed counter
+by only one. This is verified for the dropped shovel. The violin and skeleton
+keys have not been tested with this technique. Stopped at Different Mazes.
+
+Runs 81 to 83: maze display quirk and rainbow test
+
+The dropped pocket knife and shovel appeared together after cycling
+inventory. Both were then collected. This is a game quirk. In Run 82 the
+temple inscription did not open a new exit after prayer. WAVE SCEPTRE in East
+End Rainbow asked for the missing crystal sphere. Collected it from Corridor
+Room 4 in Run 83 and tested WAVE SCEPTRE and WAVE SPHERE at East End Rainbow.
+Both reported that waving the crystal sphere does nothing. CROSS RAINBOW
+still refused. The main surface run is back at Small Building. In Run 83,
+with the maintenance flood controls untouched, PUSH YELLOW BUTTON produced a
+hum below the player. D immediately afterward was refused. Test position:
+Maintenance Room.

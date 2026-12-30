@@ -1,0 +1,349 @@
+PLATO ADVENTURE     |     CYBER1     |     29 DECEMBER 2026
+All 43 items and the Cellar shortcut
+============================================================
+
+Run 86 reached 847 points in 1061 turns, Grand Master Adventurer.
+In the Small Building, SHIFT-LAB showed all 43 items in the trophy
+case and DATA showed an empty pack. No victory message appeared.
+Across the runs, the map covers 143 of the 148 Help entries.
+This includes the fatal entry into the Lava Room.
+
+THE CELLAR SHORTCUT
+-------------------
+At the surface Desert, TAKE BRICK. From there go N, E, E to the
+Small Building. PUT BRICK IN CASE. If the rug still covers the trap
+door, MOVE RUG and OPEN TRAP DOOR. Go D and read the description.
+When it says “just barely in reach”, U takes you straight home.
+
+The following checks all used 723 points and 31 objects in the case.
+The turn shown is the SCORE reading before descending.
+
+Turn    In the case    In the pack    Result of U in the Cellar
+ 821    Brick          Matches        Returned to the Small Building
+ 851    Matches        Brick          Too high. U was blocked.
+ 887    Brick          Matches        Returned to the Small Building
+
+The two full case lists at turns 851 and 887 differ only by that
+swap. Both objects are worth 20. The candle was lit on the failed
+attempt. A repeat with the brick stored and the candle lit worked.
+Putting the brick on the Cellar floor did not make U work.
+
+EARLY ROUTE CONFIRMED IN RUN 88 ON 29 DECEMBER 2026
+From Outside Building, use the following commands in order.
+W, S, TAKE BRICK, N, E, E, TAKE LAMP, E, TAKE SWORD, W,
+MOVE RUG, OPEN TRAP DOOR, PUT BRICK IN CASE, D, U.
+
+On the first descent the trap door was already just barely in reach.
+U returned to the Small Building. SHIFT-LAB listed only the brick.
+SCORE showed 26 points in 15 turns at Novice rank. The return worked
+before the troll fight, the train and the waterfall. The lamp and
+sword are useful for the next trip. This route includes both pickups
+because that was the sequence tested.
+
+BRING THE ROPE HOME
+-------------------
+First verify that U works in the Cellar. Bring a working light.
+From the Cellar, go E, N, D, W to Above Dome once the dam is drained
+and the troll is dead. UNTIE ROPE puts the rope back in your pack.
+D then stops working. Go E, U, S, W, U to the house. PUT ROPE IN CASE.
+
+SCORING
+-------
+Each row uses a single successful deposit between two SCORE readings
+one turn apart. The last column is the turn after that deposit.
+All 43 objects together are worth 490 points in the case. The 21
+treasures in the published route account for 142 of those points.
+The other 22 items add 348. Taking an item back can deduct its value.
+
+Item                   Original location         Pts     Run    Score         Turn
+Pocket knife           Starting inventory         20      85    563 to 583    558
+Gas lamp               Small Building             20      85    783 to 803    579
+Large sword            East Forest                20      85    543 to 563    557
+Crown                  Breath-taking View          6      86    631 to 637    708
+Brass bell             Small Chamber               4      85    475 to 479    552
+Ruby                   Slippery Room               6      86    637 to 643    709
+Hand mirror            Low Window                  6      86    625 to 631    707
+Wrench                 Shed                        4      85    695 to 699    573
+Candle                 Shed                        4      85    691 to 695    572
+Clay brick             Desert                     20      85    699 to 719    574
+Burned-out lantern     Cellar                     20      85    503 to 523    555
+Gas can                Maintenance Room           20      85    523 to 543    556
+Painting               West End Vast Hall          6      86    593 to 599    651
+Shovel                 East Long Hall             20      85    603 to 623    560
+Huge diamond           Coal Room                   6      86    671 to 677    758
+Rusty rod              Dingy Box Room              8      85    663 to 671    563
+Skeleton keys          Alike Maze                 20      85    739 to 759    576
+Platinum bar           Corridor Room 0             4      86    733 to 737    895
+Tin cup                Train                      20      85    623 to 643    561
+Crystal sphere         Corridor Room 4             6      86    717 to 723    762
+Atomizer               Elevator                   20      85    671 to 691    564
+Jade figurine          Dinosaur Room               6      86    723 to 729    893
+Pot of gold            West End Rainbow            4      86    707 to 711    760
+Bag of coins           Magnificant Cavern          4      86    729 to 733    894
+Large emerald          Magnificant Cavern          6      86    711 to 717    761
+Ivory torch            Giant Room                  6      86    839 to 845    918
+Fancy violin           Different Mazes             6      85    469 to 475    551
+Statue                 Egyptian Tomb              30      86    677 to 707    759
+Coil of rope           Granite Wall               20      85    803 to 823    599
+Faint map              Granite Wall               20      85    583 to 603    559
+Bible                  End of Canyon               4      85    479 to 483    553
+Matches                Dark-room                  20      85    483 to 503    554
+Jewel-encrusted egg    Surface Room                6      86    839 to 845    920
+Sapphire bracelet      Desert Maze                 6      86    839 to 845    922
+Clockwork canary       Skeleton Room               6      86    643 to 649    710
+Pair of boots          Armory                     20      85    719 to 739    575
+Pearl necklace         Padded Room                 6      86    745 to 751    809
+Bottle of water        Hose Room                  20      85    643 to 663    562
+Crystal trident        Factory                     6      86    757 to 763    811
+Birds nest             Animal Room                 6      86    751 to 757    810
+Computer card          Library                    20      85    759 to 779    577
+Text book              Library                     4      85    779 to 783    578
+Grail                  East Pit                    4      85    465 to 469    550
+
+OTHER ENDGAME CHECKS
+--------------------
+* At 549 the rank was Master Adventurer. The first visit to East End
+  Vast Hall raised it to 550 and Grand Master Adventurer. The Cellar
+  exit stayed blocked then and at 551 with just the lamp and shovel.
+* The Temple and Altar trip raised the score from 551 to 562. The
+  Altar was the only new room. READ WALL, PRAY and READ ANCIENT BOOK
+  were part of the trip. Run 90 isolated the award. See below.
+* In Glass Hall, CUT GLASS WITH DIAMOND, CUT GLASS, CUT WALL WITH
+  DIAMOND, SCRATCH GLASS WITH DIAMOND and BREAK GLASS WITH DIAMOND
+  failed with the diamond in hand. E, W, D and U remained blocked.
+* In run 85, LOOK and LOOK WITH LAMP produced refusals in the Cellar,
+  North-South Passage and Curtain of Light. The emergency exit in Out
+  Room refused N. MOVE SLAB in the Circular Chamber by the pits failed.
+* The remaining unvisited Help entries are Entrance to Hades, Hades,
+  Tomb, Tomb Sub-Chamber and Victory! Egyptian Tomb is a separate room.
+
+SEARCH FOR THE LAST FIVE ROOMS
+------------------------------
+The case first held all 43 items on turn 916 at 845 points. After
+three more checks of individual values it was full again on turn
+922. CLOSE TROPHY CASE and PRAY failed in the Small Building.
+
+With the items stored, I checked the shed, mountain, forests and
+stream route out to the desert. The score reached 846 on turn 953
+and 847 on turn 998. No previously unmapped location appeared.
+
+In the Cellar I tried N, W and D repeatedly with all 43 items in
+the case. SCORE showed 847 on turns 1000, 1010, 1020, 1030 and 1035.
+There was no countdown or new exit. U still returned to the house.
+
+In Cave Below Mountain with the lamp on, RING BELL failed. LIGHT
+CANDLE worked, but READ BIBLE still reported an unfamiliar language.
+EXORCISE and ENTER HADES were refused. U and D were blocked. W, W
+and U led back to the Small Building. I returned all five objects
+to the case and checked the list, inventory and score again.
+
+The lamp was quite dim and the candle very short. Both were off
+when stored. FILL LAMP had already reported an empty gas can.
+
+FOLLOW-UP TESTS ON 29 DECEMBER 2026
+-----------------------------------
+Run 87. In the Altar room, PRAY, READ ANCIENT BOOK, LIGHT CANDLE,
+READ BIBLE and RING BELL raised the score from 269 to 279. The
+Bible remained unreadable. RING BELL got the limited-vocabulary
+response. Only E worked among the six principal directions.
+
+Run 88. LOOK IN MIRROR and LOOK IN SPHERE both gave the headlight
+label at Low Window. Dropping the sphere while keeping the mirror
+made LOOK IN MIRROR ask for the sphere. OPEN MIRROR, CLOSE MIRROR
+and OPEN SPHERE changed the same book state. No new room appeared.
+
+Runs 88 and 90. READ MAP gave directions in Different Mazes. The
+map showed meaningless lines in the Round Room, Alike Maze, Cave
+Below Mountain and Granite Wall. Reading the map was possible in
+darkness. Following it in the dark led to death in run 88.
+
+Run 90. The first PRAY at the Altar earned all ten bonus points.
+
+  Turn    Room       Command               Score    Change
+   187    Temple     SCORE                   195       -
+   188    Temple     READ WALL               195       0
+   189    Altar      W from Temple           196      +1
+   190    Altar      PRAY                    206     +10
+   191    Altar      READ ANCIENT BOOK       206       0
+   192    Altar      PRAY                    206       0
+
+We had the bell but neither the candle nor the Bible. The first
+prayer stopped the singing. The second produced "Nothing happens."
+Back in the Temple, READ WALL still worked with the lamp off.
+Typing I SEE THE LIGHT failed to reveal a way through. DATA then
+NEXT displayed a darkness warning. The lamp was relit before moving.
+
+Evidence in play-logs.zip
+pterm-cyberserv.org-8005-20261229-000703.txt
+Lines 2515 to 2567   Inventory and the five commands in run 87
+pterm-cyberserv.org-8005-20261229-030504.txt
+Lines 152 to 207     First Cellar ascent with just the brick stored
+Lines 1892 to 2024   Mirror and sphere
+Lines 5845 to 5870   Map in Round Room and Alike Maze
+Lines 6500 to 6563   Scores before and after each action
+Lines 6579 to 6638   Lamp-off test in the Temple
+
+THE TEMPLE INSCRIPTION AND THE AURA ROOM
+----------------------------------------
+READ WALL in the Temple reveals the phrase "I see the light".
+From Dining Room under the stream grate, go E to Hissing Room
+and E again to Aura Room. Type the four words directly.
+
+    I see the light
+
+The game replied "It's about time!    And you have healed yourself!"
+
+Run 91 compared the following forms in the same room.
+
+    I see the light     Healing message
+    I SEE THE LIGHT     Healing message
+    i see the light     Refused
+    i SEE THE LIGHT     Refused
+    I see light         Refused
+    I                   Refused
+
+The initial capital I matters. The command worked on all eight
+attempts with the full phrase and capital I. LAB said we had no
+damage before and after the first pair of attempts. The score stayed
+at 85. Run 92 below tested the phrase after a real injury.
+
+The map now includes four more confirmed directions.
+    Aura Room       W    Hissing Room
+    Computer Room   E    Aura Room
+    Bat Room        N    Computer Room
+    Flashing Room   E    Bat Room
+
+E from Aura Room leads to Computer Room. Use E again to get back.
+W from Computer Room was blocked. Repeating the healing phrase
+before U, D, N and S in Aura Room did not open any of those routes.
+
+Evidence in play-logs.zip
+pterm-cyberserv.org-8005-20261229-053901.txt
+Lines 603 to 676    Health, score and wording
+Lines 677 to 847    Four new directions on the map
+Lines 853 to 879    Four blocked directions after the phrase
+The capitalisation lead came from a previous public play log.
+https://github.com/gschmidl/plato-hunt/blob/main/docs/play-log.zip
+
+THE COMPUTER, THE RIVER AND THE LIBRARY BOOK
+-------------------------------------------
+Runs 92 and 93 were separate from the 847-point game.
+
+Route to the Library
+From Dining Room, go E, N, N, W to the Armory. TAKE BOOTS.
+Go E, S, S, W to return to Dining Room. Go W into River Room.
+W again crosses to Carpet Room. E, E, S, S reaches the Library.
+Carrying the boots is enough. We never needed a WEAR command.
+
+The river and the healing phrase
+We left the boots in Dining Room. W entered River Room. Another W
+failed to cross the water. LAB showed 24% damage after the attempt.
+From that bank go E, E, E to Aura Room. Three moves reduced the
+damage to 21%. Type I see the light with a capital I. The next LAB
+check showed no damage. Back in Dining Room we took the boots,
+crossed the river and checked LAB again. There was no damage.
+
+Two books, one page number
+The ancient book at the Altar is open to page 361. In the Library
+the book is a separate portable text book. Try these commands.
+
+    TAKE TEXT BOOK
+    OPEN TEXT BOOK
+    TURN PAGE 361
+    READ TEXT BOOK
+
+The first page was blank. Page 361 identifies CF₂Cl₂ as Freon.
+This matches the label shown by READ ATOMIZER. At East End Rainbow,
+SPRAY ATOMIZER made the rainbow solid. U led to Top of Rainbow.
+Reading the book left the score unchanged at 92. The rainbow route
+had already worked in a separate run without reading the text book.
+
+The computer card
+TAKE CARD in the Library. To reach the computer from the Library,
+go N, N, W, W, N, E, E, E, E with the boots. Check the screen, put
+the card into the machine and read the screen again.
+
+    READ SCREEN
+    PUT CARD IN SLOT
+    READ SCREEN
+
+The message was "Every adventurer should have boots." It appeared
+with the boots on the floor and again after we picked them up.
+In run 92 the machine consumed the card. TAKE CARD failed in both
+the Computer Room and Library, and a second insertion was refused.
+
+The score comparison
+                                     Points     Turn
+    Computer Room, first check           100       72
+    READ SCREEN, blank                   100       73
+    PUT CARD IN SLOT                     110       74
+    READ SCREEN, boots hint              110       75
+
+For the higher score, keep the card and PUT CARD IN CASE at the
+Small Building. This added 20 points in run 85. Inserting it in
+the machine added 10 in run 93. We found no way to recover it.
+
+Drain and manhole
+From the Fire Station, OPEN MANHOLE, D, E, OPEN DRAIN, U reaches
+the Library. From there D, W, U returns to the Fire Station.
+
+On a fresh run we approached from the Library first. D failed until
+OPEN DRAIN. D, W reached the closed manhole. OPEN MANHOLE failed
+from below. E, U returned us to the Library. To open the manhole,
+go N, N, W, W, W, S, S, S, D from the Library to Fire Station.
+From Spiral Room, N takes you back to Hose Room.
+
+Evidence in play-logs.zip
+pterm-cyberserv.org-8005-20261229-054544.txt
+Lines 1418 to 1495    The book, page 1 and page 361
+Lines 1597 to 1621    Computer test with boots on the floor
+Lines 1696 to 1711    Clean retry after overlapping terminal input
+Lines 1771 to 1901    River injury and healing, checked with LAB
+Lines 1929 to 1978    Crossing safely with boots
+Lines 2023 to 2033    Return to Library without the card
+Lines 2181 to 2274    Open manhole and drain, then reverse the route
+Lines 3292 to 3322    Score on each computer command in run 93
+Lines 3438 to 3503    Library first, closed manhole
+Lines 3617 to 3626    Spiral Room to Hose Room
+
+The atomizer label is in pterm-cyberserv.org-8005-20261202-114017.txt
+at line 12372. The rainbow turns solid in
+pterm-cyberserv.org-8005-20261228-211207.txt at line 11137.
+The book and card commands were checked against the public play log
+before live testing.
+https://github.com/gschmidl/plato-hunt/blob/main/docs/play-log.zip
+
+SESSION RECORD
+--------------
+Run 84 ended at the waterfall. Run 85 stored all 43 items at 823
+points on turns 599 and 620. After further exploration the thief
+killed the character on a blocked U move in Cave Below Mountain.
+Three items were out of the case. The death score was 765 in 662
+turns. Run 86 is the later 847-point game.
+
+Evidence in play-logs.zip
+pterm-cyberserv.org-8005-20261228-211207.txt
+
+Line  7368   First full collection in run 85
+Line  8266   Death score in run 85
+Line 13308   Glass Hall test
+Line 13794   Rank before the extra room
+Line 13933   Grand Master Adventurer
+Line 17542   Brick stored
+Line 17950   Matches stored instead
+Line 18354   Brick stored again
+Line 18816   First full collection in run 86
+Line 18964   Full collection after scoring tests
+
+Line 19277   846 points on turn 953
+Line 19595   847 points on turn 998
+Line 19625   Turn 1000 in the Cellar
+Line 19754   Turn 1035 in the Cellar
+Line 19808   Empty gas can
+Line 19923   Start of the bell and candle test in Cave Below Mountain
+Line 20027   Final list of 43 stored objects
+Line 20090   Empty inventory
+Line 20109   847 points in 1061 turns
+
+Route reference used for the treasure list
+https://github.com/gschmidl/plato-hunt/blob/main/docs/walkthrough.md

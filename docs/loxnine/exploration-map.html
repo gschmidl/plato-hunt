@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLATO Adventure — Exploration map</title>
+<style>
+:root {
+  color-scheme: light;
+  --ink:#172723; --muted:#52635a; --paper:#f4f2e9; --canvas:#fbfaf4;
+  --line:#d0d7ca; --wire:#687d72; --green:#13574a; --soft:#e6eee6;
+  --gold:#8a531b; --gold-soft:#f4e8d3; --danger:#9b412f; --danger-soft:#faeee7;
+  font-family:"Segoe UI",system-ui,sans-serif;
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); }
+button,input { font:inherit; }
+button { cursor:pointer; }
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible,.room:focus-visible {
+  outline:3px solid #b66b22; outline-offset:3px;
+}
+a { color:var(--green); }
+header {
+  background:#18342b; color:#f7f1db; padding:24px clamp(18px,3.5vw,48px) 21px;
+  border-bottom:4px solid #bb9551;
+}
+.masthead { display:flex; justify-content:space-between; align-items:center; gap:22px; max-width:1600px; margin:auto; }
+.identity { display:flex; align-items:center; gap:19px; min-width:0; }
+.identity-mark {
+  width:44px; height:44px; border:1px solid #d7b87d; color:#f0d18e;
+  display:grid; place-items:center; transform:rotate(45deg); flex:none;
+}
+.identity-mark span { transform:rotate(-45deg); font:700 17px Consolas,monospace; }
+.eyebrow { margin:0 0 4px; color:#e2c99b; font:600 11px Consolas,monospace; letter-spacing:.17em; text-transform:uppercase; }
+h1 { margin:0; font:600 clamp(25px,4vw,42px)/.98 Georgia,serif; letter-spacing:-.035em; }
+.header-count { text-align:right; flex:none; line-height:1.2; font-size:13px; color:#e0d8bc; }
+.header-count strong { display:block; color:#fff7df; font:600 22px Georgia,serif; margin-bottom:2px; }
+main { max-width:1696px; margin:auto; padding:18px clamp(14px,3.2vw,47px) 20px; }
+nav { display:flex; gap:5px; flex-wrap:wrap; margin-bottom:15px; }
+.tab {
+  padding:8px 11px; min-height:36px; border:1px solid transparent; border-radius:4px;
+  background:transparent; color:var(--muted); font-size:14px; white-space:nowrap;
+}
+.tab:hover { background:#e8ebe0; color:var(--ink); }
+.tab[aria-pressed="true"] { background:#e2eadb; color:#173b30; border-color:#b7c8b9; font-weight:700; }
+.workspace { display:grid; grid-template-columns:minmax(0,1fr) minmax(250px,312px); align-items:start; gap:17px; }
+.map-box,.details { border:1px solid #bdcabc; border-radius:7px; background:var(--canvas); min-width:0; }
+.map-box { overflow:hidden; }
+.map-header {
+  display:flex; align-items:center; gap:12px; flex-wrap:wrap; justify-content:space-between;
+  border-bottom:1px solid var(--line); padding:11px 13px; background:#f5f5eb;
+}
+.region-heading { margin:0; font:600 clamp(17px,2vw,23px)/1.1 Georgia,serif; letter-spacing:-.02em; }
+.map-tools { display:flex; align-items:center; gap:5px; flex-wrap:wrap; }
+.tool {
+  min-width:34px; min-height:34px; border:1px solid #c4cec0; background:#fffdf7;
+  color:var(--ink); padding:5px 9px; border-radius:4px; font-size:13px;
+}
+.tool:hover { background:var(--soft); }
+.tool[disabled] { opacity:.5; cursor:default; }
+.zoom-indicator { width:45px; text-align:center; font:12px Consolas,monospace; color:var(--muted); }
+.map-stage {
+  position:relative; height:min(66vh,740px); min-height:515px;
+  background-color:var(--canvas);
+  background-image:radial-gradient(#bdcab966 1px,transparent 1px);
+  background-size:18px 18px;
+}
+#map { display:block; width:100%; height:100%; touch-action:none; user-select:none; cursor:grab; }
+#map.dragging { cursor:grabbing; }
+.compass {
+  position:absolute; bottom:12px; left:12px; width:62px; height:62px;
+  border:1px solid #b8c7b8; border-radius:50%; background:#fbfaf4ed;
+  color:#355547; font:700 10px Consolas,monospace; pointer-events:none;
+}
+.compass span { position:absolute; transform:translate(-50%,-50%); }
+.compass .north { left:50%; top:15%; }
+.compass .south { left:50%; top:85%; }
+.compass .west { left:15%; top:50%; }
+.compass .east { left:85%; top:50%; }
+.compass .arrow { left:50%; top:51%; font:600 25px Georgia,serif; }
+.legend {
+  display:flex; align-items:center; gap:10px 16px; flex-wrap:wrap;
+  padding:10px 13px; border-top:1px solid var(--line); background:#f5f5eb;
+  font-size:12px; color:var(--muted);
+}
+.legend span { display:inline-flex; align-items:center; gap:5px; }
+.legend i { width:23px; display:inline-block; border-top:2px solid var(--wire); }
+.legend .var { border-top-style:dashed; border-color:#6a5c85; }
+.legend .drop { border-color:var(--gold); }
+.legend .danger { border-color:var(--danger); }
+.legend .condition { border-top-style:dotted; border-color:var(--gold); }
+.legend .cross-label { margin-left:auto; }
+.details { min-height:350px; }
+.finder { padding:13px; border-bottom:1px solid var(--line); }
+.finder form { display:flex; gap:6px; }
+.finder input {
+  width:100%; min-width:0; padding:7px 9px; border:1px solid #c1cbbd;
+  border-radius:4px; background:#fffdf7; color:var(--ink);
+}
+#find-status { margin:7px 1px 0; font-size:12px; color:var(--danger); }
+#find-status:empty { display:none; }
+#room-detail { padding:14px; }
+.room-kicker { color:var(--muted); margin:0 0 5px; font:700 11px Consolas,monospace; letter-spacing:.06em; text-transform:uppercase; }
+#room-detail h2 { margin:0; font:600 25px/1.1 Georgia,serif; letter-spacing:-.02em; }
+.location-note { margin:9px 0 0; font-size:13px; color:#33483f; line-height:1.45; }
+.detail-heading { font-size:13px; margin:16px 0 6px; }
+.items { margin:0; padding-left:17px; color:#31453d; font-size:13px; line-height:1.5; }
+.route-list { display:grid; gap:5px; }
+.route-button {
+  display:grid; grid-template-columns:minmax(37px,auto) minmax(0,1fr) auto; align-items:center;
+  gap:6px; width:100%; text-align:left; border:1px solid #d1d9cb; border-radius:4px;
+  background:#f6f7ee; color:var(--ink); padding:7px; font-size:12px;
+}
+.route-button:hover { border-color:#668b77; background:#eaf0e5; }
+.route-button code { color:var(--green); overflow-wrap:anywhere; font-size:11px; }
+.route-button .target-name { overflow-wrap:anywhere; }
+.route-button small { font-size:10px; color:var(--muted); }
+.route-button.hazard,.route-button.drop { background:#fbf1e8; }
+.route-button.hazard code,.route-button.drop code { color:var(--danger); }
+.no-route { font-size:13px; color:var(--muted); margin:6px 0 0; }
+.detail-index { width:100%; text-align:left; padding:11px 14px; color:var(--green); background:#f4f6ed; border:none; border-top:1px solid var(--line); border-radius:0 0 7px 7px; }
+.detail-index:hover { background:#e7eee2; }
+footer { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-top:12px; color:var(--muted); font-size:12px; }
+.linkset { display:flex; gap:13px; flex-wrap:wrap; }
+.room { cursor:pointer; }
+.room .tile { fill:#fffdf5; stroke:#9dad9d; stroke-width:1.3; }
+.room.interest .tile { fill:#f5f5e9; }
+.room.hazard .tile { stroke:#b07669; fill:var(--danger-soft); }
+.room.current .tile { stroke:#976325; fill:#f8eedb; }
+.room.selected .tile { stroke:var(--green); stroke-width:3; }
+.room:hover .tile,.room:focus-visible .tile { stroke:#327260; stroke-width:2.2; }
+.node-title { fill:#22322b; font:700 15px "Segoe UI",sans-serif; text-anchor:middle; }
+.node-item { fill:#405a4e; font:12px "Segoe UI",sans-serif; text-anchor:middle; }
+.node-mark { fill:#346553; font:700 13px Consolas,monospace; text-anchor:middle; }
+.node-mark.alert { fill:var(--danger); }
+.node-mark.current { fill:#845416; }
+.route .line { fill:none; stroke:var(--wire); stroke-width:1.65; opacity:.75; }
+.route.drop .line { stroke:var(--gold); stroke-width:2; }
+.route.hazard .line { stroke:var(--danger); stroke-width:2; }
+.route.conditional .line { stroke:var(--gold); stroke-dasharray:2 4; }
+.route.variable .line { stroke:#76648f; stroke-dasharray:5 4; }
+.route.emphasis .line { opacity:1; stroke-width:2.7; }
+.route-label {
+  text-anchor:middle; dominant-baseline:central; fill:#355045; font:700 11px Consolas,monospace;
+  paint-order:stroke; stroke:var(--canvas); stroke-width:5px; stroke-linejoin:round; pointer-events:none;
+}
+.route.drop .route-label,.route.conditional .route-label { fill:var(--gold); }
+.route.hazard .route-label { fill:var(--danger); }
+.route.variable .route-label { fill:#624c7b; }
+dialog { width:min(665px,calc(100vw - 24px)); max-height:calc(100vh - 45px); color:var(--ink); background:var(--canvas); border:1px solid #9daf9f; border-radius:8px; padding:0; }
+dialog::backdrop { background:#17272385; }
+.dialog-heading { display:flex; justify-content:space-between; align-items:start; gap:12px; padding:15px; border-bottom:1px solid var(--line); }
+.dialog-heading h2 { margin:0; font:600 25px Georgia,serif; }
+.dialog-heading p { margin:5px 0 0; color:var(--muted); font-size:13px; max-width:43ch; }
+.index-body { padding:12px 15px 15px; }
+.index-filters { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-bottom:9px; font-size:13px; }
+.index-filters input[type="search"] { padding:7px; width:min(250px,100%); border:1px solid var(--line); border-radius:4px; }
+.index-filters label { display:inline-flex; align-items:center; gap:5px; }
+.index-list { padding:0; margin:0; list-style:none; }
+.index-list li { display:grid; grid-template-columns:32px 1fr minmax(65px,auto); align-items:center; gap:5px; min-height:31px; border-top:1px solid #e5e9df; font-size:13px; }
+.index-list .index-id { color:var(--muted); font:12px Consolas,monospace; }
+.index-list button { border:none; background:transparent; padding:5px 0; text-align:left; color:var(--green); text-decoration:underline; text-underline-offset:2px; }
+.room-options { display:flex; flex-wrap:wrap; column-gap:12px; }
+.room-options::before { content:"Circular Chamber"; display:block; width:100%; font-weight:600; }
+.index-list small { color:var(--muted); text-align:right; }
+.index-list .index-note { grid-column:2/-1; margin:0 0 6px; color:var(--muted); font-size:12px; }
+@media (max-width:1050px) {
+  .workspace { grid-template-columns:minmax(0,1fr) minmax(220px,255px); gap:12px; }
+  #room-detail { padding:11px; }
+  .map-stage { min-height:500px; }
+  .legend .cross-label { margin-left:0; }
+}
+@media (max-width:740px) {
+  header { padding:18px 14px; }
+  .identity { gap:12px; }
+  .identity-mark { width:29px; height:29px; }
+  .identity-mark span { font-size:12px; }
+  .header-count { font-size:11px; }
+  .header-count strong { font-size:17px; }
+  main { padding-top:11px; }
+  nav { gap:3px; }
+  .tab { padding:6px 7px; font-size:12px; min-height:31px; }
+  .workspace { grid-template-columns:1fr; }
+  .map-stage { height:53vh; min-height:365px; }
+  .map-header { padding:9px; }
+  .legend { padding:8px 9px; }
+  .legend .cross-label { display:none; }
+}
+@media (max-width:460px) {
+  .masthead { align-items:flex-start; flex-wrap:wrap; gap:10px; }
+  .identity { flex-basis:100%; }
+  .header-count { margin-left:41px; width:calc(100% - 41px); min-width:0; display:flex; align-items:baseline; flex-wrap:wrap; gap:2px 7px; text-align:left; }
+  .header-count strong { margin:0; }
+}
+@media print {
+  header { background:#fff; color:#152d23; border-bottom:1px solid #888; padding:10px; }
+  header .eyebrow,.header-count,.header-count strong { color:#152d23; }
+  .identity-mark,nav,.map-tools,.finder,.detail-index,footer { display:none; }
+  main { max-width:none; padding:10px 0; }
+  .workspace { grid-template-columns:minmax(0,1fr) 230px; }
+  .map-stage { height:470px; min-height:0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="masthead">
+    <div class="identity">
+      <div class="identity-mark" aria-hidden="true"><span>A</span></div>
+      <div><p class="eyebrow">PLATO · Cyber1 · 1979</p><h1>Adventure map</h1></div>
+    </div>
+    <div class="header-count"><strong>143 recorded rooms</strong><span>148 entries in the game’s help</span></div>
+  </div>
+</header>
+<main>
+  <nav id="regions" aria-label="Map regions"></nav>
+  <div class="workspace">
+    <section class="map-box" aria-labelledby="map-heading">
+      <div class="map-header">
+        <h2 id="map-heading" class="region-heading"></h2>
+        <div class="map-tools" aria-label="Zoom controls">
+          <button class="tool" id="zoom-out" type="button" aria-label="Zoom out">−</button>
+          <span class="zoom-indicator" id="zoom-value" aria-hidden="true"></span>
+          <button class="tool" id="zoom-in" type="button" aria-label="Zoom in">+</button>
+          <button class="tool" id="fit" type="button">Fit map</button>
+        </div>
+      </div>
+      <div class="map-stage">
+        <svg id="map" role="group" aria-label="Interactive map of the selected region">
+          <defs><marker id="arrow" viewBox="0 0 10 8" refX="8.5" refY="4" markerWidth="8" markerHeight="6.4" orient="auto-start-reverse"><path d="M 0 0 L 10 4 L 0 8 z" fill="context-stroke"/></marker></defs>
+          <g id="view"><g id="routes"></g><g id="rooms"></g></g>
+        </svg>
+        <div class="compass" aria-label="North points up"><span class="north">N</span><span class="east">E</span><span class="south">S</span><span class="west">W</span><span class="arrow" aria-hidden="true">↑</span></div>
+      </div>
+      <div class="legend">
+        <span><i></i> Observed exit</span><span><i class="condition"></i> Requires an action</span>
+        <span><i class="drop"></i> One-way drop</span><span><i class="danger"></i> Hazard</span>
+        <span><i class="var"></i> Variable route</span><span class="cross-label">↗ Another region</span>
+      </div>
+    </section>
+    <aside class="details" aria-label="Room details and navigation">
+      <div class="finder">
+        <form id="room-find" role="search">
+          <input id="query" list="room-names" type="search" placeholder="Find a room" aria-label="Find a room" autocomplete="off" required>
+          <datalist id="room-names"></datalist>
+          <button class="tool" type="submit">Find</button>
+        </form>
+        <p id="find-status" role="status"></p>
+      </div>
+      <section id="room-detail" aria-live="polite"></section>
+      <button id="show-index" class="detail-index" type="button">Open the 148-entry room index ↗</button>
+    </aside>
+  </div>
+  <footer>
+    <span>Directions are from the departure room. Spacing is schematic.</span>
+    <div class="linkset"><span>29 Dec 2026</span><a href="directions.tsv">Directions</a><a href="play-logs.zip">Game logs</a><a href="all-items.txt">Item scores</a></div>
+  </footer>
+</main>
+<dialog id="index-dialog" aria-labelledby="index-title">
+  <div class="dialog-heading">
+    <div><h2 id="index-title">Room index</h2><p>Help lists two Circular Chambers. Both entries offer both locations because the numbers are ambiguous.</p></div>
+    <form method="dialog"><button class="tool" type="submit">Close</button></form>
+  </div>
+  <div class="index-body">
+    <div class="index-filters">
+      <input id="index-query" type="search" placeholder="Filter room names" aria-label="Filter room names">
+      <label><input id="unreached-only" type="checkbox"> Unreached names only</label>
+    </div>
+    <ul id="index-list" class="index-list"></ul>
+  </div>
+</dialog>
+<script id="map-data" type="application/json">{"nodes":{"shed":{"name":"Shed","region":"surface","x":-1,"y":3,"items":["Wrench","Candle"],"details":"","hazard":false,"variable":false},"orchard":{"name":"Orchard","region":"surface","x":0,"y":3,"items":[],"details":"","hazard":false,"variable":false},"mountain":{"name":"Mountain","region":"surface","x":1,"y":3,"items":[],"details":"With the lit gas lamp and grail, D leads into the cave and U takes you back. Without the grail the door slammed shut on descent. W, S, E, E leads to the Small Building.","hazard":false,"variable":false},"north forest":{"name":"North Forest","region":"surface","x":2,"y":3,"items":[],"details":"","hazard":false,"variable":false},"stream grate":{"name":"Stream Grate","region":"surface","x":1,"y":1,"items":[],"details":"The opened grate leads down to Dining Room. UNLOCK GRATE works with the skeleton keys.","hazard":false,"variable":false},"narrows":{"name":"Narrows","region":"surface","x":2,"y":1,"items":[],"details":"","hazard":false,"variable":false},"stream divide":{"name":"Stream Divide","region":"surface","x":3,"y":1,"items":[],"details":"","hazard":false,"variable":false},"foggy mist":{"name":"Foggy Mist","region":"surface","x":3,"y":0,"items":[],"details":"Every tested primary direction led to the waterfall sequence.","hazard":false,"variable":false},"wide stream":{"name":"Wide Stream","region":"surface","x":3,"y":2,"items":[],"details":"","hazard":false,"variable":false},"fork in road":{"name":"Fork in Road","region":"surface","x":0,"y":4,"items":[],"details":"READ SIGN gave no directions. W, U and D were blocked with all 43 items stored.","hazard":false,"variable":false},"outside building":{"name":"Outside Building","region":"surface","x":2,"y":4,"items":[],"details":"The pocket knife is in your pack at the start. Follow the stream to enter the river. The house is east.","hazard":false,"variable":false},"small building":{"name":"Small Building","region":"surface","x":3,"y":4,"items":["Gas lamp","Trophy case","Trapdoor under rug"],"details":"MOVE RUG, OPEN TRAP DOOR, PUT BRICK IN CASE. The brick lets you climb back up from the Cellar. SHIFT-LAB lists stored objects. All 43 were here at 847 points in game 86 and 1,000 in game 126. Neither score ended play. OUT returns to Outside Building.","hazard":false,"variable":false},"east forest":{"name":"East Forest","region":"surface","x":4,"y":4,"items":["Large sword"],"details":"","hazard":false,"variable":false},"desert":{"name":"Desert","region":"surface","x":0,"y":5,"items":["Brick"],"details":"TAKE BRICK. Go N, E, E to the Small Building. MOVE RUG, OPEN TRAP DOOR and PUT BRICK IN CASE. From the Cellar, U works when the door is just barely in reach. Tested on the first trip in run 88.","hazard":false,"variable":false},"south forest":{"name":"South Forest","region":"surface","x":2,"y":5,"items":[],"details":"","hazard":false,"variable":false},"waterfall":{"name":"Waterfall","region":"reservoir","x":0,"y":3,"items":[],"details":"A fall can be fatal. Survivors reached the Underground Reservoir with an extinguished lamp.","hazard":true,"variable":false},"underground reservoir":{"name":"Underground Reservoir","region":"reservoir","x":1,"y":3,"items":[],"details":"The waterfall from Foggy Mist and the whirlpool from Magnificant Cavern both reach this lake. TURN ON LAMP before moving. N leads to Small Pit. Even if you came by the waterfall, you can still earn the whirlpool’s 10 points.","hazard":false,"variable":false},"small pit":{"name":"Small Pit","region":"reservoir","x":1,"y":2,"items":[],"details":"","hazard":false,"variable":false},"25 foot n/s canyon":{"name":"25 Foot N/S Canyon","region":"reservoir","x":1,"y":1,"items":[],"details":"The two high windows and giant two-sided mirror match the view from Low Window. From below, OPEN MIRROR said a book had opened. LOOK IN MIRROR with the crystal sphere in hand gave the headlight label.","hazard":false,"variable":false},"outer edge cavern":{"name":"Outer Edge Cavern","region":"reservoir","x":1,"y":0,"items":[],"details":"","hazard":false,"variable":false},"debris room":{"name":"Debris Room","region":"reservoir","x":0,"y":0,"items":["XYZZY wall note"],"details":"READ NOTE gives XYZZY. Identical routes and carried items have led to both the Small Building and Chasm. The trap door need not be open. YZZYX and SAY XYZZY produced no return.","hazard":false,"variable":false},"low window":{"name":"Low Window","region":"reservoir","x":0,"y":1,"items":["Diamond hand mirror"],"details":"The mirror across the pit can be seen from 25 Foot N/S Canyon. LOOK IN MIRROR read the same headlight label as LOOK IN SPHERE. When we dropped the sphere but kept the hand mirror, LOOK IN MIRROR asked for the sphere. OPEN MIRROR and OPEN SPHERE both changed a book state. No new passage appeared.","hazard":false,"variable":false},"rumbling east/west":{"name":"Rumbling East/West","region":"reservoir","x":2,"y":2,"items":[],"details":"","hazard":false,"variable":false},"forked path":{"name":"Forked Path","region":"reservoir","x":3,"y":2,"items":[],"details":"","hazard":false,"variable":false},"slippery room":{"name":"Slippery Room","region":"reservoir","x":4,"y":2,"items":["Ruby"],"details":"W returns to Forked Path. D was blocked. E led to a fatal fall into Lava Room even with the trident, boots, bell and crown.","hazard":true,"variable":false},"lava room":{"name":"Lava Room","region":"reservoir","x":5,"y":2,"items":[],"details":"Fatal on entry from the Slippery Room.","hazard":true,"variable":false},"warm walls":{"name":"Warm Walls","region":"reservoir","x":3,"y":1,"items":[],"details":"","hazard":false,"variable":false},"small chamber":{"name":"Small Chamber","region":"reservoir","x":4,"y":1,"items":["Brass bell"],"details":"The brass bell is here. Moving and breaking the boulders did not open a passage.","hazard":false,"variable":false},"breath-taking view":{"name":"Breath-taking View","region":"reservoir","x":3,"y":0,"items":["Crown"],"details":"","hazard":false,"variable":false},"cellar":{"name":"Cellar","region":"central","x":0,"y":1,"items":["Burned-out lantern"],"details":"When the door is “just barely in reach”, U returns to the Small Building. At 723 points with 31 items stored, U worked with the clay brick in the case, failed with the matches in its place and worked again after swapping them back. In run 88, with the brick alone stored, U worked on the very first trip at Novice rank. The score on return was 26 in 15 turns. U also worked while carrying only the lamp. With all 43 items stored, the score stayed at 847 from turns 1000 to 1035. No countdown appeared. U still worked. U failed with an empty case at 207 points in run 90.","hazard":false,"variable":false},"troll room":{"name":"Troll Room","region":"central","x":1,"y":1,"items":[],"details":"The troll blocks movement before it is defeated. KILL TROLL WITH SWORD worked. SECRET and SECRET CANYON displayed the score here. SW and SOUTH-WEST opened no passage.","hazard":false,"variable":false},"cave below mountain":{"name":"Cave Below Mountain","region":"central","x":2,"y":1,"items":[],"details":"Carry the grail from East Pit. When light shows above, U leads to Mountain. If you pick the grail up here, press DATA then NEXT to refresh the room, or go W then E after killing the troll. With the grail in the trophy case, U failed. The bell, candle and Bible did not open a path to Hades. Even with the grail, bell, Bible, matches and candle, D was blocked both by lamplight and candlelight. The hole one room east led down to Chasm.","hazard":false,"variable":false},"east-west passage":{"name":"East-West Passage","region":"central","x":3,"y":1,"items":[],"details":"","hazard":false,"variable":false},"deep canyon":{"name":"Deep Canyon","region":"central","x":4,"y":1,"items":[],"details":"Flowing water can be heard below. D was blocked before and after opening the dam. N and U also stayed blocked. Digging with the shovel and activating the yellow-button hum exposed no passage.","hazard":false,"variable":false},"alike maze":{"name":"Alike Maze","region":"central","x":4,"y":2,"items":["Skeleton keys"],"details":"Directions can stay inside the maze or return to Deep Canyon. Objects left as markers can reappear under the same maze name. READ MAP gave the same meaningless lines as in Round Room, even with the faint map in hand. For the keys, refresh with DATA, NEXT and check the floor each time. In run 97 six refreshes and TAKE KEYS used just one turn. In run 98 it took four refreshes. Repeated U can return you to Deep Canyon.","hazard":false,"variable":true},"round room":{"name":"Round Room","region":"central","x":5,"y":1,"items":[],"details":"The same compass command can lead to different rooms. The arrows show observed results. READ MAP showed only meaningless lines with the faint map carried in run 90. GO UP led to the Mine Entrance on one try.","hazard":false,"variable":true},"chasm":{"name":"Chasm","region":"central","x":1,"y":2,"items":[],"details":"","hazard":false,"variable":false},"north-south passage":{"name":"North-South Passage","region":"central","x":0,"y":2,"items":[],"details":"","hazard":false,"variable":false},"curtain of light":{"name":"Curtain of Light","region":"central","x":0,"y":3,"items":[],"details":"WALK THROUGH CURTAIN reaches Featureless Room.","hazard":false,"variable":false},"riddle room":{"name":"Riddle Room","region":"central","x":0,"y":4,"items":[],"details":"The riddle changes. For the beginning of eternity, ANSWER LETTER E opened the west door. Other solutions include SHADOW, WELL and COW. The southern exit reaches the whirlpool in Magnificant Cavern.","hazard":false,"variable":false},"echo room":{"name":"Echo Room","region":"central","x":-1,"y":4,"items":[],"details":"ECHO changes the acoustics and enables movement.","hazard":false,"variable":false},"two pit room east":{"name":"Two Pit Room East","region":"central","x":-1,"y":3,"items":[],"details":"Bring the bottle of water from the Hose Room before going down. If the angry plant has already thrown you out, avoid D. It threw us straight back out on re-entry and damage rose from 48% to 95%. S leads to Echo Room.","hazard":false,"variable":false},"circular chamber":{"name":"Circular Chamber","region":"central","x":-2,"y":3,"items":[],"details":"The immense slab still resisted MOVE SLAB at Grand Master rank. The second Circular Chamber lies below the dome.","hazard":false,"variable":false},"two pit room west":{"name":"Two Pit Room West","region":"central","x":-3,"y":3,"items":[],"details":"","hazard":false,"variable":false},"west pit":{"name":"West Pit","region":"central","x":-3,"y":4,"items":["Oil"],"details":"FILL CUP WITH OIL using the tin cup from the Train. Each fill gave 10 points in game 126, even with the cup full. Refilling closed the Large Steel Door. At the door use OIL HINGES then OPEN DOOR. The gas can and grail only got coated.","hazard":false,"variable":false},"east pit":{"name":"East Pit","region":"central","x":-1,"y":2,"items":["Grail","Plant"],"details":"TAKE GRAIL, then WATER PLANT twice with the bottle from the Hose Room. U climbs out. A third watering shrivels the plant and costs 10 points. If stranded, WATER PLANT a fourth time, then press DATA, NEXT, NEXT. The angry plant throws you out with the grail. LAB showed 48% damage. Do not go back down. Carry the grail to Cave Below Mountain for the exit to the surface.","hazard":true,"variable":false},"magnificant cavern":{"name":"Magnificant Cavern","region":"central","x":0,"y":5,"items":["Large emerald","Bag of coins"],"details":"Carry Neptune’s crystal trident from the Factory and a working lamp. D via the whirlpool, then TURN ON LAMP immediately. A grue may strike first. The first crossing earned 10 points plus 1 if Underground Reservoir was new. The lamp alone failed on a fresh attempt but worked on a later crossing. TAKE BOTTLE found no bottle here.","hazard":true,"variable":false},"maintenance room":{"name":"Maintenance Room","region":"dam","x":1,"y":0,"items":["Gas can"],"details":"PUSH RED BUTTON then PUSH BLUE BUTTON. S, E returns to the Dam. Blue first left the bolt stuck. Red alone also failed, but returning and pressing blue worked. The room starts to flood.","hazard":false,"variable":false},"waiting room":{"name":"Waiting Room","region":"dam","x":1,"y":1,"items":[],"details":"","hazard":false,"variable":false},"dam":{"name":"Dam","region":"dam","x":2,"y":1,"items":[],"details":"In Maintenance Room press red before blue. Return here and look for the message that the green bubble is glowing. TURN BOLT WITH WRENCH worked even without the wrench. D, D reaches Small Crawlway via Deep Ravine.","hazard":false,"variable":false},"deep ravine":{"name":"Deep Ravine","region":"dam","x":2,"y":2,"items":[],"details":"D reaches Small Crawlway after the dam bolt opens the spiral staircase. TAKE BOTTLE found nothing both before and after opening the dam.","hazard":false,"variable":false},"small crawlway":{"name":"Small Crawlway","region":"dam","x":2,"y":3,"items":[],"details":"","hazard":false,"variable":false},"above dome":{"name":"Above Dome","region":"dam","x":1,"y":3,"items":[],"details":"TIE ROPE TO RAILING enables D to the Pedestal Room. UNTIE ROPE here recovers the rope and disables D. JUMP was fatal. Check the Cellar exit first. When it is reachable, E, U, S, W, U brings the rope home.","hazard":false,"variable":false},"west end vast hall":{"name":"West End Vast Hall","region":"dam","x":3,"y":3,"items":["Painting"],"details":"","hazard":false,"variable":false},"east end vast hall":{"name":"East End Vast Hall","region":"dam","x":4,"y":3,"items":[],"details":"","hazard":false,"variable":false},"west long hall":{"name":"West Long Hall","region":"dam","x":3,"y":2,"items":[],"details":"","hazard":false,"variable":false},"east long hall":{"name":"East Long Hall","region":"dam","x":4,"y":4,"items":["Shovel"],"details":"","hazard":false,"variable":false},"dingy box room":{"name":"Dingy Box Room","region":"mines","x":3,"y":0,"items":["Rusty rod"],"details":"PRESS NEXT opens the south exit. Fumes force the player back from the elevator. TAKE REFUSE picked up the loose rod, then a sphere placed on the floor. It left the refuse in place.","hazard":true,"variable":false},"bottom of shaft":{"name":"Bottom of Shaft","region":"mines","x":3,"y":1,"items":[],"details":"","hazard":false,"variable":false},"broken timbers":{"name":"Broken Timbers","region":"mines","x":3,"y":2,"items":[],"details":"The description mentions an east passage. Attempts to burn or light the timbers with the ivory torch left east blocked.","hazard":false,"variable":false},"coal room":{"name":"Coal Room","region":"mines","x":2,"y":2,"items":["Huge diamond"],"details":"","hazard":false,"variable":false},"mine shaft":{"name":"Mine Shaft","region":"mines","x":2,"y":3,"items":[],"details":"","hazard":false,"variable":false},"wide room":{"name":"Wide Room","region":"mines","x":3,"y":3,"items":[],"details":"","hazard":false,"variable":false},"mine entrance":{"name":"Mine Entrance","region":"mines","x":2,"y":4,"items":[],"details":"","hazard":false,"variable":false},"mine room":{"name":"Mine Room","region":"mines","x":1,"y":4,"items":[],"details":"","hazard":false,"variable":false},"deep hole":{"name":"Deep Hole","region":"mines","x":0,"y":4,"items":[],"details":"","hazard":false,"variable":false},"altar":{"name":"Altar","region":"temple","x":0,"y":1,"items":[],"details":"PRAY stopped the singing and raised the score from 196 to 206 in run 90. READ ANCIENT BOOK revealed the sentence about the unknown implementors on page 361. Reading it and praying again earned nothing more. In run 87, READ BIBLE failed even by candlelight, and RING BELL got a limited-vocabulary reply. U, D, N, S and W were blocked. E returned to the Temple. The ancient book is open at 361. Try TURN PAGE 361 in the separate text book from the Library. ABANDON EVERY HOPE was fatal here with the candle lit, bell and Bible carried.","hazard":false,"variable":false},"temple":{"name":"Temple","region":"temple","x":1,"y":1,"items":[],"details":"READ WALL gives “I see the light”. Use this in Aura Room with a capital I for the healing response. At the Temple itself the phrase gave no passage or points, including with the lamp off. The singing stopped after PRAY at the Altar. U, D and S remained blocked. ABANDON EVERY HOPE was fatal even with the ritual items before prayer.","hazard":false,"variable":false},"dinosaur room":{"name":"Dinosaur Room","region":"temple","x":3,"y":1,"items":["Jade figurine"],"details":"","hazard":false,"variable":false},"ice room":{"name":"Ice Room","region":"temple","x":3,"y":0,"items":[],"details":"Remaining here can kill the character even while idle. HEAT UP ICE and MELT ICE did not open a route. THROW TORCH AT ICE, MELT ICE WITH TORCH, and placing the ivory torch on the floor produced no change to the ice.","hazard":true,"variable":false},"moss room":{"name":"Moss Room","region":"temple","x":2,"y":0,"items":[],"details":"","hazard":false,"variable":false},"east end rainbow":{"name":"East End Rainbow","region":"temple","x":2,"y":1,"items":[],"details":"SPRAY ATOMIZER solidifies the rainbow. U leads to the top. Cross promptly. The atomizer label matches the formula on page 361 of the Library text book.","hazard":false,"variable":false},"featureless room":{"name":"Featureless Room","region":"subway","x":0,"y":1,"items":[],"details":"The description says there are no apparent exits. N reached Bag Room after E and W both failed on the second visit in Run 77. E and other compass moves have reached Bag Room on earlier entries.","hazard":false,"variable":false},"bag room":{"name":"Bag Room","region":"subway","x":1,"y":1,"items":[],"details":"LOOK IN BAG requests the crystal sphere. With it carried, the command gives the same headlight label as LOOK INTO SPHERE. Searching the bags exposed no item.","hazard":false,"variable":false},"platform":{"name":"Platform","region":"subway","x":1,"y":0,"items":[],"details":"D boards the train when its door is open. With the train absent, D reaches Corridor Room 0. For a safe first boarding, go S to Bag Room then N back here until the sliding door appears. The train arrived after three S, N pairs in run 97 without first stepping onto the track. The timing varies.","hazard":false,"variable":false},"train":{"name":"Train","region":"subway","x":2,"y":0,"items":["Tin cup"],"details":"PUSH STOP BUTTON, then S, GO SOUTH or OUT to return to Platform. S and GO SOUTH both failed while the train was moving.","hazard":false,"variable":false},"corridor room 0":{"name":"Corridor Room 0","region":"subway","x":1,"y":4,"items":["Platinum bar"],"details":"","hazard":false,"variable":false},"corridor room 1":{"name":"Corridor Room 1","region":"subway","x":2,"y":4,"items":[],"details":"","hazard":false,"variable":false},"corridor room 2":{"name":"Corridor Room 2","region":"subway","x":3,"y":4,"items":[],"details":"After reconnecting the cable, PUSH BUTTON opens the elevator to the south.","hazard":false,"variable":false},"corridor room 3":{"name":"Corridor Room 3","region":"subway","x":3,"y":3,"items":[],"details":"","hazard":false,"variable":false},"corridor room 4":{"name":"Corridor Room 4","region":"subway","x":3,"y":2,"items":["Crystal sphere"],"details":"LOOK INTO SPHERE reads a Westinghouse headlight label.","hazard":false,"variable":false},"corridor room 5":{"name":"Corridor Room 5","region":"subway","x":2,"y":2,"items":[],"details":"","hazard":false,"variable":false},"corridor room 6":{"name":"Corridor Room 6","region":"subway","x":1,"y":2,"items":[],"details":"","hazard":false,"variable":false},"corridor room 7":{"name":"Corridor Room 7","region":"subway","x":0,"y":2,"items":[],"details":"CONNECT CABLE powers the service elevator. Connecting the headlight had no effect. U, D, and N were blocked even with power on. A train can kill the player while standing here.","hazard":false,"variable":false},"corridor room 8":{"name":"Corridor Room 8","region":"subway","x":0,"y":3,"items":[],"details":"","hazard":false,"variable":false},"corridor room 9":{"name":"Corridor Room 9","region":"subway","x":0,"y":4,"items":[],"details":"","hazard":false,"variable":false},"elevator":{"name":"Elevator","region":"subway","x":3,"y":5,"items":["Atomizer"],"details":"WHY ME LORD stops the moving elevator. OUT returns to Curtain of Light.","hazard":false,"variable":false},"large steel door":{"name":"Large Steel Door","region":"lower","x":5,"y":1,"items":[],"details":"FILL CUP WITH OIL in the West Pit. Here, OIL HINGES, OPEN DOOR, W reaches Intersecting Corridors. In run 87, coating the gas can with oil and carrying it without the cup failed. Carrying the filled tin cup with the gas can left behind worked. A fresh fill in West Pit closed this door again. Use OIL HINGES and reopen it.","hazard":false,"variable":false},"intersecting corridors":{"name":"Intersecting Corridors","region":"lower","x":4,"y":1,"items":[],"details":"","hazard":false,"variable":false},"pretty room":{"name":"Pretty Room","region":"lower","x":4,"y":0,"items":[],"details":"","hazard":false,"variable":false},"paper room":{"name":"Paper Room","region":"lower","x":3,"y":1,"items":["Warning on paper"],"details":"READ PAPER and READ SIGN give the same curse warning. Neither a burning match nor a lit candle destroyed it. N, S and E all worked. LAB showed no damage on either side of the warning.","hazard":false,"variable":false},"giant room":{"name":"Giant Room","region":"lower","x":3,"y":0,"items":["Ivory torch"],"details":"","hazard":false,"variable":false},"anteroom":{"name":"Anteroom","region":"lower","x":2,"y":0,"items":[],"details":"","hazard":false,"variable":false},"top steep incline":{"name":"Top Steep Incline","region":"lower","x":1,"y":0,"items":[],"details":"D descends into Egyptian Tomb. There is no recorded climb back up the incline.","hazard":false,"variable":false},"stalactite room":{"name":"Stalactite Room","region":"lower","x":4,"y":2,"items":[],"details":"D descends to Sedimentary Rock. The return up was blocked.","hazard":false,"variable":false},"sedimentary rock":{"name":"Sedimentary Rock","region":"lower","x":4,"y":3,"items":[],"details":"","hazard":false,"variable":false},"egyptian tomb":{"name":"Egyptian Tomb","region":"lower","x":1,"y":2,"items":["Statue"],"details":"The shovel reappeared here after the thief took it. In run 97 a grue killed us when returning from inventory in the dark without moving. Keep a light on. This room is separate from Tomb in the Help list.","hazard":false,"variable":false},"granite wall":{"name":"Granite Wall","region":"lower","x":1,"y":3,"items":["Coil of rope","Faint map"],"details":"TAKE ROPE and TAKE MAP here. N returns to the Egyptian Tomb. The lettering is on the south wall. READ MAP shows meaningless lines here. The directions appeared in Different Mazes.","hazard":false,"variable":false},"windy room":{"name":"Windy Room","region":"lower","x":2,"y":2,"items":[],"details":"","hazard":false,"variable":false},"draft-up":{"name":"Draft-up","region":"lower","x":2,"y":1,"items":[],"details":"Carry the brass bell when moving NORTH-EAST to Intersecting Corridors. TAKE BELL then NORTH-EAST worked twice even with the danger warning still on screen. Dropping the bell after it rang and going NORTH-EAST was fatal. S leads to Windy Room.","hazard":true,"variable":false},"splendid chamber":{"name":"Splendid Chamber","region":"lower","x":3,"y":2,"items":[],"details":"The description mentions a passage from the east. Moving E was blocked, including with only the gas lamp carried.","hazard":false,"variable":false},"brink of pit":{"name":"Brink of Pit","region":"lower","x":3,"y":3,"items":[],"details":"D descends to Splendid Chamber. Climbing back up was unsuccessful.","hazard":false,"variable":false},"different mazes":{"name":"Different Mazes","region":"lower","x":2,"y":3,"items":["Stradivarius"],"details":"READ MAP gives compass directions here. All nine UP replies in 428 readings came with the thief present. Of 36 first moves up with the thief present, only one reached Brink of Pit. Check the floor for the Stradivarius after DATA and NEXT.","hazard":false,"variable":true},"top of rainbow":{"name":"Top Of Rainbow","region":"temple","x":2,"y":2,"items":[],"details":"On the first ascent from the east, wait here for the falling house. W leads to the pot of gold. E and GO EAST both took me back to the east end. Climbing back from the west killed me.","hazard":false,"variable":false},"west end rainbow":{"name":"West End Rainbow","region":"temple","x":1,"y":2,"items":["Pot of gold"],"details":"Take the gold and go N. Avoid U. It took me back to the top but the rainbow dissolved under my feet and I died.","hazard":true,"variable":false},"pedestal room":{"name":"Pedestal Room","region":"dome","x":0,"y":0,"items":[],"details":"PUSH PEDESTAL, then D. Checking DATA and returning with NEXT closes the hole, even without moving. Push again if D fails. SCORE leaves it open. From the chamber below, U returns here.","hazard":false,"variable":false},"east bank fissure":{"name":"East Bank Fissure","region":"dome","x":-1,"y":0,"items":[],"details":"WAVE ROD makes a crystal bridge spanning the fissure. On the first use it raised the score by 10. Run 97 went from 315 to 325.","hazard":false,"variable":false},"west bank fissure":{"name":"West Bank Fissure","region":"dome","x":-2,"y":0,"items":[],"details":"","hazard":false,"variable":false},"secret canyon":{"name":"Secret Canyon","region":"dome","x":-3,"y":0,"items":[],"details":"","hazard":false,"variable":false},"tall e/w canyon":{"name":"Tall E/W Canyon","region":"dome","x":-4,"y":0,"items":[],"details":"N and D both led to the Alcove. U from there brought me back.","hazard":false,"variable":false},"end of canyon":{"name":"End Of Canyon","region":"dome","x":-5,"y":0,"items":["Bible"],"details":"","hazard":false,"variable":false},"alcove":{"name":"Alcove","region":"dome","x":-4,"y":-1,"items":[],"details":"WOOF takes you into the green chamber with your whole pack, including the emerald and shovel. Ordinary E has a tight squeeze.","hazard":false,"variable":false},"eerie light room":{"name":"Eerie Light Room","region":"dome","x":-3,"y":-1,"items":[],"details":"WOOF returned to the Alcove. GO WEST also got me through with a loaded pack when W had failed.","hazard":false,"variable":false},"dark-room":{"name":"Dark-Room","region":"dome","x":-3,"y":-2,"items":["Matches"],"details":"","hazard":false,"variable":false},"circular chamber (below the dome)":{"name":"Circular Chamber (Below the Dome)","region":"dome","x":0,"y":1,"items":[],"details":"U returns to the pedestal. S reaches the dig site. This is a different chamber from the one with the immense slab by the two pits.","hazard":false,"variable":false},"\"l\" shaped room":{"name":"\"L\" Shaped Room","region":"dome","x":0,"y":2,"items":[],"details":"DIG WITH SHOVEL opens E. You can still turn back with N, U. The tunnel stayed open when we returned and after DATA, NEXT. Crossing E closes it behind you and commits you to the desert.","hazard":false,"variable":false},"surface room":{"name":"Surface Room","region":"desert-maze","x":0,"y":1,"items":["Jewel-encrusted egg"],"details":"","hazard":false,"variable":false},"desert maze":{"name":"Desert Maze","region":"desert-maze","x":0,"y":0,"items":["Sapphire bracelet"],"details":"DATA then NEXT can change what you see. The bracelet appeared after one refresh. Ten more refreshes revealed trees without using a scored turn. With trees to the south, N reached Oasis on one attempt. Heat effects are unknown.","hazard":false,"variable":true},"oasis":{"name":"Oasis","region":"desert-maze","x":1,"y":0,"items":[],"details":"REST then press NEXT to wake in the surface Desert. Before resting, each of N, E, S, W, U and D sent the player back to Desert Maze in recorded tests.","hazard":false,"variable":false},"dining room":{"name":"Dining Room","region":"under-grate","x":2,"y":-1,"items":[],"details":"For the boots, E, N, N, W leads to the Armory. For healing, E, E reaches the Aura Room. Go W, W carrying the boots to reach the Carpet Room.","hazard":false,"variable":false},"hissing room":{"name":"Hissing Room","region":"under-grate","x":3,"y":-1,"items":[],"details":"E to Aura Room for the Temple wall phrase. W to Dining Room. N to Flashing Room.","hazard":false,"variable":false},"flashing room":{"name":"Flashing Room","region":"under-grate","x":3,"y":-2,"items":[],"details":"E reaches Bat Room. From there, N leads to Computer Room and E to Aura Room.","hazard":false,"variable":false},"skeleton room":{"name":"Skeleton Room","region":"under-grate","x":3,"y":-3,"items":["Golden clockwork canary"],"details":"","hazard":false,"variable":false},"armory":{"name":"Armory","region":"under-grate","x":2,"y":-3,"items":["Pair of boots"],"details":"TAKE BOOTS. Carry them to cross the River Room. From here, E, S, S, W takes you to the Dining Room. Then W, W reaches the Carpet Room.","hazard":false,"variable":false},"river room":{"name":"River Room","region":"under-grate","x":1,"y":-1,"items":[],"details":"Carry the boots from Armory. E reaches Dining Room and W reaches Carpet Room. With the boots, N, S, U and D each took me to the opposite bank from the one I entered from. GO DOWN failed just before D worked. Crossing without boots can cause cold damage.","hazard":false,"variable":false},"carpet room":{"name":"Carpet Room","region":"under-grate","x":0,"y":0,"items":[],"details":"","hazard":false,"variable":false},"stone all":{"name":"Stone All","region":"under-grate","x":-1,"y":0,"items":[],"details":"","hazard":false,"variable":false},"padded room":{"name":"Padded Room","region":"under-grate","x":-1,"y":1,"items":["Pearl necklace"],"details":"","hazard":false,"variable":false},"hose room":{"name":"Hose Room","region":"under-grate","x":-1,"y":2,"items":["Bottle of water"],"details":"TAKE BOTTLE gives the bottle of water. TURN ON HOSE produced a question. YES and FILL BOTTLE FROM HOSE did not establish a refill.","hazard":false,"variable":false},"glass hall":{"name":"Glass Hall","region":"under-grate","x":0,"y":1,"items":[],"details":"Carrying the huge diamond, CUT GLASS WITH DIAMOND, CUT WALL WITH DIAMOND, SCRATCH GLASS WITH DIAMOND and BREAK GLASS WITH DIAMOND failed. Only N and S worked.","hazard":false,"variable":false},"factory":{"name":"Factory","region":"under-grate","x":0,"y":2,"items":["Crystal trident"],"details":"TAKE TRIDENT. Carry it to Magnificant Cavern and go D through the whirlpool. No need to wave it. Relight your lamp straight away.","hazard":false,"variable":false},"brick hall":{"name":"Brick Hall","region":"under-grate","x":1,"y":0,"items":[],"details":"","hazard":false,"variable":false},"animal room":{"name":"Animal Room","region":"under-grate","x":2,"y":0,"items":["Birds nest"],"details":"","hazard":false,"variable":false},"clay hall":{"name":"Clay Hall","region":"under-grate","x":2,"y":1,"items":[],"details":"","hazard":false,"variable":false},"library":{"name":"Library","region":"under-grate","x":2,"y":2,"items":["Computer card","Text book"],"details":"TAKE TEXT BOOK, OPEN TEXT BOOK, TURN PAGE 361, READ TEXT BOOK. Page 1 was blank. Page 361 identifies CF₂Cl₂ as Freon, matching the atomizer label. TAKE CARD for the Computer Room or store it for 20 points. With the drain and manhole already open, D, W, U reaches Fire Station. OPEN DRAIN worked from above too.","hazard":false,"variable":false},"out room":{"name":"Out Room","region":"dome","x":0,"y":-1,"items":[],"details":"READ SIGN identifies an emergency exit. At Grand Master rank N still gave “This isn’t an emergency!” and OPEN DOOR failed. N also failed by candlelight and in darkness with the lamp left behind in Pedestal Room. With the rope collected before the flood, N still failed less than nine seconds after the dam bolt turned.","hazard":false,"variable":false},"spiral room":{"name":"Spiral Room","region":"under-grate","x":-1,"y":3,"items":[],"details":"N returns to Hose Room. D takes you to Fire Station, where OPEN MANHOLE worked from above. SLIDE DOWN POLE also took me to the Fire Station.","hazard":false,"variable":false},"fire station":{"name":"Fire Station","region":"under-grate","x":0,"y":4,"items":[],"details":"OPEN MANHOLE, D, E, OPEN DRAIN, U reaches the Library. D, W, U from the Library then brings you back here. U and CLIMB POLE did not take us up the pole.","hazard":false,"variable":false},"manhole":{"name":"Manhole","region":"under-grate","x":1,"y":3,"items":[],"details":"E leads to Under Drain. With the manhole open above us, U returned to Fire Station. OPEN MANHOLE from below failed in a fresh game. E, U led back to the Library through the opened drain.","hazard":false,"variable":false},"under drain":{"name":"Under Drain","region":"under-grate","x":2,"y":3,"items":[],"details":"OPEN DRAIN, U enters Library. W goes to Manhole. In run 92 we first opened the manhole at Fire Station.","hazard":false,"variable":false},"aura room":{"name":"Aura Room","region":"under-grate","x":4,"y":-1,"items":[],"details":"Type I see the light with a capital I. In run 92, LAB showed 24% damage at the river, 21% here three moves later and no damage immediately after the phrase. No SAY is needed. W returns to Hissing Room, E reaches Computer Room. The other main directions were blocked after the phrase.","hazard":false,"variable":false},"computer room":{"name":"Computer Room","region":"under-grate","x":5,"y":-1,"items":[],"details":"PUT CARD IN SLOT adds 10 points and consumes the Library card. READ SCREEN gives the hint about boots. For a higher score store the card in the trophy case instead for 20 points. E returns to Aura Room. W was blocked. S leads to Bat Room.","hazard":false,"variable":false},"bat room":{"name":"Bat Room","region":"under-grate","x":4,"y":-2,"items":[],"details":"Go N to Computer Room or W to Flashing Room.","hazard":false,"variable":false}},"index":[[1,"Wide room"],[2,"East-west passage"],[3,"Cellar"],[4,"Alike maze"],[5,"End of canyon"],[6,"Granite wall"],[7,"Shed"],[8,"Splendid chamber"],[9,"Hissing room"],[10,"Brink of pit"],[11,"Anteroom"],[12,"Forked path"],[13,"Corridor room 2"],[14,"Carpet room"],[15,"Lava room"],[16,"Dinosaur room"],[17,"Hades"],[18,"Dam"],[19,"Victory!"],[20,"Corridor room 7"],[21,"Spiral room"],[22,"Circular chamber"],[23,"Secret canyon"],[24,"Riddle room"],[25,"Small chamber"],[26,"East bank fissure"],[27,"North-south passage"],[28,"Rumbling east/west"],[29,"Tomb"],[30,"West long hall"],[31,"Corridor room 9"],[32,"West bank fissure"],[33,"South forest"],[34,"Intersecting corridors"],[35,"Paper room"],[36,"Altar"],[37,"Desert"],[38,"Waterfall"],[39,"Surface room"],[40,"Top steep incline"],[41,"Bag room"],[42,"Circular chamber"],[43,"East long hall"],[44,"Armory"],[45,"Library"],[46,"Two pit room east"],[47,"Coal room"],[48,"Mountain"],[49,"Underground reservoir"],[50,"Maintenance room"],[51,"East pit"],[52,"Low window"],[53,"Deep canyon"],[54,"Giant room"],[55,"Aura room"],[56,"Brick hall"],[57,"Foggy mist"],[58,"Hose room"],[59,"West end vast hall"],[60,"Moss room"],[61,"Bottom of shaft"],[62,"Orchard"],[63,"Small pit"],[64,"Alcove"],[65,"Slippery room"],[66,"Pedestal room"],[67,"West pit"],[68,"Fork in road"],[69,"Outer edge cavern"],[70,"East end rainbow"],[71,"Large steel door"],[72,"West end rainbow"],[73,"\"L\" shaped room"],[74,"Computer room"],[75,"Corridor room 8"],[76,"Animal room"],[77,"Draft-up"],[78,"Padded room"],[79,"Broken timbers"],[80,"Eerie light room"],[81,"Mine room"],[82,"Oasis"],[83,"Outside building"],[84,"Tomb sub-chamber"],[85,"Deep ravine"],[86,"Dining room"],[87,"Factory"],[88,"Mine entrance"],[89,"Above dome"],[90,"Ice room"],[91,"Pretty room"],[92,"Corridor room 0"],[93,"Stone all"],[94,"Temple"],[95,"Corridor room 5"],[96,"Narrows"],[97,"Platform"],[98,"East end vast hall"],[99,"Corridor room 4"],[100,"Breath-taking view"],[101,"Tall e/w canyon"],[102,"Echo room"],[103,"25 foot n/s canyon"],[104,"Two pit room west"],[105,"Bat room"],[106,"Dark-room"],[107,"Windy room"],[108,"North forest"],[109,"Magnificant cavern"],[110,"Under drain"],[111,"Debris room"],[112,"Corridor room 1"],[113,"River room"],[114,"Corridor room 3"],[115,"Small building"],[116,"Sedimentary rock"],[117,"Skeleton room"],[118,"Stalactite room"],[119,"Elevator"],[120,"Troll room"],[121,"Round room"],[122,"Clay hall"],[123,"Cave below mountain"],[124,"Stream divide"],[125,"Entrance to hades"],[126,"Mine shaft"],[127,"Fire station"],[128,"Manhole"],[129,"Train"],[130,"Warm walls"],[131,"Corridor room 6"],[132,"Waiting room"],[133,"Flashing room"],[134,"Featureless room"],[135,"Dingy box room"],[136,"Stream grate"],[137,"Wide stream"],[138,"Out room"],[139,"Deep hole"],[140,"Desert maze"],[141,"Glass hall"],[142,"East forest"],[143,"Curtain of light"],[144,"Top of rainbow"],[145,"Small crawlway"],[146,"Egyptian tomb"],[147,"Different mazes"],[148,"Chasm"]],"regions":[{"id":"surface","name":"Surface"},{"id":"reservoir","name":"Reservoir and lava caves"},{"id":"central","name":"Central cave"},{"id":"dam","name":"Dam and halls"},{"id":"mines","name":"Coal mine"},{"id":"temple","name":"Temple and rainbow"},{"id":"subway","name":"Subway"},{"id":"lower","name":"Steel door and lower cave"},{"id":"dome","name":"Dome and fissure"},{"id":"desert-maze","name":"Desert and oasis"},{"id":"under-grate","name":"Below the stream grate"}],"edges":[{"a":"\"l\" shaped room","d":"E","b":"surface room","style":"drop"},{"a":"\"l\" shaped room","d":"N","b":"circular chamber (below the dome)","style":"normal"},{"a":"25 foot n/s canyon","d":"N","b":"outer edge cavern","style":"normal"},{"a":"25 foot n/s canyon","d":"S","b":"small pit","style":"normal"},{"a":"above dome","d":"D","b":"pedestal room","style":"conditional"},{"a":"above dome","d":"E","b":"small crawlway","style":"normal"},{"a":"alcove","d":"E","b":"eerie light room","style":"normal"},{"a":"alcove","d":"U","b":"tall e/w canyon","style":"normal"},{"a":"alcove","d":"WOOF","b":"eerie light room","style":"conditional"},{"a":"alike maze","d":"D","b":"deep canyon","style":"variable"},{"a":"alike maze","d":"E","b":"deep canyon","style":"variable"},{"a":"alike maze","d":"N","b":"deep canyon","style":"variable"},{"a":"alike maze","d":"S","b":"deep canyon","style":"variable"},{"a":"alike maze","d":"U","b":"deep canyon","style":"variable"},{"a":"alike maze","d":"W","b":"deep canyon","style":"variable"},{"a":"altar","d":"E","b":"temple","style":"normal"},{"a":"animal room","d":"S","b":"clay hall","style":"normal"},{"a":"animal room","d":"W","b":"brick hall","style":"normal"},{"a":"anteroom","d":"E","b":"giant room","style":"normal"},{"a":"anteroom","d":"W","b":"top steep incline","style":"normal"},{"a":"armory","d":"E","b":"skeleton room","style":"normal"},{"a":"aura room","d":"E","b":"computer room","style":"normal"},{"a":"aura room","d":"W","b":"hissing room","style":"normal"},{"a":"bag room","d":"N","b":"platform","style":"normal"},{"a":"bat room","d":"N","b":"computer room","style":"normal"},{"a":"bat room","d":"W","b":"flashing room","style":"normal"},{"a":"bottom of shaft","d":"N","b":"dingy box room","style":"normal"},{"a":"bottom of shaft","d":"S","b":"broken timbers","style":"normal"},{"a":"breath-taking view","d":"S","b":"warm walls","style":"normal"},{"a":"brick hall","d":"E","b":"animal room","style":"normal"},{"a":"brick hall","d":"W","b":"carpet room","style":"normal"},{"a":"brink of pit","d":"D","b":"splendid chamber","style":"drop"},{"a":"brink of pit","d":"E","b":"different mazes","style":"normal"},{"a":"brink of pit","d":"N","b":"different mazes","style":"normal"},{"a":"brink of pit","d":"S","b":"different mazes","style":"normal"},{"a":"brink of pit","d":"W","b":"different mazes","style":"normal"},{"a":"broken timbers","d":"N","b":"bottom of shaft","style":"normal"},{"a":"broken timbers","d":"W","b":"coal room","style":"normal"},{"a":"carpet room","d":"E","b":"brick hall","style":"normal"},{"a":"carpet room","d":"N","b":"river room","style":"normal"},{"a":"carpet room","d":"S","b":"glass hall","style":"normal"},{"a":"carpet room","d":"W","b":"stone all","style":"normal"},{"a":"cave below mountain","d":"E","b":"east-west passage","style":"normal"},{"a":"cave below mountain","d":"N","b":"dam","style":"normal"},{"a":"cave below mountain","d":"U","b":"mountain","style":"conditional"},{"a":"cave below mountain","d":"W","b":"troll room","style":"normal"},{"a":"cellar","d":"E","b":"troll room","style":"normal"},{"a":"cellar","d":"S","b":"north-south passage","style":"normal"},{"a":"cellar","d":"U","b":"small building","style":"conditional"},{"a":"chasm","d":"N","b":"troll room","style":"normal"},{"a":"chasm","d":"S","b":"round room","style":"normal"},{"a":"chasm","d":"W","b":"large steel door","style":"normal"},{"a":"circular chamber","d":"E","b":"two pit room west","style":"normal"},{"a":"circular chamber","d":"W","b":"two pit room east","style":"normal"},{"a":"circular chamber (below the dome)","d":"S","b":"\"l\" shaped room","style":"normal"},{"a":"circular chamber (below the dome)","d":"U","b":"pedestal room","style":"normal"},{"a":"clay hall","d":"N","b":"animal room","style":"normal"},{"a":"clay hall","d":"S","b":"library","style":"normal"},{"a":"coal room","d":"E","b":"broken timbers","style":"normal"},{"a":"coal room","d":"S","b":"mine shaft","style":"normal"},{"a":"computer room","d":"E","b":"aura room","style":"normal"},{"a":"computer room","d":"S","b":"bat room","style":"normal"},{"a":"corridor room 0","d":"E","b":"corridor room 1","style":"normal"},{"a":"corridor room 0","d":"U","b":"platform","style":"normal"},{"a":"corridor room 0","d":"W","b":"corridor room 9","style":"normal"},{"a":"corridor room 1","d":"E","b":"corridor room 2","style":"normal"},{"a":"corridor room 1","d":"W","b":"corridor room 0","style":"normal"},{"a":"corridor room 2","d":"N","b":"corridor room 3","style":"normal"},{"a":"corridor room 2","d":"S","b":"elevator","style":"conditional"},{"a":"corridor room 2","d":"W","b":"corridor room 1","style":"normal"},{"a":"corridor room 3","d":"N","b":"corridor room 4","style":"normal"},{"a":"corridor room 3","d":"S","b":"corridor room 2","style":"normal"},{"a":"corridor room 4","d":"S","b":"corridor room 3","style":"normal"},{"a":"corridor room 4","d":"W","b":"corridor room 5","style":"normal"},{"a":"corridor room 5","d":"E","b":"corridor room 4","style":"normal"},{"a":"corridor room 5","d":"W","b":"corridor room 6","style":"normal"},{"a":"corridor room 6","d":"E","b":"corridor room 5","style":"normal"},{"a":"corridor room 6","d":"W","b":"corridor room 7","style":"normal"},{"a":"corridor room 7","d":"E","b":"corridor room 6","style":"normal"},{"a":"corridor room 7","d":"S","b":"corridor room 8","style":"normal"},{"a":"corridor room 8","d":"E","b":"corridor room 9","style":"normal"},{"a":"corridor room 8","d":"N","b":"corridor room 7","style":"normal"},{"a":"corridor room 9","d":"E","b":"corridor room 0","style":"normal"},{"a":"corridor room 9","d":"W","b":"corridor room 8","style":"normal"},{"a":"curtain of light","d":"N","b":"north-south passage","style":"normal"},{"a":"curtain of light","d":"S","b":"riddle room","style":"normal"},{"a":"curtain of light","d":"WALK THROUGH CURTAIN","b":"featureless room","style":"normal"},{"a":"dam","d":"D","b":"deep ravine","style":"normal"},{"a":"dam","d":"S","b":"cave below mountain","style":"normal"},{"a":"dam","d":"W","b":"waiting room","style":"normal"},{"a":"dark-room","d":"S","b":"eerie light room","style":"normal"},{"a":"debris room","d":"E","b":"outer edge cavern","style":"variable"},{"a":"debris room","d":"S","b":"low window","style":"variable"},{"a":"debris room","d":"XYZZY","b":"chasm","style":"variable"},{"a":"debris room","d":"XYZZY","b":"small building","style":"variable"},{"a":"deep canyon","d":"E","b":"round room","style":"normal"},{"a":"deep canyon","d":"S","b":"alike maze","style":"normal"},{"a":"deep canyon","d":"W","b":"east-west passage","style":"normal"},{"a":"deep hole","d":"D","b":"bottom of shaft","style":"normal"},{"a":"deep ravine","d":"D","b":"small crawlway","style":"conditional"},{"a":"deep ravine","d":"S","b":"troll room","style":"normal"},{"a":"deep ravine","d":"U","b":"dam","style":"normal"},{"a":"deep ravine","d":"W","b":"round room","style":"normal"},{"a":"desert","d":"N","b":"fork in road","style":"normal"},{"a":"desert maze","d":"N","b":"oasis","style":"variable"},{"a":"desert maze","d":"S","b":"oasis","style":"variable"},{"a":"desert maze","d":"W","b":"oasis","style":"variable"},{"a":"different mazes","d":"D","b":"brink of pit","style":"variable"},{"a":"different mazes","d":"E","b":"brink of pit","style":"variable"},{"a":"different mazes","d":"N","b":"brink of pit","style":"variable"},{"a":"different mazes","d":"S","b":"brink of pit","style":"variable"},{"a":"different mazes","d":"U","b":"brink of pit","style":"variable"},{"a":"different mazes","d":"W","b":"brink of pit","style":"variable"},{"a":"dingy box room","d":"S","b":"bottom of shaft","style":"conditional"},{"a":"dining room","d":"E","b":"hissing room","style":"normal"},{"a":"dining room","d":"U","b":"stream grate","style":"normal"},{"a":"dining room","d":"W","b":"river room","style":"normal"},{"a":"dinosaur room","d":"N","b":"ice room","style":"normal"},{"a":"dinosaur room","d":"W","b":"temple","style":"normal"},{"a":"draft-up","d":"NE","b":"intersecting corridors","style":"drop"},{"a":"draft-up","d":"S","b":"windy room","style":"normal"},{"a":"east bank fissure","d":"E","b":"pedestal room","style":"normal"},{"a":"east bank fissure","d":"W","b":"west bank fissure","style":"conditional"},{"a":"east end rainbow","d":"S","b":"moss room","style":"normal"},{"a":"east end rainbow","d":"U","b":"top of rainbow","style":"conditional"},{"a":"east end vast hall","d":"N","b":"east long hall","style":"normal"},{"a":"east end vast hall","d":"S","b":"west long hall","style":"normal"},{"a":"east end vast hall","d":"W","b":"west end vast hall","style":"normal"},{"a":"east forest","d":"W","b":"small building","style":"normal"},{"a":"east long hall","d":"D","b":"west end vast hall","style":"normal"},{"a":"east long hall","d":"N","b":"west end vast hall","style":"normal"},{"a":"east long hall","d":"S","b":"east end vast hall","style":"normal"},{"a":"east long hall","d":"W","b":"west long hall","style":"normal"},{"a":"east pit","d":"U","b":"two pit room east","style":"conditional"},{"a":"east-west passage","d":"CRAWL INTO HOLE","b":"chasm","style":"normal"},{"a":"east-west passage","d":"D","b":"chasm","style":"normal"},{"a":"east-west passage","d":"E","b":"deep canyon","style":"normal"},{"a":"east-west passage","d":"W","b":"cave below mountain","style":"normal"},{"a":"echo room","d":"E","b":"riddle room","style":"normal"},{"a":"echo room","d":"N","b":"two pit room east","style":"normal"},{"a":"echo room","d":"S","b":"two pit room west","style":"normal"},{"a":"eerie light room","d":"GO WEST","b":"alcove","style":"conditional"},{"a":"eerie light room","d":"N","b":"dark-room","style":"normal"},{"a":"eerie light room","d":"WOOF","b":"alcove","style":"normal"},{"a":"egyptian tomb","d":"E","b":"windy room","style":"normal"},{"a":"egyptian tomb","d":"S","b":"granite wall","style":"normal"},{"a":"elevator","d":"OUT","b":"curtain of light","style":"conditional"},{"a":"end of canyon","d":"E","b":"tall e/w canyon","style":"normal"},{"a":"factory","d":"N","b":"glass hall","style":"normal"},{"a":"featureless room","d":"E","b":"bag room","style":"normal"},{"a":"featureless room","d":"N","b":"bag room","style":"normal"},{"a":"featureless room","d":"S","b":"bag room","style":"normal"},{"a":"featureless room","d":"W","b":"bag room","style":"normal"},{"a":"fire station","d":"D","b":"manhole","style":"conditional"},{"a":"flashing room","d":"E","b":"bat room","style":"normal"},{"a":"flashing room","d":"N","b":"skeleton room","style":"normal"},{"a":"flashing room","d":"S","b":"hissing room","style":"normal"},{"a":"foggy mist","d":"D","b":"waterfall","style":"variable"},{"a":"foggy mist","d":"E","b":"waterfall","style":"variable"},{"a":"foggy mist","d":"N","b":"waterfall","style":"variable"},{"a":"foggy mist","d":"S","b":"waterfall","style":"hazard"},{"a":"foggy mist","d":"U","b":"waterfall","style":"variable"},{"a":"foggy mist","d":"W","b":"waterfall","style":"variable"},{"a":"fork in road","d":"E","b":"outside building","style":"normal"},{"a":"fork in road","d":"N","b":"orchard","style":"normal"},{"a":"fork in road","d":"S","b":"desert","style":"normal"},{"a":"forked path","d":"E","b":"slippery room","style":"normal"},{"a":"forked path","d":"N","b":"warm walls","style":"normal"},{"a":"forked path","d":"W","b":"rumbling east/west","style":"normal"},{"a":"giant room","d":"S","b":"paper room","style":"normal"},{"a":"giant room","d":"W","b":"anteroom","style":"normal"},{"a":"glass hall","d":"N","b":"carpet room","style":"normal"},{"a":"glass hall","d":"S","b":"factory","style":"normal"},{"a":"granite wall","d":"E","b":"different mazes","style":"normal"},{"a":"granite wall","d":"N","b":"egyptian tomb","style":"normal"},{"a":"hissing room","d":"E","b":"aura room","style":"normal"},{"a":"hissing room","d":"N","b":"flashing room","style":"normal"},{"a":"hissing room","d":"W","b":"dining room","style":"normal"},{"a":"hose room","d":"N","b":"padded room","style":"normal"},{"a":"hose room","d":"S","b":"spiral room","style":"normal"},{"a":"ice room","d":"S","b":"dinosaur room","style":"normal"},{"a":"ice room","d":"W","b":"moss room","style":"normal"},{"a":"intersecting corridors","d":"E","b":"large steel door","style":"normal"},{"a":"intersecting corridors","d":"N","b":"pretty room","style":"normal"},{"a":"intersecting corridors","d":"S","b":"stalactite room","style":"normal"},{"a":"intersecting corridors","d":"W","b":"paper room","style":"normal"},{"a":"large steel door","d":"E","b":"chasm","style":"normal"},{"a":"large steel door","d":"W","b":"intersecting corridors","style":"conditional"},{"a":"library","d":"D","b":"under drain","style":"conditional"},{"a":"library","d":"N","b":"clay hall","style":"normal"},{"a":"low window","d":"N","b":"debris room","style":"normal"},{"a":"magnificant cavern","d":"D","b":"underground reservoir","style":"conditional"},{"a":"magnificant cavern","d":"N","b":"riddle room","style":"normal"},{"a":"maintenance room","d":"S","b":"waiting room","style":"normal"},{"a":"manhole","d":"E","b":"under drain","style":"normal"},{"a":"manhole","d":"U","b":"fire station","style":"conditional"},{"a":"mine entrance","d":"N","b":"mine shaft","style":"normal"},{"a":"mine entrance","d":"S","b":"round room","style":"normal"},{"a":"mine entrance","d":"W","b":"mine room","style":"normal"},{"a":"mine room","d":"D","b":"deep hole","style":"normal"},{"a":"mine room","d":"E","b":"mine entrance","style":"normal"},{"a":"mine room","d":"S","b":"wide room","style":"normal"},{"a":"mine shaft","d":"E","b":"wide room","style":"normal"},{"a":"mine shaft","d":"N","b":"coal room","style":"normal"},{"a":"mine shaft","d":"S","b":"mine entrance","style":"normal"},{"a":"moss room","d":"E","b":"ice room","style":"normal"},{"a":"moss room","d":"S","b":"east end rainbow","style":"normal"},{"a":"mountain","d":"D","b":"cave below mountain","style":"normal"},{"a":"mountain","d":"W","b":"orchard","style":"normal"},{"a":"narrows","d":"E","b":"stream divide","style":"normal"},{"a":"narrows","d":"W","b":"stream grate","style":"normal"},{"a":"north forest","d":"S","b":"outside building","style":"normal"},{"a":"north forest","d":"S","b":"small building","style":"normal"},{"a":"north-south passage","d":"N","b":"cellar","style":"normal"},{"a":"north-south passage","d":"S","b":"curtain of light","style":"normal"},{"a":"oasis","d":"REST","b":"desert","style":"normal"},{"a":"orchard","d":"E","b":"mountain","style":"normal"},{"a":"orchard","d":"S","b":"fork in road","style":"normal"},{"a":"orchard","d":"W","b":"shed","style":"normal"},{"a":"out room","d":"S","b":"pedestal room","style":"normal"},{"a":"outer edge cavern","d":"S","b":"25 foot n/s canyon","style":"normal"},{"a":"outer edge cavern","d":"W","b":"debris room","style":"normal"},{"a":"outside building","d":"E","b":"small building","style":"normal"},{"a":"outside building","d":"FOLLOW STREAM","b":"wide stream","style":"normal"},{"a":"outside building","d":"IN","b":"small building","style":"normal"},{"a":"outside building","d":"N","b":"north forest","style":"normal"},{"a":"outside building","d":"S","b":"south forest","style":"normal"},{"a":"outside building","d":"W","b":"fork in road","style":"normal"},{"a":"padded room","d":"N","b":"stone all","style":"normal"},{"a":"padded room","d":"S","b":"hose room","style":"normal"},{"a":"paper room","d":"E","b":"intersecting corridors","style":"normal"},{"a":"paper room","d":"N","b":"giant room","style":"normal"},{"a":"paper room","d":"S","b":"pretty room","style":"normal"},{"a":"pedestal room","d":"D","b":"circular chamber (below the dome)","style":"conditional"},{"a":"pedestal room","d":"N","b":"out room","style":"normal"},{"a":"pedestal room","d":"U","b":"above dome","style":"conditional"},{"a":"pedestal room","d":"W","b":"east bank fissure","style":"normal"},{"a":"platform","d":"D","b":"corridor room 0","style":"variable"},{"a":"platform","d":"D","b":"train","style":"variable"},{"a":"platform","d":"S","b":"bag room","style":"variable"},{"a":"pretty room","d":"N","b":"paper room","style":"normal"},{"a":"pretty room","d":"S","b":"intersecting corridors","style":"normal"},{"a":"riddle room","d":"N","b":"curtain of light","style":"normal"},{"a":"riddle room","d":"S","b":"magnificant cavern","style":"normal"},{"a":"riddle room","d":"W","b":"echo room","style":"conditional"},{"a":"river room","d":"E","b":"dining room","style":"normal"},{"a":"river room","d":"W","b":"carpet room","style":"conditional"},{"a":"round room","d":"D","b":"chasm","style":"variable"},{"a":"round room","d":"D","b":"deep canyon","style":"variable"},{"a":"round room","d":"E","b":"chasm","style":"variable"},{"a":"round room","d":"E","b":"deep canyon","style":"variable"},{"a":"round room","d":"E","b":"deep ravine","style":"variable"},{"a":"round room","d":"E","b":"mine entrance","style":"variable"},{"a":"round room","d":"E","b":"temple","style":"variable"},{"a":"round room","d":"N","b":"chasm","style":"variable"},{"a":"round room","d":"N","b":"deep canyon","style":"variable"},{"a":"round room","d":"N","b":"deep ravine","style":"variable"},{"a":"round room","d":"N","b":"mine entrance","style":"variable"},{"a":"round room","d":"N","b":"temple","style":"variable"},{"a":"round room","d":"S","b":"chasm","style":"variable"},{"a":"round room","d":"S","b":"deep canyon","style":"variable"},{"a":"round room","d":"S","b":"deep ravine","style":"variable"},{"a":"round room","d":"S","b":"mine entrance","style":"variable"},{"a":"round room","d":"S","b":"temple","style":"variable"},{"a":"round room","d":"U","b":"chasm","style":"variable"},{"a":"round room","d":"U","b":"mine entrance","style":"variable"},{"a":"round room","d":"W","b":"chasm","style":"variable"},{"a":"round room","d":"W","b":"deep canyon","style":"variable"},{"a":"round room","d":"W","b":"deep ravine","style":"variable"},{"a":"round room","d":"W","b":"mine entrance","style":"variable"},{"a":"round room","d":"W","b":"temple","style":"variable"},{"a":"rumbling east/west","d":"E","b":"forked path","style":"normal"},{"a":"rumbling east/west","d":"W","b":"small pit","style":"normal"},{"a":"secret canyon","d":"E","b":"west bank fissure","style":"normal"},{"a":"secret canyon","d":"W","b":"tall e/w canyon","style":"normal"},{"a":"sedimentary rock","d":"E","b":"different mazes","style":"normal"},{"a":"shed","d":"E","b":"orchard","style":"normal"},{"a":"skeleton room","d":"S","b":"flashing room","style":"normal"},{"a":"skeleton room","d":"W","b":"armory","style":"normal"},{"a":"slippery room","d":"E","b":"lava room","style":"hazard"},{"a":"slippery room","d":"W","b":"forked path","style":"normal"},{"a":"small building","d":"D","b":"cellar","style":"conditional"},{"a":"small building","d":"E","b":"east forest","style":"normal"},{"a":"small building","d":"N","b":"north forest","style":"normal"},{"a":"small building","d":"S","b":"south forest","style":"normal"},{"a":"small building","d":"W","b":"outside building","style":"normal"},{"a":"small chamber","d":"W","b":"warm walls","style":"normal"},{"a":"small crawlway","d":"E","b":"west end vast hall","style":"normal"},{"a":"small crawlway","d":"U","b":"deep ravine","style":"normal"},{"a":"small crawlway","d":"W","b":"above dome","style":"normal"},{"a":"small pit","d":"E","b":"rumbling east/west","style":"normal"},{"a":"small pit","d":"N","b":"25 foot n/s canyon","style":"normal"},{"a":"small pit","d":"S","b":"underground reservoir","style":"normal"},{"a":"south forest","d":"N","b":"outside building","style":"normal"},{"a":"south forest","d":"N","b":"small building","style":"normal"},{"a":"spiral room","d":"D","b":"fire station","style":"drop"},{"a":"spiral room","d":"N","b":"hose room","style":"normal"},{"a":"splendid chamber","d":"W","b":"windy room","style":"normal"},{"a":"stalactite room","d":"D","b":"sedimentary rock","style":"drop"},{"a":"stalactite room","d":"N","b":"intersecting corridors","style":"normal"},{"a":"stone all","d":"E","b":"carpet room","style":"normal"},{"a":"stone all","d":"S","b":"padded room","style":"normal"},{"a":"stream divide","d":"N","b":"foggy mist","style":"normal"},{"a":"stream divide","d":"S","b":"wide stream","style":"normal"},{"a":"stream divide","d":"W","b":"narrows","style":"normal"},{"a":"stream grate","d":"D","b":"dining room","style":"conditional"},{"a":"stream grate","d":"E","b":"narrows","style":"normal"},{"a":"surface room","d":"N","b":"desert maze","style":"normal"},{"a":"tall e/w canyon","d":"D","b":"alcove","style":"normal"},{"a":"tall e/w canyon","d":"E","b":"secret canyon","style":"normal"},{"a":"tall e/w canyon","d":"N","b":"alcove","style":"normal"},{"a":"tall e/w canyon","d":"W","b":"end of canyon","style":"normal"},{"a":"temple","d":"E","b":"dinosaur room","style":"normal"},{"a":"temple","d":"N","b":"round room","style":"normal"},{"a":"temple","d":"W","b":"altar","style":"normal"},{"a":"top of rainbow","d":"E","b":"east end rainbow","style":"normal"},{"a":"top of rainbow","d":"W","b":"west end rainbow","style":"normal"},{"a":"top steep incline","d":"D","b":"egyptian tomb","style":"drop"},{"a":"top steep incline","d":"E","b":"anteroom","style":"normal"},{"a":"train","d":"OUT","b":"platform","style":"normal"},{"a":"troll room","d":"E","b":"cave below mountain","style":"normal"},{"a":"troll room","d":"N","b":"deep ravine","style":"normal"},{"a":"troll room","d":"S","b":"chasm","style":"normal"},{"a":"troll room","d":"W","b":"cellar","style":"normal"},{"a":"two pit room east","d":"D","b":"east pit","style":"drop"},{"a":"two pit room east","d":"E","b":"circular chamber","style":"normal"},{"a":"two pit room east","d":"S","b":"echo room","style":"normal"},{"a":"two pit room east","d":"W","b":"two pit room west","style":"normal"},{"a":"two pit room west","d":"D","b":"west pit","style":"normal"},{"a":"two pit room west","d":"E","b":"two pit room east","style":"normal"},{"a":"two pit room west","d":"W","b":"circular chamber","style":"normal"},{"a":"under drain","d":"U","b":"library","style":"conditional"},{"a":"under drain","d":"W","b":"manhole","style":"normal"},{"a":"underground reservoir","d":"N","b":"small pit","style":"normal"},{"a":"waiting room","d":"E","b":"dam","style":"normal"},{"a":"waiting room","d":"N","b":"maintenance room","style":"normal"},{"a":"warm walls","d":"E","b":"small chamber","style":"normal"},{"a":"warm walls","d":"N","b":"breath-taking view","style":"normal"},{"a":"warm walls","d":"S","b":"forked path","style":"normal"},{"a":"waterfall","d":"NEXT","b":"underground reservoir","style":"conditional"},{"a":"west bank fissure","d":"E","b":"east bank fissure","style":"conditional"},{"a":"west bank fissure","d":"W","b":"secret canyon","style":"normal"},{"a":"west end rainbow","d":"N","b":"round room","style":"normal"},{"a":"west end rainbow","d":"U","b":"top of rainbow","style":"hazard"},{"a":"west end vast hall","d":"E","b":"east end vast hall","style":"normal"},{"a":"west end vast hall","d":"N","b":"west long hall","style":"normal"},{"a":"west end vast hall","d":"S","b":"east long hall","style":"normal"},{"a":"west end vast hall","d":"W","b":"small crawlway","style":"normal"},{"a":"west long hall","d":"E","b":"east long hall","style":"normal"},{"a":"west long hall","d":"N","b":"east end vast hall","style":"normal"},{"a":"west long hall","d":"S","b":"west end vast hall","style":"normal"},{"a":"west pit","d":"U","b":"two pit room west","style":"normal"},{"a":"wide room","d":"N","b":"mine room","style":"normal"},{"a":"wide room","d":"W","b":"mine shaft","style":"normal"},{"a":"wide stream","d":"N","b":"stream divide","style":"normal"},{"a":"wide stream","d":"S","b":"outside building","style":"normal"},{"a":"windy room","d":"E","b":"splendid chamber","style":"normal"},{"a":"windy room","d":"N","b":"draft-up","style":"normal"},{"a":"windy room","d":"W","b":"egyptian tomb","style":"normal"},{"a":"oasis","d":"N","b":"desert maze","style":"normal"},{"a":"oasis","d":"E","b":"desert maze","style":"normal"},{"a":"oasis","d":"S","b":"desert maze","style":"normal"},{"a":"oasis","d":"W","b":"desert maze","style":"normal"},{"a":"oasis","d":"U","b":"desert maze","style":"normal"},{"a":"oasis","d":"D","b":"desert maze","style":"normal"},{"a":"train","d":"S","b":"platform","style":"conditional"},{"a":"eerie light room","d":"W","b":"alcove","style":"conditional"}],"updated":"29 Dec 2026","listed":148,"current":"carpet room","unreached":[["Hades","Listed in Help. No visit or route has been recorded."],["Victory!","The game continued with all 43 objects in the case at 1,000 points. The Dungeon Master rank appeared by 900. No victory screen was seen."],["Tomb","Listed separately from Egyptian Tomb, which has been visited. No route to Tomb has been verified."],["Tomb sub-chamber","Listed in Help. No confirmed route to this room."],["Entrance to hades","Listed in Help. ENTER HADES failed in Cave Below Mountain. The entrance location is unknown."]]}</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("map-data").textContent);
+const nodes = data.nodes;
+const regionNames = new Map(data.regions.map(region => [region.id, region.name]));
+const bySource = new Map(Object.keys(nodes).map(key => [key, []]));
+const byTarget = new Map(Object.keys(nodes).map(key => [key, []]));
+for (const edge of data.edges) {
+  bySource.get(edge.a).push(edge);
+  byTarget.get(edge.b).push(edge);
+}
+const svg = document.getElementById("map");
+const scene = document.getElementById("view");
+const routes = document.getElementById("routes");
+const rooms = document.getElementById("rooms");
+const mapHeading = document.getElementById("map-heading");
+const detail = document.getElementById("room-detail");
+const indexDialog = document.getElementById("index-dialog");
+const indexQuery = document.getElementById("index-query");
+const unreachedOnly = document.getElementById("unreached-only");
+const indexNotes = new Map(data.unreached.map(entry => [entry[0].toLowerCase(), entry[1]]));
+const styleNames = {normal:"", variable:"Variable", hazard:"Hazard", drop:"One-way", conditional:"Conditional"};
+const boxWidth = 154;
+const boxHeight = 59;
+const pitchX = 220;
+const pitchY = 122;
+const vectors = {N:[0,-1], S:[0,1], E:[1,0], W:[-1,0], NE:[1,-1], NW:[-1,-1], SE:[1,1], SW:[-1,1]};
+const directionOrder = ["N","E","S","W","NE","SE","SW","NW","U","D"];
+const ns = "http://www.w3.org/2000/svg";
+let selected = data.current;
+let activeRegion = nodes[selected].region;
+let scale = 1;
+let shiftX = 0;
+let shiftY = 0;
+let bounds;
+let drag = null;
+let suppressClick = false;
+
+function element(tag, attributes, string) {
+  const html = document.createElement(tag);
+  for (const [key,value] of Object.entries(attributes || {})) html.setAttribute(key,value);
+  if (string !== undefined) html.textContent = string;
+  return html;
+}
+function mark(tag, attributes, string) {
+  const graphic = document.createElementNS(ns,tag);
+  for (const [key,value] of Object.entries(attributes || {})) graphic.setAttribute(key,value);
+  if (string !== undefined) graphic.textContent = string;
+  return graphic;
+}
+function centre(node) {
+  return {x:node.x*pitchX,y:node.y*pitchY};
+}
+function facing(a,b) {
+  const dx = b.x-a.x, dy = b.y-a.y;
+  return Math.abs(dx) >= Math.abs(dy) ? (dx < 0 ? "W" : "E") : (dy < 0 ? "N" : "S");
+}
+function sideAt(node, target, moves) {
+  const natural = facing(centre(node),centre(target));
+  if (moves.includes(natural)) return natural;
+  return moves.find(move => Object.hasOwn(vectors,move)) || natural;
+}
+function port(node, side, spread) {
+  const point = centre(node), [x,y] = vectors[side];
+  const offset = y === 0 ? 13 : x === 0 ? 24 : 0;
+  return {x:point.x+x*boxWidth/2+(x===0 ? spread*offset : 0),
+          y:point.y+y*boxHeight/2+(y===0 ? spread*offset : 0)};
+}
+function extend(point, side, distance) {
+  const [dx,dy] = vectors[side];
+  return {x:point.x+dx*distance,y:point.y+dy*distance};
+}
+function cardBlocks(p,q,nearby) {
+  return nearby.some(node => {
+    const c = centre(node);
+    const left = c.x-boxWidth/2-8, right = c.x+boxWidth/2+8;
+    const top = c.y-boxHeight/2-8, bottom = c.y+boxHeight/2+8;
+    if (p.y === q.y) return p.y > top && p.y < bottom && Math.max(p.x,q.x) > left && Math.min(p.x,q.x) < right;
+    if (p.x === q.x) return p.x > left && p.x < right && Math.max(p.y,q.y) > top && Math.min(p.y,q.y) < bottom;
+    return false;
+  });
+}
+function routedPath(start,aSide,end,bSide,nearby) {
+  const a = extend(start,aSide,24), b = extend(end,bSide,24);
+  const xMiddle = (a.x+b.x)/2, yMiddle = (a.y+b.y)/2;
+  const candidates = [
+    [a,{x:b.x,y:a.y},b], [a,{x:a.x,y:b.y},b],
+    [a,{x:xMiddle,y:a.y},{x:xMiddle,y:b.y},b],
+    [a,{x:a.x,y:yMiddle},{x:b.x,y:yMiddle},b]
+  ];
+  for (const x of [Math.min(a.x,b.x)-35,Math.max(a.x,b.x)+35]) candidates.push([a,{x,y:a.y},{x,y:b.y},b]);
+  for (const y of [Math.min(a.y,b.y)-35,Math.max(a.y,b.y)+35]) candidates.push([a,{x:a.x,y},{x:b.x,y},b]);
+  let best = candidates[2], min = Infinity;
+  for (const candidate of candidates) {
+    let length = 0, crossings = 0;
+    for (let i=1;i<candidate.length;i++) {
+      const p=candidate[i-1], q=candidate[i];
+      length += Math.abs(q.x-p.x)+Math.abs(q.y-p.y);
+      if (cardBlocks(p,q,nearby)) crossings++;
+    }
+    const cost = length + candidate.length*6 + crossings*2000;
+    if (cost < min) { min=cost; best=candidate; }
+  }
+  return [start,...best,end];
+}
+function directionText(moves) {
+  if (!moves.length) return "";
+  const compass = moves.filter(move => directionOrder.includes(move));
+  if (compass.length > 2) return "VAR";
+  if (compass.length) return directionOrder.filter(move => compass.includes(move)).join("·");
+  return moves[0] === "WALK THROUGH CURTAIN" ? "THROUGH" : moves[0] === "CRAWL INTO HOLE" ? "CRAWL" : moves[0];
+}
+function routeStyles(pair) {
+  const types = [...pair.ab,...pair.ba].map(edge => edge.style);
+  return ["hazard","drop","conditional","variable"].find(type => types.includes(type)) || "normal";
+}
+function addRouteLabel(group,port,side,text) {
+  if (!text) return;
+  const middle = extend(port,side,19);
+  const dx = (side === "N" || side === "S") ? 15 : 0;
+  const dy = (side === "E" || side === "W") ? -9 : 0;
+  group.append(mark("text",{class:"route-label",x:middle.x+dx,y:middle.y+dy},text));
+}
+function addName(group,node) {
+  const point = centre(node);
+  const fullName = node.name;
+  const splitPoint = fullName.length > 19 ? fullName.lastIndexOf(" ",17) : -1;
+  const names = splitPoint > 0 ? [fullName.slice(0,splitPoint),fullName.slice(splitPoint+1)] : [fullName];
+  const hasItem = node.items.length > 0;
+  const margin = names.length > 1 ? (hasItem ? -13 : -3) : (hasItem ? -4 : 5);
+  names.forEach((part,index) => group.append(mark("text",{class:"node-title",x:point.x,y:point.y+margin+16*index},part)));
+  if (hasItem) {
+    const suffix = node.items.length > 1 ? " +" + (node.items.length-1) : "";
+    const label = node.items[0].length > 20 ? node.items[0].slice(0,18)+"…" : node.items[0];
+    group.append(mark("text",{class:"node-item",x:point.x,y:point.y+margin+16*names.length},label+suffix));
+  }
+}
+function renderRegion(initial) {
+  const points = Object.entries(nodes).filter(([,node]) => node.region === activeRegion);
+  const visible = new Map(points);
+  const groups = new Map();
+  for (const edge of data.edges) {
+    if (!visible.has(edge.a) || !visible.has(edge.b)) continue;
+    const [a,b] = [edge.a,edge.b].sort();
+    const id = a + "|" + b;
+    if (!groups.has(id)) groups.set(id,{a,b,ab:[],ba:[]});
+    groups.get(id)[a===edge.a ? "ab" : "ba"].push(edge);
+  }
+  routes.replaceChildren();
+  rooms.replaceChildren();
+  const uses = new Map();
+  for (const pair of groups.values()) {
+    const a = nodes[pair.a], b = nodes[pair.b];
+    pair.aSide = sideAt(a,b,pair.ab.map(edge => edge.d));
+    pair.bSide = sideAt(b,a,pair.ba.map(edge => edge.d));
+    for (const key of [pair.a+"|"+pair.aSide,pair.b+"|"+pair.bSide]) {
+      if (!uses.has(key)) uses.set(key,[]);
+      uses.get(key).push(pair);
+    }
+  }
+  for (const pair of groups.values()) {
+    const a = nodes[pair.a], b = nodes[pair.b];
+    const portsA=uses.get(pair.a+"|"+pair.aSide), portsB=uses.get(pair.b+"|"+pair.bSide);
+    const spreadA = portsA.length===1 ? 0 : (portsA.indexOf(pair)*2)/(portsA.length-1)-1;
+    const spreadB = portsB.length===1 ? 0 : (portsB.indexOf(pair)*2)/(portsB.length-1)-1;
+    const aPort=port(a,pair.aSide,spreadA), bPort=port(b,pair.bSide,spreadB);
+    const others=points.filter(([key])=>key!==pair.a && key!==pair.b).map(([,item])=>item);
+    const coords=routedPath(aPort,pair.aSide,bPort,pair.bSide,others);
+    const polyline=mark("polyline",{class:"line",points:coords.map(p=>p.x+","+p.y).join(" ")});
+    if (pair.ab.length) polyline.setAttribute("marker-end","url(#arrow)");
+    if (pair.ba.length) polyline.setAttribute("marker-start","url(#arrow)");
+    const group = mark("g",{class:"route "+routeStyles(pair),"data-a":pair.a,"data-b":pair.b});
+    group.append(polyline);
+    addRouteLabel(group,aPort,pair.aSide,directionText(pair.ab.map(edge=>edge.d)));
+    addRouteLabel(group,bPort,pair.bSide,directionText(pair.ba.map(edge=>edge.d)));
+    routes.append(group);
+  }
+  for (const [key,node] of points) {
+    const centrePoint = centre(node);
+    const outgoing = bySource.get(key);
+    const cross = outgoing.some(edge=>nodes[edge.b].region!==activeRegion);
+    const classes = ["room"];
+    if (node.items.length) classes.push("interest");
+    if (node.hazard) classes.push("hazard");
+    if (key === data.current) classes.push("current");
+    const label = node.name + (node.items.length ? ", "+node.items.join(", ") : "");
+    const group=mark("g",{class:classes.join(" "),"data-room":key,role:"button",tabindex:"0","aria-label":label,"aria-pressed":"false"});
+    group.append(mark("rect",{class:"tile",x:centrePoint.x-boxWidth/2,y:centrePoint.y-boxHeight/2,width:boxWidth,height:boxHeight,rx:6}));
+    addName(group,node);
+    if (cross) group.append(mark("text",{class:"node-mark",x:centrePoint.x+boxWidth/2-10,y:centrePoint.y-boxHeight/2+15},"↗"));
+    if (node.hazard) group.append(mark("text",{class:"node-mark alert",x:centrePoint.x-boxWidth/2+11,y:centrePoint.y-boxHeight/2+15},"!"));
+    if (key===data.current) group.append(mark("text",{class:"node-mark current",x:centrePoint.x-boxWidth/2+11,y:centrePoint.y-boxHeight/2+15},"●"));
+    group.addEventListener("click",()=>{ if (!suppressClick) selectRoom(key,false); });
+    group.addEventListener("keydown",event=>{ if (event.key==="Enter" || event.key===" ") { event.preventDefault(); selectRoom(key,false); } });
+    rooms.append(group);
+  }
+  const zoomMargin = 94;
+  const xs = points.map(([,node])=>centre(node).x), ys = points.map(([,node])=>centre(node).y);
+  bounds={left:Math.min(...xs)-boxWidth/2-zoomMargin,right:Math.max(...xs)+boxWidth/2+zoomMargin,
+          top:Math.min(...ys)-boxHeight/2-zoomMargin,bottom:Math.max(...ys)+boxHeight/2+zoomMargin};
+  mapHeading.textContent=regionNames.get(activeRegion);
+  svg.setAttribute("aria-label",regionNames.get(activeRegion)+", "+points.length+" mapped rooms");
+  for (const btn of document.querySelectorAll("#regions button")) btn.setAttribute("aria-pressed",String(btn.dataset.region===activeRegion));
+  fitMap(initial);
+}
+function updateView() {
+  const width=svg.clientWidth, height=svg.clientHeight;
+  if (!width || !height) return;
+  svg.setAttribute("viewBox",[0,0,width,height].join(" "));
+  scene.setAttribute("transform","translate("+shiftX+" "+shiftY+") scale("+scale+")");
+  document.getElementById("zoom-value").textContent=Math.round(scale*100)+"%";
+}
+function fitMap(initial) {
+  const width=svg.clientWidth, height=svg.clientHeight;
+  if (!width || !height || !bounds) return;
+  scale=Math.min(width/(bounds.right-bounds.left),height/(bounds.bottom-bounds.top),1.28)*.99;
+  let focus={x:(bounds.left+bounds.right)/2,y:(bounds.top+bounds.bottom)/2};
+  if (initial && scale<(width<600 ? .60 : .64)) {
+    scale=width<600 ? .60 : .64;
+    if (nodes[selected].region===activeRegion) focus=centre(nodes[selected]);
+  }
+  shiftX=width/2-focus.x*scale;
+  shiftY=height/2-focus.y*scale;
+  if (initial && (bounds.right-bounds.left)*scale>width) {
+    shiftX=Math.min(-bounds.left*scale,Math.max(width-bounds.right*scale,shiftX));
+  }
+  updateView();
+}
+function zoomBy(factor,x,y) {
+  const next = Math.max(.19,Math.min(3.2,scale*factor));
+  shiftX = x-(x-shiftX)*next/scale;
+  shiftY = y-(y-shiftY)*next/scale;
+  scale=next;
+  updateView();
+}
+function selectRoom(key,focal) {
+  if (!nodes[key]) return;
+  selected=key;
+  if (nodes[key].region!==activeRegion) {
+    activeRegion=nodes[key].region;
+    renderRegion(true);
+  }
+  if (focal && svg.clientWidth < 600) {
+    const focus=centre(nodes[key]);
+    scale=Math.max(.65,scale);
+    shiftX=svg.clientWidth/2-focus.x*scale;
+    shiftY=svg.clientHeight/2-focus.y*scale;
+    updateView();
+  }
+  renderDetail();
+}
+function groupExits(edges, incoming) {
+  const groups = new Map();
+  for (const edge of edges) {
+    const target = incoming ? edge.a : edge.b;
+    const key = target+"|"+edge.style;
+    if (!groups.has(key)) groups.set(key,{target,style:edge.style,commands:[]});
+    groups.get(key).commands.push(edge.d);
+  }
+  return [...groups.values()];
+}
+function drawRoutes(title, edges, incoming) {
+  if (!edges.length) return;
+  detail.append(element("h3",{class:"detail-heading"},title));
+  const list=element("div",{class:"route-list"});
+  for (const route of groupExits(edges,incoming)) {
+    const target=nodes[route.target];
+    const cross=target.region!==activeRegion;
+    const button=element("button",{class:"route-button "+route.style,type:"button"});
+    const suffix = cross ? "↗" : styleNames[route.style];
+    button.append(element("code",{},route.commands.join(" / ")),element("span",{class:"target-name"},target.name),element("small",{},suffix));
+    if (cross) button.setAttribute("title",regionNames.get(target.region));
+    button.addEventListener("click",()=>selectRoom(route.target,true));
+    list.append(button);
+  }
+  detail.append(list);
+}
+function renderDetail() {
+  for (const room of rooms.children) {
+    const active=room.dataset.room===selected;
+    room.classList.toggle("selected",active);
+    room.setAttribute("aria-pressed",String(active));
+  }
+  for (const route of routes.children) {
+    route.classList.toggle("emphasis",route.dataset.a===selected||route.dataset.b===selected);
+  }
+  const node=nodes[selected];
+  detail.replaceChildren();
+  detail.append(element("p",{class:"room-kicker"},selected===data.current ? "Last recorded position" : regionNames.get(node.region)));
+  detail.append(element("h2",{},node.name));
+  if (node.details) detail.append(element("p",{class:"location-note"},node.details));
+  if (node.items.length) {
+    detail.append(element("h3",{class:"detail-heading"},"Items and features"));
+    const list=element("ul",{class:"items"});
+    for (const item of node.items) list.append(element("li",{},item));
+    detail.append(list);
+  }
+  const exits=bySource.get(selected);
+  if (!exits.length) detail.append(element("p",{class:"no-route"},"No exit recorded."));
+  drawRoutes("Observed exits",exits,false);
+  const incoming=byTarget.get(selected).filter(edge=>!exits.some(exit=>exit.b===edge.a));
+  drawRoutes("Other recorded ways in",incoming,true);
+}
+for (const region of data.regions) {
+  const button=element("button",{type:"button",class:"tab","data-region":region.id},region.name);
+  button.addEventListener("click",()=>{
+    if (activeRegion===region.id) return;
+    activeRegion=region.id;
+    selected=Object.keys(nodes).find(key=>nodes[key].region===activeRegion);
+    if (nodes[data.current].region===activeRegion) selected=data.current;
+    renderRegion(true);
+    renderDetail();
+  });
+  document.getElementById("regions").append(button);
+}
+document.getElementById("zoom-out").addEventListener("click",()=>zoomBy(1/1.25,svg.clientWidth/2,svg.clientHeight/2));
+document.getElementById("zoom-in").addEventListener("click",()=>zoomBy(1.25,svg.clientWidth/2,svg.clientHeight/2));
+document.getElementById("fit").addEventListener("click",()=>fitMap(false));
+svg.addEventListener("wheel",event=>{
+  event.preventDefault();
+  const rect=svg.getBoundingClientRect();
+  zoomBy(event.deltaY<0 ? 1.12 : 1/1.12,event.clientX-rect.left,event.clientY-rect.top);
+},{passive:false});
+svg.addEventListener("pointerdown",event=>{
+  if (event.button!==0) return;
+  suppressClick=false;
+  drag={id:event.pointerId,x:event.clientX,y:event.clientY,startX:shiftX,startY:shiftY,active:false};
+});
+svg.addEventListener("pointermove",event=>{
+  if (!drag || event.pointerId!==drag.id) return;
+  const dx=event.clientX-drag.x, dy=event.clientY-drag.y;
+  if (!drag.active && Math.hypot(dx,dy)<5) return;
+  if (!drag.active) {
+    svg.setPointerCapture(event.pointerId);
+    drag.active=true;
+    svg.classList.add("dragging");
+  }
+  suppressClick=true;
+  shiftX=drag.startX+dx;
+  shiftY=drag.startY+dy;
+  updateView();
+});
+function endDrag(event) {
+  if (!drag || drag.id!==event.pointerId) return;
+  if (svg.hasPointerCapture(event.pointerId)) svg.releasePointerCapture(event.pointerId);
+  drag=null;
+  svg.classList.remove("dragging");
+}
+svg.addEventListener("pointerup",endDrag);
+svg.addEventListener("pointercancel",endDrag);
+svg.addEventListener("pointerleave",event=>{if(drag&&!drag.active)endDrag(event);});
+const normalize = name => name.trim().toLowerCase();
+const listNames = [...new Set([...Object.values(nodes).map(node=>node.name),...data.index.map(([,name])=>nodes[normalize(name)]?.name||name)])].sort((a,b)=>a.localeCompare(b));
+for (const name of listNames) document.getElementById("room-names").append(element("option",{value:name}));
+document.getElementById("room-find").addEventListener("submit",event=>{
+  event.preventDefault();
+  const value=normalize(document.getElementById("query").value);
+  if (!value) return;
+  const key=Object.hasOwn(nodes,value) ? value : Object.keys(nodes).find(name=>name.startsWith(value)) || Object.keys(nodes).find(name=>name.includes(value));
+  const status=document.getElementById("find-status");
+  if (key) { status.textContent=""; selectRoom(key,true); return; }
+  const exact=data.index.find(([,name])=>normalize(name).includes(value));
+  if (exact) {
+    indexQuery.value=exact[1];
+    unreachedOnly.checked=false;
+    updateIndex();
+    indexDialog.showModal();
+    status.textContent="";
+  } else { status.textContent="No matching room name."; }
+});
+function updateIndex() {
+  const search=normalize(indexQuery.value);
+  const index=document.getElementById("index-list");
+  index.replaceChildren();
+  for (const [id,title] of data.index) {
+    const key=normalize(title);
+    const known=nodes[key];
+    if (search && !key.includes(search) && String(id)!==search) continue;
+    if (known && unreachedOnly.checked) continue;
+    const row=element("li",{"data-index-room":id});
+    row.append(element("span",{class:"index-id"},id));
+    if (key==="circular chamber") {
+      const options=element("div",{class:"room-options"});
+      for (const [roomId,label] of [["circular chamber","By the pits"],["circular chamber (below the dome)","Below the dome"]]) {
+        const button=element("button",{type:"button"},label);
+        button.addEventListener("click",()=>{indexDialog.close();selectRoom(roomId,true);});
+        options.append(button);
+      }
+      row.append(options);
+    } else if (known) {
+      const button=element("button",{type:"button"},known.name);
+      button.addEventListener("click",()=>{indexDialog.close();selectRoom(key,true);});
+      row.append(button);
+    } else { row.append(element("span",{},title)); }
+    row.append(element("small",{},key==="circular chamber" ? "Name recorded twice" : known ? "Mapped" : "Unreached"));
+    const notes=indexNotes.get(key);
+    if (notes) row.append(element("p",{class:"index-note"},notes));
+    index.append(row);
+  }
+  if (!index.children.length) index.append(element("li",{},"No matching room."));
+}
+indexQuery.addEventListener("input",updateIndex);
+unreachedOnly.addEventListener("change",updateIndex);
+document.getElementById("show-index").addEventListener("click",()=>{
+  indexQuery.value="";
+  unreachedOnly.checked=false;
+  updateIndex();
+  indexDialog.showModal();
+});
+renderRegion(true);
+renderDetail();
+let size=[svg.clientWidth,svg.clientHeight];
+new ResizeObserver(()=>{
+  const next=[svg.clientWidth,svg.clientHeight];
+  if (size[0]!==next[0] || size[1]!==next[1]) { size=next; fitMap(true); }
+}).observe(svg);
+</script>
+</body>
+</html>
