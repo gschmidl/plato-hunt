@@ -16,7 +16,7 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 - blocked: down, east, up, west
 
 ## Above dome
-- down -> Pedestal room (188)
+- down -> Pedestal room (189)
 - east -> Small crawlway (131)
 - jump -> *DEATH: fall* (1)
 - score -> *DEATH: thief* (1)
@@ -129,7 +129,7 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 
 ## Cellar
 - abandon every hope -> *DEATH* (1)
-- east -> Troll room (948)
+- east -> Troll room (950)
 - kill me -> *DEATH* (1)
 - score -> Troll room (1)
 - south -> North-south passage (759), *DEATH: grue* (1)
@@ -246,10 +246,10 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 - blocked: down, east, up, west
 
 ## Dam
-- down -> Deep ravine (244)
+- down -> Deep ravine (245)
 - jump -> *DEATH: fall* (1)
 - south -> Cave below mountain (23)
-- west -> Waiting room (283)
+- west -> Waiting room (287)
 - blocked: east, north, up
 
 ## Dark-room
@@ -281,12 +281,12 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 
 ## Deep ravine
 - I see the light -> Troll room (1)
-- down -> Small crawlway (238)
+- down -> Small crawlway (239)
 - kill thief with knife -> *DEATH: thief* (1)
 - kill thief with sword -> *DEATH: thief* (2)
 - score -> Outside building (1)
 - south -> Troll room (544)
-- up -> Dam (245), Deep ravine (1) ?
+- up -> Dam (247), Deep ravine (1) ?
 - west -> Round room (1145)
 - blocked: east, north
 
@@ -538,7 +538,7 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 ## Maintenance room
 - out -> Waiting room (1)
 - replenish gas can -> *DEATH: drowned* (1)
-- south -> Waiting room (278)
+- south -> Waiting room (281)
 - blocked: down, east, north, up, west
 
 ## Manhole
@@ -651,7 +651,7 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 
 ## Pedestal room
 - down -> Circular chamber (below the dome) (113)
-- north -> Out room (36)
+- north -> Out room (37)
 - up -> Above dome (71)
 - west -> East bank fissure (87)
 - blocked: east, south
@@ -735,7 +735,7 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 - abandon every hope -> *DEATH* (2)
 - commit suicide -> *DEATH* (1)
 - cough -> South forest (1)
-- down -> Cellar (329), South forest (1) ?, North forest (1) ?
+- down -> Cellar (331), South forest (1) ?, North forest (1) ?
 - ears -> East forest (1)
 - east -> East forest (380), Small building (19)
 - exist -> Outside building (1)
@@ -765,7 +765,7 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 ## Small crawlway
 - east -> West end vast hall (160)
 - up -> Deep ravine (117)
-- west -> Above dome (255)
+- west -> Above dome (256)
 - blocked: down, north, south
 
 ## Small pit
@@ -866,7 +866,7 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 - abandon every hope -> *DEATH* (1)
 - east -> Cave below mountain (88), Troll room (1) ?
 - fie -> Deep ravine (1)
-- north -> Deep ravine (704)
+- north -> Deep ravine (706)
 - south -> Chasm (317), Troll room (2) ?
 - up -> *DEATH: troll* (1)
 - west -> Cellar (756), Troll room (2) ?, *DEATH: troll* (1)
@@ -900,8 +900,8 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 - blocked: down, east, south, up, west
 
 ## Waiting room
-- east -> Dam (279)
-- north -> Maintenance room (280)
+- east -> Dam (282)
+- north -> Maintenance room (284)
 - blocked: down, south, up, west
 
 ## Warm walls

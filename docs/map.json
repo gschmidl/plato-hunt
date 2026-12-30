@@ -40,7 +40,7 @@
   ],
   "exits": {
    "down": {
-    "Pedestal room": 188
+    "Pedestal room": 189
    },
    "east": {
     "Small crawlway": 131
@@ -403,7 +403,7 @@
     "*DEATH*": 1
    },
    "east": {
-    "Troll room": 948
+    "Troll room": 950
    },
    "kill me": {
     "*DEATH*": 1
@@ -783,7 +783,7 @@
   ],
   "exits": {
    "down": {
-    "Deep ravine": 244
+    "Deep ravine": 245
    },
    "jump": {
     "*DEATH: fall*": 1
@@ -792,7 +792,7 @@
     "Cave below mountain": 23
    },
    "west": {
-    "Waiting room": 283
+    "Waiting room": 287
    }
   }
  },
@@ -895,7 +895,7 @@
     "Troll room": 1
    },
    "down": {
-    "Small crawlway": 238
+    "Small crawlway": 239
    },
    "kill thief with knife": {
     "*DEATH: thief*": 1
@@ -910,7 +910,7 @@
     "Troll room": 544
    },
    "up": {
-    "Dam": 245,
+    "Dam": 247,
     "Deep ravine": 1
    },
    "west": {
@@ -1726,7 +1726,7 @@
     "*DEATH: drowned*": 1
    },
    "south": {
-    "Waiting room": 278
+    "Waiting room": 281
    }
   }
  },
@@ -2087,7 +2087,7 @@
     "Circular chamber (below the dome)": 113
    },
    "north": {
-    "Out room": 36
+    "Out room": 37
    },
    "up": {
     "Above dome": 71
@@ -2372,7 +2372,7 @@
     "South forest": 1
    },
    "down": {
-    "Cellar": 329,
+    "Cellar": 331,
     "North forest": 1,
     "South forest": 1
    },
@@ -2477,7 +2477,7 @@
     "Deep ravine": 117
    },
    "west": {
-    "Above dome": 255
+    "Above dome": 256
    }
   }
  },
@@ -2800,7 +2800,7 @@
     "Deep ravine": 1
    },
    "north": {
-    "Deep ravine": 704
+    "Deep ravine": 706
    },
    "south": {
     "Chasm": 317,
@@ -2909,10 +2909,10 @@
   ],
   "exits": {
    "east": {
-    "Dam": 279
+    "Dam": 282
    },
    "north": {
-    "Maintenance room": 280
+    "Maintenance room": 284
    }
   }
  },

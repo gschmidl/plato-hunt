@@ -1,6 +1,6 @@
 # PLATO Adventure: condensed play log
 
-Made from the full log (1,577,793 lines, 112,939 commands). Each text appears once per room; ×n = how often it came, L = line of its first occurrence in the full log.
+Made from the full log (1,578,508 lines, 113,039 commands). Each text appears once per room; ×n = how often it came, L = line of its first occurrence in the full log.
 
 A command the game doesn't understand gets one of these replies at random: Huh? / I'm still confused. / I'm sure you can come up with something better. / Pardon me? / Please, I have a limited vocabulary. / Sorry, but I don't understand. / That's silly. / You must be kidding. Such commands are only listed by name.
 
@@ -72,7 +72,7 @@ You are at the periphery of a large dome, which forms the ceiling of another roo
 
 **Moves:**
 
-- `down`: -> Pedestal room (×188, L534260) / You can't go that way! (×7, L82997)
+- `down`: -> Pedestal room (×189, L534260) / You can't go that way! (×7, L82997)
 - `east`: -> Small crawlway (×131, L8333) / ea (L775455) / -> West end vast hall (L775756) / You can't go that way! east -> West end vast hall (L776035)
 - `north`: You can't go that way! (L82898)
 - `south`: You can't go that way! (L82931)
@@ -104,7 +104,7 @@ You are at the periphery of a large dome, which forms the ceiling of another roo
 - `tie lamp`: You can't tie a do smlist(tn1) (L776105)
 - `tie rope`: You don't have the coil or rope! (×2, L476812) / The rope is now firmly tied to the railing and drops to within 10 feet of the floor below. (L776148)
 - `tie rope around railing`: You don't have the coil or rope! (L476817)
-- `tie rope to railing`: The rope is now firmly tied to the railing and drops to within 10 feet of the floor below. (×111, L534255) / You don't have the coil or rope! (×2, L476807)
+- `tie rope to railing`: The rope is now firmly tied to the railing and drops to within 10 feet of the floor below. (×112, L534255) / You don't have the coil or rope! (×2, L476807)
 - `tie sword`: You can't tie a do smlist(tn1) (L776100)
 - `turn on lamp`: Your gas lamp is already lit! (L1230708)
 - `untie brick`: You can't untie a brick (L776120)
@@ -893,7 +893,7 @@ You are in the wine cellar below the house. There is a open trap door in the cei
 **Moves:**
 
 - `down`: You can't go that way! (×2, L241309)
-- `east`: -> Troll room (×941, L544) / -> (in the dark) (×2, L122938)
+- `east`: -> Troll room (×943, L544) / -> (in the dark) (×2, L122938)
 - `north`: You can't go that way! (×6, L44083)
 - `score`: -> Troll room (L1469)
 - `south`: -> North-south passage (×753, L10150) / -> (in the dark) (×3, L241870)
@@ -1849,19 +1849,19 @@ You are on top of flood control dam #3. To the west is an exit to what appears t
 
 **Also seen in its text:**
 
-- The bubble is glowing softly. (×170, L7442)
+- The bubble is glowing softly. (×172, L7442)
 - There is a small brass bell here. (×5, L806996)
 - Your lamp is out! (L44182)
 - Your lamp is getting dimmer. (L1535281)
 
 **Moves:**
 
-- `down`: -> Deep ravine (×240, L7508)
+- `down`: -> Deep ravine (×241, L7508)
 - `east`: You can't go that way! (×4, L112760)
 - `north`: You can't go that way! (×8, L112661) / -> Maintenance room (L789074)
 - `south`: -> Cave below mountain (×23, L18208)
 - `up`: You can't go that way! (×5, L112859)
-- `west`: -> Waiting room (×271, L7178) / -> (in the dark) (×2, L44215)
+- `west`: -> Waiting room (×275, L7178) / -> (in the dark) (×2, L44215)
 
 **Commands with a real reply:**
 
@@ -1888,7 +1888,7 @@ You are on top of flood control dam #3. To the west is an exit to what appears t
 - `turn bolt with lamp`: you can't turn a bolt with a gas lamp! (L776198)
 - `turn bolt with rod`: you can't turn a bolt with a rusty rod! (×2, L496247)
 - `turn bolt with sword`: you can't turn a bolt with a large sword! (×2, L496348)
-- `turn bolt with wrench`: The bolt turns slowly under your weight. From below you hear the sounds of rushing water. (×149, L7475) / A good attempt, but the bolt won't budge. (×12, L356489)
+- `turn bolt with wrench`: The bolt turns slowly under your weight. From below you hear the sounds of rushing water. (×151, L7475) / A good attempt, but the bolt won't budge. (×12, L356489)
 - `turn off lamp`: Your gas lamp is now ! (×42, L284380)
 - `turn on lamp`: Done. (×42, L284413) / Your gas lamp is already lit! (L288524)
 - `type`: But there is nothing to take! (L387035)
@@ -2088,12 +2088,12 @@ You are in a deep ravine at the base of a dam. There are pathways going up, sout
 
 **Moves:**
 
-- `down`: -> Small crawlway (×237, L7541) / You can't go that way! (×20, L239197) / -> (in the dark) (L492648) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (L1071660)
+- `down`: -> Small crawlway (×238, L7541) / You can't go that way! (×20, L239197) / -> (in the dark) (L492648) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (L1071660)
 - `east`: You can't go that way! (×8, L112496)
 - `i see the light`: -> Troll room (L1074330)
 - `north`: You can't go that way! (×6, L112397) / -> Deep canyon (L782161)
 - `south`: -> Troll room (×541, L9952)
-- `up`: -> Dam (×241, L44182) / -> Deep ravine (L356524)
+- `up`: -> Dam (×243, L44182) / -> Deep ravine (L356524)
 - `west`: -> Round room (×1131, L8399) / we (L782157) / -> (in the dark) (L818524) / we [typed, not yet sent] we (L917941)
 
 **Commands with a real reply:**
@@ -4223,7 +4223,7 @@ You are in what appears to have been the maintenance room for the dam, judging b
 
 **Also seen in its text:**
 
-- The water level is now up to your ankles. (×10, L136634)
+- The water level is now up to your ankles. (×12, L136634)
 - The water level is now up to your hips. (×4, L789862)
 - The water level is now up to your shins. (×2, L146396)
 - The water level is now up to your waist. (L136767)
@@ -4236,13 +4236,13 @@ You are in what appears to have been the maintenance room for the dam, judging b
 - `east`: You can't go that way! (×4, L113453) / -> Dam (L778868) / Waiting room This room appears to have been the waiting room for groups touring the dam. There is an exit to the north marked PRIVATE, and an exit to the east. east -------------------- screen erased -------------------- (L778868)
 - `north`: You can't go that way! (×4, L113354)
 - `out`: -> Waiting room (L439540)
-- `south`: -> Waiting room (×263, L7409) / The water level is now up to your shins. -> Waiting room (×2, L789816) / The water level is now up to your shins. h -> Waiting room (×2, L798238) / s (L778864) / The water level is now up to your waist. uth -> Waiting room (L789886)
+- `south`: -> Waiting room (×266, L7409) / The water level is now up to your shins. -> Waiting room (×2, L789816) / The water level is now up to your shins. h -> Waiting room (×2, L798238) / s (L778864) / The water level is now up to your waist. uth -> Waiting room (L789886)
 - `up`: You can't go that way! (×4, L113519)
 - `west`: You can't go that way! (×4, L113486)
 
 **Commands with a real reply:**
 
-- `(between commands)`: The water level is now up to your shins. The water level is now up to your hips. The water level is now up to your waist. The water level is now up to your chest. The water level is now (L1577254)
+- `(between commands)`: The water level is now up to your shins. The water level is now up to your hips. The water level is now up to your waist. The water level is now (×2, L1578033) / Nothing happens. The water level is now (×2, L1578046) / There is now a clight hum coming from below you. The water level is now (×2, L1578054) / The water level is now up to your shins. The water level is now up to your hips. The water level is now up to your waist. The water level is now up to your chest. The water level is now (L1577254) / Pushing it again does nothing. The water level is now (L1578067)
 - `dig with shovel`: You must be kidding. The water level is now up to your hips. (L488488)
 - `dip cup in water`: You must be kidding. The water level is now up to your shins. (L385311)
 - `drop can`: There is a small gas can sitting here. (×3, L1535341)
@@ -4266,11 +4266,11 @@ You are in what appears to have been the maintenance room for the dam, judging b
 - `move chests`: Move what? (L441613)
 - `open chests`: Open what? (L441617)
 - `pour gas can`: The water level is now over your head. (L178874)
-- `push blue button`: Click. (×58, L18076) / Click. The water level is now up to your ankles. (×28, L476732) / The water level is now up to your ankles. Click. (×23, L497741) / The water level is now up to your ankles. n Click. (×18, L552949) / The water level is now up to your shins. (×6, L7376) / The water level is now up to your ankles. ton Click. (×6, L932513) / That button has already been pushed. Pushing it again does nothing. (×4, L199101) / The water level is now up to your ankles. tton Click. (×4, L836728) / The water level is now up to your ankles. on Click. (×4, L998893) / Click. The water level is now up to your shins. (×2, L382761) / The water level is now up to your ankles. utton Click. (×2, L844315) / The water level is now up to your neck. (L84006) / The water level is now up to your ankles. blue button Click. The water level is now up to your shins. (L1066021)
-- `push brown button`: Nothing happens. (×127, L7310) / The water level is now up to your waist. (L83940) / That button has already been pushed. Pushing it again does nothing. (L199893)
+- `push blue button`: Click. (×60, L18076) / Click. The water level is now up to your ankles. (×28, L476732) / The water level is now up to your ankles. Click. (×23, L497741) / The water level is now up to your ankles. n Click. (×18, L552949) / The water level is now up to your shins. (×6, L7376) / The water level is now up to your ankles. ton Click. (×6, L932513) / That button has already been pushed. Pushing it again does nothing. (×4, L199101) / The water level is now up to your ankles. tton Click. (×4, L836728) / The water level is now up to your ankles. on Click. (×4, L998893) / Click. The water level is now up to your shins. (×2, L382761) / The water level is now up to your ankles. utton Click. (×2, L844315) / The water level is now up to your neck. (L84006) / The water level is now up to your ankles. blue button Click. The water level is now up to your shins. (L1066021) / The water level is now high in your lungs. n That button has already been pushed. Pushing it again does nothing. (L1578499)
+- `push brown button`: Nothing happens. (×129, L7310) / The water level is now up to your waist. (L83940) / That button has already been pushed. Pushing it again does nothing. (L199893)
 - `push button`: Which one? (L1070774)
-- `push red button`: The room is beginning to full with water. (×157, L7277)
-- `push yellow button`: There is now a clight hum coming from below you. (×123, L18043) / The water level is now up to your ankles. (×6, L7343) / There is now a clight hum coming from below you. The water level is now up to your ankles. (×3, L382755) / The water level is now up to your chest. (L83973)
+- `push red button`: The room is beginning to full with water. (×159, L7277) / That button has already been pushed. Pushing it again does nothing. (L1578062)
+- `push yellow button`: There is now a clight hum coming from below you. (×125, L18043) / The water level is now up to your ankles. (×6, L7343) / There is now a clight hum coming from below you. The water level is now up to your ankles. (×3, L382755) / The water level is now up to your chest. (L83973)
 - `read bible`: You don't have the bible! (L1070848)
 - `read card`: You don't have the computer card! (L387104)
 - `replenish gas can`: I'm afraid you have downed yourself. You have died! Please press NEXT (L178940)
@@ -4287,7 +4287,7 @@ You are in what appears to have been the maintenance room for the dam, judging b
 - `wave rod`: Waving the rusty rod does nothing. (L496289)
 - `y`: The water level is now up to your ankles. (L178445)
 
-**Not understood or no reply:** break wall, climb, climb chests, climb panel, climb tool chest, close door, crawl, cross, dig, dig hole, dive, drink water, enter, enter chests, enter panel, enter tool chest, exorcise, exorcise ghost, exorcise the unknown implementors, feed card, fill cup with water ×3, fill lantern with gas, fill lantern with gas can, give card, in, insert card, insert computer card, knock, knock on door, lie, light lantern with matches, listen, lower rope, move panel, move tool chest, ne, north-east, north-west, northeast, northwest, nw, open door, open panel, open tool chest, play violin, plover, pour gas in lantern, pray, pray to the unknown implementors, push bubble, push card, push lever, push wall, put card in panel, put card in slot, put computer card in slot, put cup in water, put gas in lantern, read between the lines, read panel, read sign, read wall, read writing, refill lantern, ring bell, se, set fire, show card, sit, slide, slot, south-east, south-west, squeeze, sw, swim, take bodies, take water, the unknown implementors are godlike, tie rope, touch bubble, touch wall, unknown implementors, unlock door with keys, xyzzq ×3, yes ×2
+**Not understood or no reply:** break wall, climb, climb chests, climb panel, climb tool chest, close door, crawl, cross, dig, dig hole, dive, drink water, enter, enter chests, enter panel, enter tool chest, exorcise, exorcise ghost, exorcise the unknown implementors, feed card, fill cup with water ×3, fill lantern with gas, fill lantern with gas can, give card, in, insert card, insert computer card, knock, knock on door, lie, light lantern with matches, listen, lower rope, move panel, move tool chest, ne, north-east, north-west, northeast, northwest, nw, open door, open panel, open tool chest, play violin, plover, pour gas in lantern, pray, pray to the unknown implementors, push bubble, push card, push lever, push wall, put card in panel, put card in slot, put computer card in slot, put cup in water, put gas in lantern, read between the lines, read panel, read sign, read wall, read writing, refill lantern, ring bell, se, set fire, show card, sit, slide, slot, south-east, south-west, squeeze, sw, swim up, swim ×3, take bodies, take water, the unknown implementors are godlike, tie rope, touch bubble, touch wall, unknown implementors, unlock door with keys, xyzzq ×3, yes ×2
 
 ## Manhole
 
@@ -4749,7 +4749,7 @@ You are in a small chamber with a door leading north with a sign over it. There 
 
 - `down`: You can't go that way! (×6, L534439)
 - `east`: You can't go that way! (×6, L534427)
-- `north`: This isn't an emergency! (×320, L534288)
+- `north`: This isn't an emergency! (×324, L534288)
 - `south`: -> Pedestal room (×29, L534292)
 - `up`: You can't go that way! (×6, L534435)
 - `west`: You can't go that way! (×6, L534431)
@@ -4763,17 +4763,17 @@ You are in a small chamber with a door leading north with a sign over it. There 
 - `drop brick`: There is a small brick made of clay here. (×2, L764113)
 - `exit`: Which way? (×2, L636530)
 - `i see the light`: Good for you! (×3, L1092040)
-- `leave`: Which way? (×2, L1173504)
+- `leave`: Which way? (×3, L1173504)
 - `light brick`: Turn on a brick? (×2, L764108) / You don't have the brick! (×2, L764117)
 - `light candle`: The candle is lit. (×3, L640582)
 - `light match`: Your matches is already lit! (L537064)
-- `light matches`: Done. (×4, L537060)
+- `light matches`: Done. (×5, L537060)
 - `look in sphere`: The message reads: Westinghouse Sealed Beam Headlight (L1173544)
-- `open door`: The door won't open. (×14, L534423)
+- `open door`: The door won't open. (×17, L534423)
 - `out`: Which way? (×3, L1173520)
 - `outside`: Which way? (L1173512)
 - `read bible`: The bible in written in an unfamiliar language. (×3, L640591) / You don't have the bible! (L1002568)
-- `read sign`: The sign says: EMERGENCY EXIT ONLY (×4, L534419)
+- `read sign`: The sign says: EMERGENCY EXIT ONLY (×5, L534419)
 - `return`: Which way? (L1173508)
 - `take`: But there is nothing to take! (L1333670)
 - `take brick`: Taken! (×2, L764142) / But there is nothing to take! (L775360)
@@ -4786,7 +4786,7 @@ You are in a small chamber with a door leading north with a sign over it. There 
 - `wear boots`: You do DONT←a need to wear the boots. (L784169)
 - `xyzzy`: Nothing happens. (L1002556)
 
-**Not understood or no reply:** break door with brick, break door ×2, break sign with brick, break wall, burn brick ×2, burn door ×2, burn sign ×2, climb, close door, cross, cry, cut door with sword, declare emergency, dig with shovel, echo, emergency ×2, enter, enter door ×2, enter hades, escape, exorcise demons, exorcise ghost, exorcise ghost with bell, exorcise ghost with bible, exorcise ghost with candle, exorcise spirits, exorcise the unknown implementors, exorcise with bible, exorcise ×5, fire, help me, in, jump, kick door, kill door with sword, knock on door, leap, lie, lift door, light brick with matches ×2, listen ×2, lower rope, move door, move sign, ne, north-east, north-west, nw, open door with brick, open door with wrench, open emergency exit, open exit, panic, play violin, plover, pray ×3, press door, pull alarm, pull door, push button, push door ×2, push lever, push wall, read wall, remove sign, ring bell with bible, ring bell ×4, rub mirror, run, say emergency, scream, se, set fire, slide, south-east, south-west, sw, swim ×2, take exit, take sign, take south, this is an emergency, throw brick at door, tie rope, touch wall, unlock door ×2, walk through door, yell fire, yes
+**Not understood or no reply:** break door with brick, break door ×2, break sign with brick, break wall, burn brick ×2, burn door ×2, burn sign ×2, climb, close door, cross, cry, cut door with sword, declare emergency, dig with shovel, echo, emergency ×2, enter, enter door ×2, enter hades, escape, exorcise demons, exorcise ghost, exorcise ghost with bell, exorcise ghost with bible, exorcise ghost with candle, exorcise spirits, exorcise the unknown implementors, exorcise with bible, exorcise ×5, fire, help me, in, jump, kick door, kill door with sword, knock on door, leap, lie, lift door, light brick with matches ×2, listen ×3, lower rope, move door, move sign, ne, north-east, north-west, nw, open door with brick, open door with wrench, open emergency exit, open exit, panic, play violin, plover, pray ×3, press door, pull alarm, pull door, push button, push door ×3, push lever, push wall, read wall, remove sign, ring bell with bible, ring bell ×4, rub mirror, run, say emergency, scream, se, set fire, slide, south-east, south-west, sw, swim ×2, take exit, take sign, take south, this is an emergency, throw brick at door, tie rope, touch wall, unlock door ×2, walk through door, yell fire, yes
 
 ## Outside building
 
@@ -5159,7 +5159,7 @@ You are in a large room. In the center of the room is a large pedestal of some s
 
 - `down`: -> Circular chamber (below the dome) (×112, L534552) / You can't go that way! (×7, L536305)
 - `east`: You can't go that way! (×9, L534312)
-- `north`: -> Out room (×37, L534276) / This isn't an emergency! (×2, L781977) / -> (in the dark) (L538913) / north (L781973)
+- `north`: -> Out room (×38, L534276) / This isn't an emergency! (×2, L781977) / -> (in the dark) (L538913) / north (L781973)
 - `south`: You can't go that way! (×6, L534308)
 - `up`: -> Above dome (×71, L534352) / -> Deep ravine (L771069)
 - `west`: -> East bank fissure (×84, L534316)
@@ -5763,7 +5763,7 @@ You are inside the small building. You discover that this is a one room house. T
 **Moves:**
 
 - `cough`: -> South forest (L1326046)
-- `down`: -> Cellar (×256, L511) / You can't go that way! (×3, L423058) / -> Small building (L36086) / -> South forest (L413938) / -> North forest (L419552)
+- `down`: -> Cellar (×258, L511) / You can't go that way! (×3, L423058) / -> Small building (L36086) / -> South forest (L413938) / -> North forest (L419552)
 - `ears`: -> East forest (L1326301)
 - `east`: -> East forest (×364, L227710) / -> Small building (×12, L715578)
 - `exist`: -> Outside building (L1326361)
@@ -5775,13 +5775,13 @@ You are inside the small building. You discover that this is a one room house. T
 - `look`: -> Small building (×3, L1328996)
 - `mouth`: -> South forest (L1327447)
 - `north`: -> North forest (×18, L228106) / Press SHIFT/HELP to quit this game, NEXT to continue (L418099) / > n -> Small building (L424887) / South forest You are in a dense forest. You have tried to continue onward, but there doesn't seem to be anyway you can continue. I would suggest going back where you came ! -------------------- screen erased -------------------- (L424887) / -> Small building (L424950) / North forest You are in a dense forest. You have tried to continue onward, but there doesn't seem to be anyway you can continue. I would suggest going back where you came ! -------------------- screen erased -------------------- (L424950)
-- `open trap door`: The trap door is open! (×235, L378) / The trap door is already open! (×2, L657644) / -> South forest (L413806) / -> North forest (L419420) / door (L1142120)
+- `open trap door`: The trap door is open! (×237, L378) / The trap door is already open! (×2, L657644) / -> South forest (L413806) / -> North forest (L419420) / door (L1142120)
 - `out`: -> Outside building (×3, L437698)
 - `return`: -> Outside building (L1163878)
 - `rotten`: -> Outside building (L1328016)
 - `south`: -> South forest (×47, L36086) / You can't go that way! -> Small building (×2, L414888) / -> Outside building (L417606) / Press SHIFT/HELP to quit this game, NEXT to continue fie (L418033) / -> North forest (L420800) / You can't go that way! (L423025) / -> Small building (L423155) / (inventory page) (L424798)
 - `take sword`: But there is nothing to take! (L777572) / e swo (L777721) / -> East forest (L785590) / Taken! (L1455735)
-- `turn on lamp`: There is a rug heaped in the corner, and an open trap door in the middle of the floor. (×57, L26329) / Done. (×55, L36086) / Done. -> Small building (×50, L296394) / Your gas lamp is already lit! (×5, L1393691) / -> Small building (L1074546)
+- `turn on lamp`: There is a rug heaped in the corner, and an open trap door in the middle of the floor. (×57, L26329) / Done. (×57, L36086) / Done. -> Small building (×50, L296394) / Your gas lamp is already lit! (×5, L1393691) / -> Small building (L1074546)
 - `up`: You can't go that way! (×3, L228370) / You can't go that way! [typed, not yet sent] n (L411142) / -> North forest (L419816)
 - `west`: -> Outside building (×361, L6287) / -> South forest (L407331) / -> North forest (L414268)
 - `wet`: -> Outside building (L1328839)
@@ -5816,8 +5816,8 @@ You are inside the small building. You discover that this is a one room house. T
 - `drop`: Drop what? (L1329224)
 - `drop all`: There is a small pocket knife laying here. There is a large gas lamp. There is no faint map here. (L1242552) / There is a small pocket knife laying here. There is a large gas lamp. All taken. (L1242618) / There is a small pocket knife laying here. There is a large sword here. There is a ring of skeleton keys. There is a large gas lamp. There is a book of matches. There is a faint map. There is a coil of rope. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. There is a burned out lantern here. There is an old leather bag bulging with coins here. There is a large platinum bar here. There is a pearl necklace here. There is a hand-held mirror covered with diamonds. There is a ruby lying here. Neptune's own crystal trident is here. There is an ivory torch here. (L1410261)
 - `drop atomizer`: There is an atomizer on the ground here. (L1489923)
-- `drop bag`: There is an old leather bag bulging with coins here. (×2, L1576527)
-- `drop bar`: There is a large platinum bar here. (×2, L1576531)
+- `drop bag`: There is an old leather bag bulging with coins here. (×4, L1576527)
+- `drop bar`: There is a large platinum bar here. (×4, L1576531)
 - `drop bell`: There is a small brass bell here. (×3, L1042340) / You don't have the bell! (L1043645)
 - `drop below`: You don't have the bell! (L1210833)
 - `drop boots`: A pair of boots are laying here. (×4, L714482)
@@ -5833,23 +5833,23 @@ You are inside the small building. You discover that this is a one room house. T
 - `drop catch`: You don't have the matches! (L1219993)
 - `drop cup`: There is a small tin cup sitting here. (×3, L1042344) / You don't have the tin cup! (L1043650)
 - `drop daemon`: You don't have the huge diamond! (L1241639)
-- `drop diamond`: There is an enormous diamond (perfectly cut) here. (×2, L1576523)
+- `drop diamond`: There is an enormous diamond (perfectly cut) here. (×4, L1576523)
 - `drop egg`: There is a jewel-encrusted egg here. (L1351590)
 - `drop everything`: There is a small pocket knife laying here. (L1222146) / There is a small pocket knife laying here. There is a large gas lamp. All taken. (L1242420) / There is a small pocket knife laying here. There is a large gas lamp. There is no faint map here. (L1242519)
-- `drop figurine`: There is an exquisite jade figurine here. (×2, L1576519)
+- `drop figurine`: There is an exquisite jade figurine here. (×4, L1576519)
 - `drop gild`: You don't have the pot of gold! (L1242217)
-- `drop keys`: There is a ring of skeleton keys. (×9, L714486)
+- `drop keys`: There is a ring of skeleton keys. (×11, L714486)
 - `drop kindle`: You don't have the candle! (L1210715)
 - `drop knife`: There is a small pocket knife laying here. (×5, L1042348) / You don't have the pocket knife! (L1043655)
 - `drop lamp`: There is a large gas lamp. (L1329058)
-- `drop lantern`: There is a burned out lantern here. (L1577039)
+- `drop lantern`: There is a burned out lantern here. (×3, L1577039)
 - `drop latin`: You don't have the burned-out lantern! (L1210117)
-- `drop map`: There is a faint map. (×2, L1576555)
+- `drop map`: There is a faint map. (×4, L1576555)
 - `drop march`: You don't have the matches! (L1210107)
 - `drop mattress`: You don't have the matches! (L1221928)
-- `drop mirror`: There is a hand-held mirror covered with diamonds. (×2, L1576539)
+- `drop mirror`: There is a hand-held mirror covered with diamonds. (×4, L1576539)
 - `drop murmur`: You don't have the hand mirror! (L1241788)
-- `drop necklace`: There is a pearl necklace here. (×3, L1352134)
+- `drop necklace`: There is a pearl necklace here. (×5, L1352134)
 - `drop nest`: There is a small birds nest here. (L1352142)
 - `drop news`: You don't have the birds nest! (L1225100)
 - `drop paddle`: You don't have the candle! (L1210720)
@@ -5858,7 +5858,7 @@ You are inside the small building. You discover that this is a one room house. T
 - `drop rod`: There is a rusty rod laying here with a star on it. (×2, L705363)
 - `drop rope`: There is a coil of rope. (L1576559)
 - `drop rosary`: You don't have the clockwork canary! (L1210194)
-- `drop ruby`: There is a ruby lying here. (×2, L1576543)
+- `drop ruby`: There is a ruby lying here. (×4, L1576543)
 - `drop sand`: You don't have the computer card! (L1220462)
 - `drop sceptre`: You don't have the crystal sphere! (L1219875)
 - `drop shovel`: There is a large shovel here. (×6, L706276)
@@ -5866,8 +5866,8 @@ You are inside the small building. You discover that this is a one room house. T
 - `drop statue`: There is a beautiful statue here. (L1374966)
 - `drop statuette`: You don't have the statue! (L1222141)
 - `drop text book`: There is a text book on the floor here. (×2, L714478)
-- `drop torch`: There is an ivory torch here. (×2, L1576547) / You don't have the torch! (L1210102)
-- `drop trident`: Neptune's own crystal trident is here. (×3, L1352138)
+- `drop torch`: There is an ivory torch here. (×4, L1576547) / You don't have the torch! (L1210102)
+- `drop trident`: Neptune's own crystal trident is here. (×5, L1352138)
 - `drop wrench`: There is a wrench here. (×3, L1042336) / You don't have the wrench! (L1043640)
 - `dry`: Drop what? (L1326281)
 - `dull`: Drop what? (L1326289)
@@ -7134,7 +7134,7 @@ You are inside the small building. You discover that this is a one room house. T
 - `move route`: Move what? (L1238105)
 - `move rubber`: Move what? (L1236165)
 - `move rubble rudder`: Move what? (L1236169)
-- `move rug`: With a great effort, you move the rug into the corner of the room. You now see a trap door that was hidden by the rug. (×237, L345)
+- `move rug`: With a great effort, you move the rug into the corner of the room. You now see a trap door that was hidden by the rug. (×239, L345)
 - `move ruin`: Move what? (L1240355)
 - `move ruler rumor`: Move what? (L1238113)
 - `move rumble`: Move what? (L1236181)
@@ -7672,7 +7672,7 @@ You are inside the small building. You discover that this is a one room house. T
 - `stab sword`: Fight who? (L777635)
 - `take`: But there is nothing to take! (×4, L1329012) / That what? (×2, L1329066) / Taken! (L1328983)
 - `take all`: All taken. (×2, L1242387)
-- `take all from case`: You have all you can carry! (×22, L1385041)
+- `take all from case`: You have all you can carry! (×24, L1385041)
 - `take bell`: There is a small pocket knife laying here. There is a ring of skeleton keys. There is a book of matches. There is a faint map. There is a wrench here. And more! Taken! (L1126536) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a wrench here. There is a large shovel here. There is a small tin cup sitting here. And more! Taken! (L1142029) / There is a small pocket knife laying here. There is a large sword here. There is a large gas lamp. There is a faint map. There is a burned out lantern here. And more! Taken! (L1374970)
 - `take bell from case`: Done! (×2, L1372178)
 - `take bible`: There is a small pocket knife laying here. There is a ring of skeleton keys. There is a book of matches. There is a faint map. There is a wrench here. And more! Taken! (L1126546) / There is no bible here. (L1142039) / There is a small pocket knife laying here. There is a large sword here. There is a large gas lamp. There is a faint map. There is a burned out lantern here. And more! Taken! (L1374984)
@@ -7784,7 +7784,7 @@ You are in a small crawlway going east to west. There is a spiral staircase goin
 - `north`: You can't go that way! (L357348)
 - `south`: You can't go that way! (L357352)
 - `up`: -> Deep ravine (×116, L8366)
-- `west`: -> Above dome (×255, L8267) / eas (L775980)
+- `west`: -> Above dome (×256, L8267) / eas (L775980)
 
 **Commands with a real reply:**
 
@@ -8391,7 +8391,7 @@ You are in a room with passages leading in all directions. There are large scrat
 - `down`: You can't go that way! (×6, L10051)
 - `east`: -> Cave below mountain (×88, L9985) / The troll is blocking your path! The troll seems to be afraid to come near you. (L55045)
 - `fie`: -> Deep ravine (L354692)
-- `north`: -> Deep ravine (×701, L9919)
+- `north`: -> Deep ravine (×703, L9919)
 - `south`: -> Chasm (×312, L14211) / The troll is blocking your path! The axe gets you right in the side. Ouch! (L643) / The troll is blocking your path! The troll's axe swings down hard and gashes your leg. (L55012)
 - `up`: You can't go that way! (×10, L10084) / The troll is blocking your path! The axe gets you right in the side. Ouch! up You have died! Please press NEXT (L55111)
 - `west`: -> Cellar (×755, L974) / The troll is blocking your path! The troll's swing almost knocks you over as you barely parry in time. (L610) / The troll is blocking your path! The troll seems to be afraid to come near you. (L55078) / The troll is blocking your path! The troll lands a killing blow. You are dead. west You have died! Please press NEXT (L111619)
@@ -8586,8 +8586,8 @@ This room appears to have been the waiting room for groups touring the dam. Ther
 **Moves:**
 
 - `down`: You can't go that way! (×37, L113255)
-- `east`: -> Dam (×268, L7442)
-- `north`: -> Maintenance room (×271, L7211) / The room is flooded with water. You can't enter. (×17, L490953)
+- `east`: -> Dam (×271, L7442)
+- `north`: -> Maintenance room (×275, L7211) / The room is flooded with water. You can't enter. (×18, L490953)
 - `south`: You can't go that way! (×38, L113090)
 - `up`: You can't go that way! (×38, L113222)
 - `west`: You can't go that way! (×38, L113189)
@@ -9031,12 +9031,12 @@ You are in a very windy passage. The force of the wind almost knocks you over. E
 ## Failure replies in all rooms
 
 - Please, I have a limited vocabulary. ×1552
-- Sorry, but I don't understand. ×1506
-- That's silly. ×1499
-- Huh? ×1492
+- Sorry, but I don't understand. ×1507
+- That's silly. ×1500
+- Huh? ×1493
 - Pardon me? ×1491
-- You must be kidding. ×1481
-- I'm sure you can come up with something better. ×1459
+- You must be kidding. ×1482
+- I'm sure you can come up with something better. ×1460
 - I'm still confused. ×1440
 
 ## Pages outside the rooms
@@ -11083,7 +11083,7 @@ Novice Adventurer.
 The troll seems to be afraid to come near you.
 ```
 
-L806968, ×16:
+L806968, ×18:
 
 ```
 You have killed him! His body disappears in a puff
@@ -12278,7 +12278,7 @@ bottom of the pit. It just barely reaches the edge
 of the pit.
 ```
 
-L1384801, ×54:
+L1384801, ×55:
 
 ```
 You have a score of -33 points (in 21 turns). This
