@@ -64,7 +64,7 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 - `put all in case` gives no points. `take all from case` is a slip in the original: in the Small building it puts the first 17 objects of the game into your hands, wherever they are, but costs their 210 points.
 - `detect` crashes the lesson, and `hint` is switched off.
 
-Every object scores in the trophy case, not only the treasures. All 43 of them in the case at once change nothing (all 142 known rooms were visited with 38 to 43 of them in the case, and it made no difference in any), and neither do all 21 treasures at the Curtain of light.
+Every object scores in the trophy case, not only the treasures. All 43 of them in the case at once change nothing (all 142 known rooms were visited with 38 to 43 of them in the case, and it made no difference in any), and neither do all 21 treasures at the Curtain of light. Carrying them by hand doesn't help either: 98% of all pairs of object and room have been seen, and only the grail (cave), the bell (Draft-up), the boots (river) and the size of the load (tight squeeze) make a difference.
 
 ## What is here
 

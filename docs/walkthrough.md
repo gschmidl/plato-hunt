@@ -170,7 +170,7 @@ These are solved, but the treasures don’t need them.
 | Altar | `pray`, `read ancient book` | The singing stops, and the book says “The unknown implementors are godlike.” |
 | Dingy box room (east, north, north from the Coal room) | `take rod`, `push next` | The key on the keyboard opens the door again, so you can leave with the rod. |
 | East bank fissure (west from the Pedestal room) | `wave rod` | A crystal bridge leads to the bible (west, west, west, west) and the matches. |
-| Alcove (west, west, west, north from the East bank fissure) | `drop` all but the lamp, east, north, `take matches`, south, `woof` | The tunnel is too tight for two items, and “woof” takes you back out with the matches. |
+| Alcove (west, west, west, north from the East bank fissure) | `woof`, north, `take matches`, south, `woof` | The tunnel is too tight for two items, but “woof” takes you in and out with everything you carry. |
 | Computer room (east from the Aura room) | `put card in slot`, `read screen` | The screen says “Every adventurer should have boots.” |
 | Anywhere, with the text book | `open text book`, `turn page 361`, `read text book` | It gives the formula for freon, which is the label on the atomizer. |
 
