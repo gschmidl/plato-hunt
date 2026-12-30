@@ -10,7 +10,7 @@ This route puts all 21 treasures in the trophy case for 456 points. The 22 other
 
 - **The store** is the Curtain of light. The thief steals what you carry, but he never enters this lit room. “Store it” below means: walk back there and drop it. It is only a halfway stop; objects score in the trophy case alone.
 - **Way back to the store:** reach the Troll room (north from the Chasm, south from the Deep ravine, west from the Cave below mountain), then go west, south, south.
-- **Troll:** `kill troll with knife` kills him from afar, before you have met him. It worked 18 times out of 18, outside the house and inside it, for the usual 46 to 55 points. Do it right at the start.
+- **Troll:** `kill troll with knife` kills him from afar, before you have met him. It worked 19 times out of 19, outside the house and inside it, for the usual 46 to 55 points. Do it right at the start.
 - **Thief:** if he is in the room, press LAB, then NEXT. The room is drawn again, nearly always without him: it worked 209 times out of 221. If he is still there, do it again. Leaving works too, but anything else you type gives him a turn.
 - **Round room:** every exit is random: one try in three leads to the Deep canyon, one in six to each of the other four rooms. If you land in the wrong place, step back in and try again: east from the Deep canyon, west from the Deep ravine, south from the Chasm or the Mine entrance, north from the Temple.
 - **Lamp:** it burns for 300 turns. From turn 280 on, the page warns you that it is getting dim; type `fill lamp` then. The gas can is good for one refill, which lasts 500 turns however much was left, so don’t fill it early.
@@ -236,7 +236,7 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 | “The unknown implementors are godlike” | Ancient book on the Altar | Saying it does nothing anywhere. |
 | Foreign inscriptions, chanting from above | Temple | They can’t be read, and nothing leads up. |
 | Elevator in the corner | Dingy box room | Fumes drive you out, and the twelfth try in a row kills. |
-| Yellow and brown button | Maintenance room | A slight hum, and nothing at all. |
+| Yellow and brown button | Maintenance room | A slight hum, and nothing at all. Brown doesn’t cancel the others, and the hum changes nothing, even with 41 objects in the trophy case. |
 | Falling house | Top of rainbow | It falls about ten seconds after you arrive, and no room changes. |
 | Warning on the scrap of paper: “BEWARE - if yo ucontinue, you will be cursed!!” | Paper room | Nothing noticeable happens if you go on, in 91 games. |
 | Shadowy figure, high windows, hanging mirror | Low window, 25 foot n/s canyon | The figure mimics you and is probably your reflection. |

@@ -57,7 +57,7 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 
 **Impediments:**
 
-- The thief robs, wounds or kills, and about 180 blows have never hurt him, not even as Grand Master or with an oiled sword. The troll dies at the first blow (319 times out of 319), even from afar (`kill troll with knife` outside the house or inside it, 18 times out of 18); the thief doesn't (30 tries). Press LAB, then NEXT, and he is gone (209 times out of 221; if not, do it again), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
+- The thief robs, wounds or kills, and about 180 blows have never hurt him, not even as Grand Master or with an oiled sword. The troll dies at the first blow (321 times out of 321), even from afar (`kill troll with knife` outside the house or inside it, 19 times out of 19); the thief doesn't (30 tries). Press LAB, then NEXT, and he is gone (209 times out of 221; if not, do it again), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
 - The parser answers unknown words and wrong ideas with the same random refusals. Try everything twice.
 - The lamp lasts 300 turns, then 500 more after its only refill. It warns you during the last 20. Filling it early wastes gas.
 - You can carry 25 units, and many exits are random.
