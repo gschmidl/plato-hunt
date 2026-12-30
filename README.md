@@ -34,7 +34,7 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 
 **Rooms never reached:** Entrance to hades, Hades, Tomb, Tomb sub-chamber, VICTORY! (The Lava room is only known as a death.)
 
-**Points missing:** everything known adds up to about 865 points. The best score on record is exactly 1000 (in 848 turns), by an unknown player; ours is 849, with all 43 objects in the trophy case and all 142 rooms visited, the most one game can have of what is known.
+**Points missing:** everything known adds up to about 865 points. The best score on record is exactly 1000 (in 848 turns), by an unknown player; ours is 855, with all 43 objects in the trophy case and all 142 rooms visited, the most one game can have of what is known.
 
 **Items with no known use:** burned-out lantern, bible, candle, matches. (The clay brick has one: while it is in the trophy case, `up` leads from the Cellar back to the house. The grail has one, too: with it in hand, `up` leads from the Cave below mountain to the Mountain.) Bell, bible, candle and matches are what Zork's ritual at the gate of Hades needs, but no place for it has been found.
 
@@ -57,7 +57,7 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 
 **Impediments:**
 
-- The thief robs, wounds or kills, and about 180 blows have never hurt him, not even as Grand Master or with an oiled sword. The troll dies at the first blow (322 times out of 322), even from afar (`kill troll with knife` outside the house or inside it, 19 times out of 19); the thief doesn't (30 tries). Press LAB, then NEXT, and he is gone (209 times out of 221; if not, do it again), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
+- The thief robs, wounds or kills, and about 180 blows have never hurt him, not even as Grand Master or with an oiled sword. The troll dies at the first blow (323 times out of 323), even from afar (`kill troll with knife` outside the house or inside it, 19 times out of 19); the thief doesn't (30 tries). Press LAB, then NEXT, and he is gone (209 times out of 221; if not, do it again), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
 - The parser answers unknown words and wrong ideas with the same random refusals. Try everything twice.
 - The lamp lasts 300 turns, then 500 more after its only refill. It warns you during the last 20. Filling it early wastes gas.
 - You can carry 25 units, and many exits are random.
