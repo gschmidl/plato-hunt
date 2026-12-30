@@ -34,7 +34,7 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 
 **Rooms never reached:** Entrance to hades, Hades, Tomb, Tomb sub-chamber, VICTORY! (The Lava room is only known as a death.)
 
-**Points missing:** everything known adds up to about 855 points. The best score on record is exactly 1000 (in 848 turns), by an unknown player; ours is 825.
+**Points missing:** everything known adds up to about 865 points. The best score on record is exactly 1000 (in 848 turns), by an unknown player; ours is 825.
 
 **Items with no known use:** burned-out lantern, bible, candle, matches. (The clay brick has one: while it is in the trophy case, `up` leads from the Cellar back to the house. The grail has one, too: with it in hand, `up` leads from the Cave below mountain to the Mountain.) Bell, bible, candle and matches are what Zork's ritual at the gate of Hades needs, but no place for it has been found.
 

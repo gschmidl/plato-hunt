@@ -167,7 +167,7 @@ These are solved, but the treasures don’t need them.
 | Where | Type | Result |
 | --- | --- | --- |
 | Temple, then Aura room (east, east from the Dining room under the grate) | `read wall`, then `I see the light` | The words on the Temple wall heal all wounds in the Aura room. |
-| Altar | `pray`, `read ancient book` | The singing stops, and the book says “The unknown implementors are godlike.” |
+| Altar | `pray`, `read ancient book` | The singing stops, which is worth 10 points, and the book says “The unknown implementors are godlike.” |
 | Dingy box room (east, north, north from the Coal room) | `take rod`, `push next` | The key on the keyboard opens the door again, so you can leave with the rod. |
 | East bank fissure (west from the Pedestal room) | `wave rod` | A crystal bridge leads to the bible (west, west, west, west) and the matches. |
 | Alcove (west, west, west, north from the East bank fissure) | `woof`, north, `take matches`, south, `woof` | The tunnel is too tight for two items, but “woof” takes you in and out with everything you carry. |
@@ -195,12 +195,12 @@ The rank rises with the score: Novice, Junior from 150 points, Master from 350, 
 | Points | For |
 | --- | --- |
 | 1 | Each room, on the first visit |
-| 10 each | `xyzzy` in the Debris room, the blue button, turning the bolt, the card in the slot, walking through the curtain, the cable, the elevator button, `why me lord`, the solid rainbow, `echo`, filling the cup with oil, the crystal bridge, watering the plant the second time |
+| 10 each | `xyzzy` in the Debris room, the blue button, turning the bolt, the card in the slot, walking through the curtain, the cable, the elevator button, `why me lord`, the solid rainbow, `echo`, filling the cup with oil, the crystal bridge, watering the plant the second time, the first prayer at the Altar |
 | 10 each, on the first visit | Small crawlway, Two pit room east, Intersecting corridors, Pedestal room |
 | 46 to 55 | Killing the troll; the number seems to be drawn at random |
 | 0 | The riddle, the hinges and the steel door, the red button, the grate, the pedestal, digging, `rest`, `woof`, and taking anything |
 
-Everything known adds up to about 855 points. As the troll’s share varies, the unknown player’s exact 1000 is more likely a limit or the reward for winning than a plain sum.
+Everything known adds up to about 865 points. As the troll’s share varies, the unknown player’s exact 1000 is more likely a limit or the reward for winning than a plain sum.
 
 ## Items with no known use
 
