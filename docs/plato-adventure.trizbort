@@ -645,347 +645,351 @@
 			<dock index="0" id="72" port="w" />
 			<dock index="1" id="71" port="e" />
 		</line>
-		<line id="240" flow="twoWay">
+		<line id="240" flow="oneWay" startText="down" midText="whirlpool, with the trident">
+			<dock index="0" id="80" port="nw" />
+			<dock index="1" id="13" port="se" />
+		</line>
+		<line id="241" flow="twoWay">
 			<dock index="0" id="71" port="n" />
 			<dock index="1" id="64" port="s" />
 		</line>
-		<line id="241" flow="oneWay">
+		<line id="242" flow="oneWay">
 			<dock index="0" id="71" port="s" />
 			<dock index="1" id="79" port="n" />
 		</line>
-		<line id="242" flow="twoWay">
+		<line id="243" flow="twoWay">
 			<dock index="0" id="64" port="w" />
 			<dock index="1" id="79" port="e" />
 		</line>
-		<line id="243" flow="twoWay">
+		<line id="244" flow="twoWay">
 			<dock index="0" id="64" port="e" />
 			<dock index="1" id="70" port="w" />
 		</line>
-		<line id="244" flow="twoWay" startText="down" endText="up" midText="water plant twice">
+		<line id="245" flow="twoWay" startText="down" endText="up" midText="water plant twice">
 			<dock index="0" id="64" port="w" />
 			<dock index="1" id="63" port="e" />
 		</line>
-		<line id="245" flow="twoWay">
+		<line id="246" flow="twoWay">
 			<dock index="0" id="79" port="w" />
 			<dock index="1" id="70" port="e" />
 		</line>
-		<line id="246" flow="twoWay" startText="down" endText="up">
+		<line id="247" flow="twoWay" startText="down" endText="up">
 			<dock index="0" id="79" port="s" />
 			<dock index="1" id="83" port="n" />
 		</line>
-		<line id="247" flow="oneWay" midText="random wall" style="dashed">
+		<line id="248" flow="oneWay" midText="random wall" style="dashed">
 			<dock index="0" id="87" port="s" />
 			<dock index="1" id="96" port="n" />
 		</line>
-		<line id="248" flow="twoWay">
+		<line id="249" flow="twoWay">
 			<dock index="0" id="96" port="n" />
 			<dock index="1" id="97" port="s" />
 		</line>
-		<line id="249" flow="twoWay" startText="down" endText="up">
+		<line id="250" flow="twoWay" startText="down" endText="up">
 			<dock index="0" id="97" port="s" />
 			<dock index="1" id="102" port="n" />
 		</line>
-		<line id="250" flow="twoWay" startText="down" endText="out" midText="down when the train is in, out (or south) after STOP">
+		<line id="251" flow="twoWay" startText="down" endText="out" midText="down when the train is in, out (or south) after STOP">
 			<dock index="0" id="97" port="e" />
 			<dock index="1" id="98" port="w" />
 		</line>
-		<line id="251" flow="twoWay">
+		<line id="252" flow="twoWay">
 			<dock index="0" id="102" port="e" />
 			<dock index="1" id="103" port="w" />
 		</line>
-		<line id="252" flow="twoWay">
+		<line id="253" flow="twoWay">
 			<dock index="0" id="102" port="w" />
 			<dock index="1" id="101" port="e" />
 		</line>
-		<line id="253" flow="twoWay">
+		<line id="254" flow="twoWay">
 			<dock index="0" id="103" port="e" />
 			<dock index="1" id="104" port="w" />
 		</line>
-		<line id="254" flow="twoWay">
+		<line id="255" flow="twoWay">
 			<dock index="0" id="104" port="n" />
 			<dock index="1" id="99" port="s" />
 		</line>
-		<line id="255" flow="oneWay" midText="after the cable">
+		<line id="256" flow="oneWay" midText="after the cable">
 			<dock index="0" id="104" port="s" />
 			<dock index="1" id="105" port="n" />
 		</line>
-		<line id="256" flow="twoWay">
+		<line id="257" flow="twoWay">
 			<dock index="0" id="99" port="n" />
 			<dock index="1" id="95" port="s" />
 		</line>
-		<line id="257" flow="twoWay">
+		<line id="258" flow="twoWay">
 			<dock index="0" id="95" port="w" />
 			<dock index="1" id="94" port="e" />
 		</line>
-		<line id="258" flow="twoWay">
+		<line id="259" flow="twoWay">
 			<dock index="0" id="94" port="w" />
 			<dock index="1" id="93" port="e" />
 		</line>
-		<line id="259" flow="twoWay">
+		<line id="260" flow="twoWay">
 			<dock index="0" id="93" port="w" />
 			<dock index="1" id="92" port="e" />
 		</line>
-		<line id="260" flow="twoWay">
+		<line id="261" flow="twoWay">
 			<dock index="0" id="92" port="s" />
 			<dock index="1" id="100" port="n" />
 		</line>
-		<line id="261" flow="twoWay">
+		<line id="262" flow="twoWay">
 			<dock index="0" id="100" port="e" />
 			<dock index="1" id="101" port="w" />
 		</line>
-		<line id="262" flow="oneWay" startText="out" midText="why me lord?, out">
+		<line id="263" flow="oneWay" startText="out" midText="why me lord?, out">
 			<dock index="0" id="105" port="n" />
 			<dock index="1" id="65" port="s" />
 		</line>
-		<line id="263" flow="twoWay">
+		<line id="264" flow="twoWay">
 			<dock index="0" id="76" port="n" />
 			<dock index="1" id="67" port="s" />
 		</line>
-		<line id="264" flow="twoWay">
+		<line id="265" flow="twoWay">
 			<dock index="0" id="76" port="s" />
 			<dock index="1" id="82" port="n" />
 		</line>
-		<line id="265" flow="twoWay">
+		<line id="266" flow="twoWay">
 			<dock index="0" id="76" port="w" />
 			<dock index="1" id="75" port="e" />
 		</line>
-		<line id="266" flow="twoWay">
+		<line id="267" flow="twoWay">
 			<dock index="0" id="67" port="n" />
 			<dock index="1" id="75" port="s" />
 		</line>
-		<line id="267" flow="twoWay">
+		<line id="268" flow="twoWay">
 			<dock index="0" id="75" port="n" />
 			<dock index="1" id="66" port="s" />
 		</line>
-		<line id="268" flow="twoWay">
+		<line id="269" flow="twoWay">
 			<dock index="0" id="66" port="w" />
 			<dock index="1" id="73" port="e" />
 		</line>
-		<line id="269" flow="twoWay">
+		<line id="270" flow="twoWay">
 			<dock index="0" id="73" port="w" />
 			<dock index="1" id="74" port="e" />
 		</line>
-		<line id="270" flow="oneWay" startText="down">
+		<line id="271" flow="oneWay" startText="down">
 			<dock index="0" id="74" port="s" />
 			<dock index="1" id="84" port="n" />
 		</line>
-		<line id="271" flow="oneWay" startText="down">
+		<line id="272" flow="oneWay" startText="down">
 			<dock index="0" id="82" port="sw" />
 			<dock index="1" id="91" port="ne" />
 		</line>
-		<line id="272" flow="twoWay">
+		<line id="273" flow="twoWay">
 			<dock index="0" id="84" port="e" />
 			<dock index="1" id="85" port="w" />
 		</line>
-		<line id="273" flow="twoWay">
+		<line id="274" flow="twoWay">
 			<dock index="0" id="84" port="s" />
 			<dock index="1" id="88" port="n" />
 		</line>
-		<line id="274" flow="twoWay">
+		<line id="275" flow="twoWay">
 			<dock index="0" id="85" port="e" />
 			<dock index="1" id="86" port="w" />
 		</line>
-		<line id="275" flow="twoWay">
+		<line id="276" flow="twoWay">
 			<dock index="0" id="85" port="n" />
 			<dock index="1" id="81" port="s" />
 		</line>
-		<line id="276" flow="oneWay">
+		<line id="277" flow="oneWay">
 			<dock index="0" id="88" port="e" />
 			<dock index="1" id="89" port="w" />
 		</line>
-		<line id="277" flow="oneWay" midText="random (1 in 25)" style="dashed">
+		<line id="278" flow="oneWay" midText="random (1 in 25)" style="dashed">
 			<dock index="0" id="89" port="e" />
 			<dock index="1" id="90" port="w" />
 		</line>
-		<line id="278" flow="oneWay" midText="n, s, e, w" style="dashed">
+		<line id="279" flow="oneWay" midText="n, s, e, w" style="dashed">
 			<dock index="0" id="90" port="w" />
 			<dock index="1" id="89" port="e" />
 		</line>
-		<line id="279" flow="oneWay" startText="down">
+		<line id="280" flow="oneWay" startText="down">
 			<dock index="0" id="90" port="n" />
 			<dock index="1" id="86" port="s" />
 		</line>
-		<line id="280" flow="oneWay">
+		<line id="281" flow="oneWay">
 			<dock index="0" id="91" port="e" />
 			<dock index="1" id="89" port="s" />
 		</line>
-		<line id="281" flow="twoWay" startText="down" endText="up" midText="tie rope to railing">
+		<line id="282" flow="twoWay" startText="down" endText="up" midText="tie rope to railing">
 			<dock index="0" id="34" port="se" />
 			<dock index="1" id="115" port="nw" />
 		</line>
-		<line id="282" flow="twoWay">
+		<line id="283" flow="twoWay">
 			<dock index="0" id="115" port="n" />
 			<dock index="1" id="109" port="s" />
 		</line>
-		<line id="283" flow="twoWay">
+		<line id="284" flow="twoWay">
 			<dock index="0" id="115" port="w" />
 			<dock index="1" id="114" port="e" />
 		</line>
-		<line id="284" flow="twoWay" midText="wave rod">
+		<line id="285" flow="twoWay" midText="wave rod">
 			<dock index="0" id="114" port="w" />
 			<dock index="1" id="113" port="e" />
 		</line>
-		<line id="285" flow="twoWay">
+		<line id="286" flow="twoWay">
 			<dock index="0" id="113" port="w" />
 			<dock index="1" id="112" port="e" />
 		</line>
-		<line id="286" flow="twoWay">
+		<line id="287" flow="twoWay">
 			<dock index="0" id="112" port="w" />
 			<dock index="1" id="111" port="e" />
 		</line>
-		<line id="287" flow="twoWay">
+		<line id="288" flow="twoWay">
 			<dock index="0" id="111" port="w" />
 			<dock index="1" id="110" port="e" />
 		</line>
-		<line id="288" flow="twoWay" startText="down" endText="up" midText="north or down">
+		<line id="289" flow="twoWay" startText="down" endText="up" midText="north or down">
 			<dock index="0" id="111" port="n" />
 			<dock index="1" id="107" port="s" />
 		</line>
-		<line id="289" flow="twoWay" midText="one item only, or woof">
+		<line id="290" flow="twoWay" midText="one item only, or woof">
 			<dock index="0" id="107" port="e" />
 			<dock index="1" id="108" port="w" />
 		</line>
-		<line id="290" flow="twoWay">
+		<line id="291" flow="twoWay">
 			<dock index="0" id="108" port="n" />
 			<dock index="1" id="106" port="s" />
 		</line>
-		<line id="291" flow="twoWay" startText="down" endText="up" midText="push pedestal">
+		<line id="292" flow="twoWay" startText="down" endText="up" midText="push pedestal">
 			<dock index="0" id="115" port="s" />
 			<dock index="1" id="116" port="n" />
 		</line>
-		<line id="292" flow="twoWay">
+		<line id="293" flow="twoWay">
 			<dock index="0" id="116" port="s" />
 			<dock index="1" id="117" port="n" />
 		</line>
-		<line id="293" flow="oneWay" midText="dig with shovel">
+		<line id="294" flow="oneWay" midText="dig with shovel">
 			<dock index="0" id="117" port="e" />
 			<dock index="1" id="118" port="w" />
 		</line>
-		<line id="294" flow="oneWay" midText="north-east with the bell">
+		<line id="295" flow="oneWay" midText="north-east with the bell">
 			<dock index="0" id="81" port="ne" />
 			<dock index="1" id="76" port="sw" />
 		</line>
-		<line id="295" flow="oneWay">
+		<line id="296" flow="oneWay">
 			<dock index="0" id="118" port="n" />
 			<dock index="1" id="119" port="s" />
 		</line>
-		<line id="296" flow="oneWay" midText="trees west: w (1 in 2), south: n, east: s">
+		<line id="297" flow="oneWay" midText="trees west: w (1 in 2), south: n, east: s">
 			<dock index="0" id="119" port="ne" />
 			<dock index="1" id="120" port="w" />
 		</line>
-		<line id="297" flow="oneWay" midText="rest">
+		<line id="298" flow="oneWay" midText="rest">
 			<dock index="0" id="120" port="nw" />
 			<dock index="1" id="28" port="se" />
 		</line>
-		<line id="298" flow="oneWay" midText="s, w, up, down" style="dashed">
+		<line id="299" flow="oneWay" midText="s, w, up, down" style="dashed">
 			<dock index="0" id="120" port="w" />
 			<dock index="1" id="119" port="e" />
 		</line>
-		<line id="299" flow="twoWay" startText="down" endText="up" midText="skeleton keys">
+		<line id="300" flow="twoWay" startText="down" endText="up" midText="skeleton keys">
 			<dock index="0" id="20" port="s" />
 			<dock index="1" id="124" port="n" />
 		</line>
-		<line id="300" flow="twoWay">
+		<line id="301" flow="twoWay">
 			<dock index="0" id="124" port="e" />
 			<dock index="1" id="125" port="w" />
 		</line>
-		<line id="301" flow="twoWay">
+		<line id="302" flow="twoWay">
 			<dock index="0" id="125" port="n" />
 			<dock index="1" id="123" port="s" />
 		</line>
-		<line id="302" flow="twoWay">
+		<line id="303" flow="twoWay">
 			<dock index="0" id="125" port="e" />
 			<dock index="1" id="126" port="w" />
 		</line>
-		<line id="303" flow="oneWay">
+		<line id="304" flow="oneWay">
 			<dock index="0" id="126" port="e" />
 			<dock index="1" id="127" port="w" />
 		</line>
-		<line id="304" flow="oneWay">
+		<line id="305" flow="oneWay">
 			<dock index="0" id="127" port="e" />
 			<dock index="1" id="126" port="e" />
 		</line>
-		<line id="305" flow="twoWay">
+		<line id="306" flow="twoWay">
 			<dock index="0" id="127" port="s" />
 			<dock index="1" id="128" port="n" />
 		</line>
-		<line id="306" flow="twoWay">
+		<line id="307" flow="twoWay">
 			<dock index="0" id="123" port="e" />
 			<dock index="1" id="128" port="w" />
 		</line>
-		<line id="307" flow="twoWay">
+		<line id="308" flow="twoWay">
 			<dock index="0" id="123" port="n" />
 			<dock index="1" id="122" port="s" />
 		</line>
-		<line id="308" flow="twoWay">
+		<line id="309" flow="twoWay">
 			<dock index="0" id="122" port="w" />
 			<dock index="1" id="121" port="e" />
 		</line>
-		<line id="309" flow="twoWay">
+		<line id="310" flow="twoWay">
 			<dock index="0" id="124" port="w" />
 			<dock index="1" id="129" port="e" />
 		</line>
-		<line id="310" flow="oneWay" midText="with the boots: any way but back">
+		<line id="311" flow="oneWay" midText="with the boots: any way but back">
 			<dock index="0" id="129" port="w" />
 			<dock index="1" id="131" port="ne" />
 		</line>
-		<line id="311" flow="oneWay">
+		<line id="312" flow="oneWay">
 			<dock index="0" id="131" port="n" />
 			<dock index="1" id="129" port="sw" />
 		</line>
-		<line id="312" flow="twoWay">
+		<line id="313" flow="twoWay">
 			<dock index="0" id="131" port="w" />
 			<dock index="1" id="130" port="e" />
 		</line>
-		<line id="313" flow="twoWay">
+		<line id="314" flow="twoWay">
 			<dock index="0" id="130" port="s" />
 			<dock index="1" id="134" port="n" />
 		</line>
-		<line id="314" flow="twoWay">
+		<line id="315" flow="twoWay">
 			<dock index="0" id="134" port="s" />
 			<dock index="1" id="137" port="n" />
 		</line>
-		<line id="315" flow="twoWay">
+		<line id="316" flow="twoWay">
 			<dock index="0" id="137" port="s" />
 			<dock index="1" id="140" port="n" />
 		</line>
-		<line id="316" flow="oneWay" startText="down" midText="pole">
+		<line id="317" flow="oneWay" startText="down" midText="pole">
 			<dock index="0" id="140" port="s" />
 			<dock index="1" id="141" port="n" />
 		</line>
-		<line id="317" flow="twoWay" startText="down" endText="up" midText="open manhole">
+		<line id="318" flow="twoWay" startText="down" endText="up" midText="open manhole">
 			<dock index="0" id="141" port="s" />
 			<dock index="1" id="142" port="n" />
 		</line>
-		<line id="318" flow="twoWay">
+		<line id="319" flow="twoWay">
 			<dock index="0" id="142" port="e" />
 			<dock index="1" id="143" port="w" />
 		</line>
-		<line id="319" flow="oneWay" startText="up" midText="open drain">
+		<line id="320" flow="oneWay" startText="up" midText="open drain">
 			<dock index="0" id="143" port="ne" />
 			<dock index="1" id="139" port="sw" />
 		</line>
-		<line id="320" flow="twoWay">
+		<line id="321" flow="twoWay">
 			<dock index="0" id="139" port="n" />
 			<dock index="1" id="136" port="s" />
 		</line>
-		<line id="321" flow="twoWay">
+		<line id="322" flow="twoWay">
 			<dock index="0" id="136" port="n" />
 			<dock index="1" id="133" port="s" />
 		</line>
-		<line id="322" flow="twoWay">
+		<line id="323" flow="twoWay">
 			<dock index="0" id="133" port="w" />
 			<dock index="1" id="132" port="e" />
 		</line>
-		<line id="323" flow="twoWay">
+		<line id="324" flow="twoWay">
 			<dock index="0" id="132" port="w" />
 			<dock index="1" id="131" port="e" />
 		</line>
-		<line id="324" flow="twoWay">
+		<line id="325" flow="twoWay">
 			<dock index="0" id="131" port="s" />
 			<dock index="1" id="135" port="n" />
 		</line>
-		<line id="325" flow="twoWay">
+		<line id="326" flow="twoWay">
 			<dock index="0" id="135" port="s" />
 			<dock index="1" id="138" port="n" />
 		</line>

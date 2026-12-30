@@ -34,7 +34,7 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 
 **Rooms never reached:** Entrance to hades, Hades, Tomb, Tomb sub-chamber, VICTORY! (The Lava room is only known as a death.)
 
-**Points missing:** everything known adds up to about 865 points. The best score on record is exactly 1000 (in 848 turns), by an unknown player; ours is 855, with all 43 objects in the trophy case and all 142 rooms visited, the most one game can have of what is known.
+**Points:** none are missing any more. The record of 1000 points in 848 turns is [Loxnine's](docs/loxnine/README.md) and holds fifteen cups of oil: the game pays 10 points every time the tin cup is filled in the West pit, even when it is full. Without refills one game can have 858 to 867 points. From 900 points on you are a Dungeon Master, but that opened nothing either.
 
 **Items with no known use:** burned-out lantern, bible, candle, matches. (The clay brick has one: while it is in the trophy case, `up` leads from the Cellar back to the house. The grail has one, too: with it in hand, `up` leads from the Cave below mountain to the Mountain.) Bell, bible, candle and matches are what Zork's ritual at the gate of Hades needs, but no place for it has been found.
 
@@ -62,9 +62,12 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 - The lamp lasts 300 turns, then 500 more after its only refill. It warns you during the last 20. Filling it early wastes gas.
 - You can carry 25 units, and many exits are random.
 - `put all in case` gives no points. `take all from case` is a slip in the original: in the Small building it puts the first 17 objects of the game into your hands, wherever they are, but costs their 210 points.
+- `down` in the Magnificant cavern is a deadly whirlpool the first time, unless the crystal trident is in your hand. With it you land in the Underground reservoir with your lamp out, 10 points richer.
+- `go west` written out skips checks that `west` makes: it crosses the freezing river without boots and the tight squeeze with a full load. Doors and the troll still stop you.
+- `kiss` works like `kill`. Not recommended.
 - `detect` crashes the lesson, and `hint` is switched off.
 
-Every object scores in the trophy case, not only the treasures. All 43 of them in the case at once change nothing (all 142 known rooms were visited with 38 to 43 of them in the case, and it made no difference in any), and neither do all 21 treasures at the Curtain of light. Carrying them by hand doesn't help either: 98% of all pairs of object and room have been seen, and only the grail (cave), the bell (Draft-up), the boots (river) and the size of the load (tight squeeze) make a difference. Ten small changes (altar prayer, drain, manhole, curse sign, overwatered plant and others) were followed by a full tour as well, and no page was different.
+Every object scores in the trophy case, not only the treasures. All 43 of them in the case at once change nothing (all 142 known rooms were visited with 38 to 43 of them in the case, and it made no difference in any), and neither do all 21 treasures at the Curtain of light. Carrying them by hand doesn't help either: 98% of all pairs of object and room have been seen, and only the grail (cave), the bell (Draft-up), the boots (river), the crystal trident (whirlpool) and the size of the load (tight squeeze) make a difference. Ten small changes (altar prayer, drain, manhole, curse sign, overwatered plant and others) were followed by a full tour as well, and no page was different.
 
 ## What is here
 
@@ -79,6 +82,7 @@ Every object scores in the trophy case, not only the treasures. All 43 of them i
 | [docs/vocabulary-check.txt](docs/vocabulary-check.txt) | Which words the parser knows |
 | [docs/best-game-commands.txt](docs/best-game-commands.txt) | Every command of the 457-point game |
 | [docs/play-log-condensed.md](docs/play-log-condensed.md) | Every command tried and its reply, by room |
+| [docs/loxnine](docs/loxnine/README.md) | Loxnine's 156 games of December 2026: an interactive map, field notes, tested directions and the logs, the 1000-point game among them |
 | [docs/play-log.zip](docs/play-log.zip) | The complete log, 112,000 commands. "L" numbers elsewhere are its line numbers. |
 | [pterm-6.0.4-win64.zip](pterm-6.0.4-win64.zip) | Modified Pterm for 64-bit Windows 10 and 11 |
 | [pterm-6.0.4-win7-32.zip](pterm-6.0.4-win7-32.zip) | The same for 32-bit Windows 7 and later |

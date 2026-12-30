@@ -2,7 +2,7 @@
 
 Dec 30, 2026
 
-This route puts all 21 treasures in the trophy case for 456 points. The 22 other objects and a visit to every known room bring that to as much as 855, but nothing wins the game: the way to Hades, the Tomb and VICTORY! is still unknown. An unknown player’s record of 1000 points in 848 turns shows that more is there. The route follows an earlier game, which took 807 turns to bring the treasures home. With the short way home, a later game brought 41 objects home in 517 turns, for 781 points, and another all 43 in 562 turns, for 848. Only wandering, dead ends and three unneeded steps are left out.
+This route puts all 21 treasures in the trophy case for 456 points. The 22 other objects, a visit to every known room and a trip through the whirlpool bring that to as much as 867, but nothing wins the game: the way to Hades, the Tomb and VICTORY! is still unknown. The record, 1000 points in 848 turns, is Loxnine’s: it comes from filling the tin cup with oil fifteen times, at ten points a time, and it opened nothing either. The route follows an earlier game, which took 807 turns to bring the treasures home. With the short way home, a later game brought 41 objects home in 517 turns, for 781 points, and another all 43 in 562 turns, for 848. Only wandering, dead ends and three unneeded steps are left out.
 
 ## Before you start
 
@@ -88,11 +88,11 @@ The train runs in real time and kills anyone in the corridor. Type each run belo
 | From the store | `take cup` | You need it for the oil. |
 | south to the Riddle room | `shadow`, `letter e`, `cow` or `well` | The right answer opens the west door; the riddle changes from game to game. |
 | west to the Echo room | `echo` | Until you say it, the room only repeats whatever you type. |
-| south, down to the West pit | `fill cup with oil` | The steel door’s hinges are stuck. |
+| south, down to the West pit | `fill cup with oil` | The steel door’s hinges are stuck. Every filling pays 10 points, even with a full cup, but filling it after the door is open shuts the door again. |
 | up, east, south, east, north to the store, then north, north, east, south, west to the Large steel door | `oil hinges`, `open door` | The oil loosens the hinges. |
 | west, west, north to the Giant room | `take torch` | Treasure, not a light. |
 | south, east, east, east, north, west, south, south to the store | `drop torch`, `drop cup` | The cup isn’t needed any more. |
-| south, south to the Magnificant cavern | `take bag`, `take emerald` | Two treasures; store them, and don’t go down, because the whirlpool kills. |
+| south, south to the Magnificant cavern | `take bag`, `take emerald` | Two treasures; store them, and don’t go down yet, because the whirlpool kills without the crystal trident. |
 
 Riddle answers: land and sea without a trace = shadow; the beginning of eternity = letter e; four stiff standers = cow; deep as a house and round as a bowl = well.
 
@@ -188,19 +188,19 @@ All 43 objects score, not only the treasures, and together they are worth 490 po
 
 The rope can come home too: `untie rope` at the dome puts it back in your hand.
 
-The rank rises with the score: Novice, Junior from 150 points, Master from 350, Grand Master from 550.
+The rank rises with the score: Novice, Junior from 150 points, Master from 350, Grand Master from 550, Dungeon Master from 900.
 
 ## Other points
 
 | Points | For |
 | --- | --- |
 | 1 | Each room, on the first visit |
-| 10 each | `xyzzy` in the Debris room, the blue button, turning the bolt, the card in the slot, walking through the curtain, the cable, the elevator button, `why me lord`, the solid rainbow, `echo`, filling the cup with oil, the crystal bridge, watering the plant the second time, the first prayer at the Altar |
+| 10 each | `xyzzy` in the Debris room, the blue button, turning the bolt, the card in the slot, walking through the curtain, the cable, the elevator button, `why me lord`, the solid rainbow, `echo`, filling the cup with oil (every time), the crystal bridge, watering the plant the second time, the first prayer at the Altar, the first trip down the whirlpool in the Magnificant cavern with the crystal trident in hand (it ends in the Underground reservoir with the lamp out, so light it at once) |
 | 10 each, on the first visit | Small crawlway, Two pit room east, Intersecting corridors, Pedestal room |
 | 46 to 55 | Killing the troll; the number seems to be drawn at random |
 | 0 | The riddle, the hinges and the steel door, the red button, the grate, the pedestal, digging, `rest`, `woof`, and taking anything |
 
-Everything known adds up to about 865 points. As the troll’s share varies, the unknown player’s exact 1000 is more likely a limit or the reward for winning than a plain sum.
+Everything known adds up to about 875 points, and one game can have 858 to 867 of them. Only more cups of oil bring more.
 
 ## Items with no known use
 
@@ -219,7 +219,7 @@ These do something, but nothing depends on it:
 - **Pocket knife:** it kills the troll, even from afar.
 - **Wrench:** the bolt also turns without it.
 - **Faint map:** it shows the way out of the maze, which wandering finds too.
-- **All 21 treasures:** they only score, and only in the trophy case. All 21 together at the Curtain of light do nothing either, and nor do all 43 objects in the case. All 142 known rooms were visited with 38 to 43 of them in the case, and it changed nothing in any of them. Carrying objects by hand changes little: 98% of all pairs of object and room have been seen, and only the grail (Cave below mountain), the bell (Draft-up), the boots (freezing river) and the size of the load (tight squeeze) make a difference. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
+- **All 21 treasures:** they only score, and only in the trophy case. All 21 together at the Curtain of light do nothing either, and nor do all 43 objects in the case. All 142 known rooms were visited with 38 to 43 of them in the case, and it changed nothing in any of them. Carrying objects by hand changes little: 98% of all pairs of object and room have been seen, and only the grail (Cave below mountain), the bell (Draft-up), the boots (freezing river), the crystal trident (whirlpool) and the size of the load (tight squeeze) make a difference. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
 
 Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades needs, so they may belong to the part nobody has found.
 
@@ -272,12 +272,12 @@ Ten small changes were each followed by a full tour of the rooms, and no page wa
 | Waterfall | Kills about one time in eight and puts out the lamp | Relight at once |
 | Train | Kills in real time in the corridor | Go right after it has left |
 | Tomb area | One way in; the way out kills without the bell | Carry the bell |
-| Freezing river | Does 25 percent damage at every try | Carry the boots |
+| Freezing river | Does 25 percent damage at every try | Carry the boots, or type `go west` and `go east` in full |
 | Pendulum in the Hissing room | Kills after about ten seconds | Walk straight through |
 | Desert heat | Kills at step 50 | Follow the tree hints |
-| Deadly spots | Lava (Slippery room, east), whirlpool (Magnificant cavern, down), cold (Ice room), jumping off any edge, a rainbow sprayed long ago, the East pit once the plant has been watered four times (half your health at every visit; the third in quick succession kills) | Avoid them |
+| Deadly spots | Lava (Slippery room, east), whirlpool (Magnificant cavern, down, the first time without the crystal trident), cold (Ice room), jumping off any edge, a rainbow sprayed long ago, the East pit once the plant has been watered four times (half your health at every visit; the third in quick succession kills) | Avoid them |
 | Random exits | Round room, both mazes, desert, “xyzzy” | Keep trying |
-| Parser | Its refusals are random, so a wrong word and a wrong place look the same | Try twice before giving up on a phrase |
+| Parser | Its refusals are random, so a wrong word and a wrong place look the same. It also takes `kiss` for `kill`, which is not recommended | Try twice before giving up on a phrase |
 | Faults | `detect` crashes the lesson, and `hint` is switched off | None |
 
 ## Undiscovered rooms
