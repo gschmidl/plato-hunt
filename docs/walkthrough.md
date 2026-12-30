@@ -218,7 +218,7 @@ These do something, but nothing depends on it:
 - **Pocket knife:** it kills the troll, but the sword does so more safely.
 - **Wrench:** the bolt also turns without it.
 - **Faint map:** it shows the way out of the maze, which wandering finds too.
-- **All 21 treasures:** they only score, and only in the trophy case. All 21 together at the Curtain of light do nothing either, and nor do all 43 objects in the case. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
+- **All 21 treasures:** they only score, and only in the trophy case. All 21 together at the Curtain of light do nothing either, and nor do all 43 objects in the case. With 41 of them in the case, 140 of the 142 known rooms had no new text. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
 
 Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades needs, so they may belong to the part nobody has found.
 
@@ -259,8 +259,8 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 
 | Impediment | Effect | Way around it |
 | --- | --- | --- |
-| Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (17%) or kills (16%) | LAB, then NEXT, or leave at once; about 160 blows have never hurt him, not even as Grand Master. After a robbery, look through the nearby rooms: now and then he drops a stolen piece |
-| Darkness | A grue can kill on any move without light | Keep the lamp lit: about 275 commands, then about 540 after the refill |
+| Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (17%) or kills (16%) | LAB, then NEXT, or leave at once; about 170 blows have never hurt him, not even as Grand Master. After a robbery, look through the nearby rooms: now and then he drops a stolen piece |
+| Darkness | Without light a grue can kill on any move, and even after a look at the damage or inventory page | Keep the lamp lit: about 275 commands, then about 540 after the refill |
 | Weight limit | 25 units, too little for all the treasures at once | Several short trips home through the Cellar |
 | Troll | Blocks every exit of his room | Sword |
 | Dam buttons | Each works once; blue before red locks the dam and the dome for the whole game | Red first, then blue |
