@@ -11,9 +11,9 @@ This route puts all 21 treasures in the trophy case for 456 points. The 22 other
 - **The store** is the Curtain of light. The thief steals what you carry, but he never enters this lit room. “Store it” below means: walk back there and drop it. It is only a halfway stop; objects score in the trophy case alone.
 - **Way back to the store:** reach the Troll room (north from the Chasm, south from the Deep ravine, west from the Cave below mountain), then go west, south, south.
 - **Troll:** `kill troll with knife` kills him from afar, before you have met him. It worked 14 times out of 14, outside the house and inside it, for the usual 46 to 55 points. Do it right at the start.
-- **Thief:** if he is in the room, press LAB, then NEXT. The room is drawn again without him; it worked 24 times out of 24. Leaving works too, but anything else you type gives him a turn.
+- **Thief:** if he is in the room, press LAB, then NEXT. The room is drawn again, nearly always without him: it worked 209 times out of 221. If he is still there, do it again. Leaving works too, but anything else you type gives him a turn.
 - **Round room:** every exit is random: one try in three leads to the Deep canyon, one in six to each of the other four rooms. If you land in the wrong place, step back in and try again: east from the Deep canyon, west from the Deep ravine, south from the Chasm or the Mine entrance, north from the Temple.
-- **Lamp:** type `fill lamp` when it gets dim. The gas can is good for one refill.
+- **Lamp:** it burns for 300 turns. From turn 280 on, the page warns you that it is getting dim; type `fill lamp` then. The gas can is good for one refill, which lasts 500 turns however much was left, so don’t fill it early.
 - **Never type `detect`:** it crashes the lesson.
 
 ## Walkthrough
@@ -38,7 +38,7 @@ This route puts all 21 treasures in the trophy case for 456 points. The 22 other
 | --- | --- | --- |
 | Only if you landed in the Small building | `put crown in case`, `put ruby in case`, `put mirror in case` | Three treasures are home already. |
 | Same place | `move rug`, `open trap door` | The rug hides the way down to the Cellar. |
-| down, east (or north from the Chasm) to the Troll room | `kill troll with sword` | Only if he is still alive. He lets nobody leave, so repeat it until he is dead. |
+| down, east (or north from the Chasm) to the Troll room | `kill troll with sword` | Only if he is still alive. He lets nobody leave, but one blow kills him. |
 | north, up, west, north to the Maintenance room | `take gas can` | It refills the lamp once. |
 | Same place | `push red button` | It has to come before blue; it also floods the room, so leave within six turns. |
 | Same place | `push blue button` | It frees the bolt on the dam, and the green bubble there starts to glow. |
@@ -206,7 +206,7 @@ Everything known adds up to about 855 points. As the troll’s share varies, the
 
 | Item | Found in | What is known |
 | --- | --- | --- |
-| Burned-out lantern | Cellar | It can’t be lit, filled or repaired, but it scores 20 points in the trophy case. |
+| Burned-out lantern | Cellar | It can’t be lit, filled or repaired, not even with oil, but it scores 20 points in the trophy case. |
 | Bible | End of canyon | It is “written in an unfamiliar language”, and nothing makes it readable. |
 | Candle | Shed | It gives light like the lamp, but burns out after about 55 commands. |
 | Matches | Dark-room | They only light the candle. |
@@ -219,7 +219,7 @@ These do something, but nothing depends on it:
 - **Pocket knife:** it kills the troll, even from afar.
 - **Wrench:** the bolt also turns without it.
 - **Faint map:** it shows the way out of the maze, which wandering finds too.
-- **All 21 treasures:** they only score, and only in the trophy case. All 21 together at the Curtain of light do nothing either, and nor do all 43 objects in the case. All 142 known rooms were visited with 38 to 43 of them in the case, and it changed nothing in any of them. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
+- **All 21 treasures:** they only score, and only in the trophy case. All 21 together at the Curtain of light do nothing either, and nor do all 43 objects in the case. All 142 known rooms were visited with 38 to 43 of them in the case, and it changed nothing in any of them. Carrying objects by hand changes little: 98% of all pairs of object and room have been seen, and only the grail (Cave below mountain), the bell (Draft-up), the boots (freezing river) and the size of the load (tight squeeze) make a difference. The crystal sphere shows the names of light bulbs, the torch can’t be lit and the violin can’t be played.
 
 Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades needs, so they may belong to the part nobody has found.
 
@@ -238,12 +238,14 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 | Elevator in the corner | Dingy box room | Fumes drive you out, and the eleventh try kills. |
 | Yellow and brown button | Maintenance room | A slight hum, and nothing at all. |
 | Falling house | Top of rainbow | It falls about ten seconds after you arrive, and no room changes. |
-| Warning on the scrap of paper: “BEWARE - if yo ucontinue, you will be cursed!!” | Paper room | Nothing noticeable happens if you go on, in 82 games. |
+| Warning on the scrap of paper: “BEWARE - if yo ucontinue, you will be cursed!!” | Paper room | Nothing noticeable happens if you go on, in 91 games. |
 | Shadowy figure, high windows, hanging mirror | Low window, 25 foot n/s canyon | The figure mimics you and is probably your reflection. |
 | Coal gas and old gunpowder | Coal room, Armory | An open flame sets off neither. |
 | Slimy east exit | Slippery room | It ended in lava 24 times out of 24, and each of the 43 objects has been in hand at least once. |
 | Oil on anything but the cup | West pit | “Good... Now the … is covered with oil” for all 33 objects tried, without any effect. |
 | Blocked openings | Small pit (crack), Underground reservoir (hole overhead), Outer edge cavern (ceiling fissure), Debris room (plugged passage), Circular chamber and End of canyon (boulders) | No way through has been found. |
+
+Ten small changes were each followed by a full tour of the rooms, and no page was different: the altar prayer, the open drain, the open manhole, “I see the light”, the curse warning, the used computer card, the overwatered plant, page 361 of the text book, the eaten cactus and an oiled sword.
 
 ### Scenery that never reacts usefully
 
@@ -261,19 +263,19 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 
 | Impediment | Effect | Way around it |
 | --- | --- | --- |
-| Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (17%) or kills (16%) | LAB, then NEXT, or leave at once; about 180 blows have never hurt him, not even as Grand Master or with an oiled sword. After a robbery, look through the nearby rooms: now and then he drops a stolen piece |
-| Darkness | Without light a grue can kill on any move, and even after a look at the damage or inventory page | Keep the lamp lit: about 275 commands, then about 540 after the refill |
+| Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (19%) or kills (15%) | LAB, then NEXT, or leave at once; about 180 blows have never hurt him, not even as Grand Master or with an oiled sword. After a robbery, look through the nearby rooms: now and then he drops a stolen piece |
+| Darkness | Without light a grue can kill on any move, and even after a look at the damage or inventory page | Keep the lamp lit: 300 turns, then 500 after the refill |
 | Weight limit | 25 units, too little for all the treasures at once | Several short trips home through the Cellar |
 | Troll | Blocks every exit of his room | `kill troll with knife` from afar, or the sword on the spot |
 | Dam buttons | Each works once; blue before red locks the dam and the dome for the whole game | Red first, then blue |
 | Flood in the Maintenance room | Drowns you about six turns after the red button | Leave quickly |
-| Waterfall | Can kill at random and puts out the lamp | Relight at once |
+| Waterfall | Kills about one time in eight and puts out the lamp | Relight at once |
 | Train | Kills in real time in the corridor | Go right after it has left |
 | Tomb area | One way in; the way out kills without the bell | Carry the bell |
 | Freezing river | Does 25 percent damage at every try | Carry the boots |
 | Pendulum in the Hissing room | Kills after about ten seconds | Walk straight through |
 | Desert heat | Kills at step 50 | Follow the tree hints |
-| Deadly spots | Lava (Slippery room, east), whirlpool (Magnificant cavern, down), cold (Ice room), jumping off any edge, a rainbow sprayed long ago, the East pit once the plant has been watered four times (half your health at every visit) | Avoid them |
+| Deadly spots | Lava (Slippery room, east), whirlpool (Magnificant cavern, down), cold (Ice room), jumping off any edge, a rainbow sprayed long ago, the East pit once the plant has been watered four times (half your health at every visit; the third in quick succession kills) | Avoid them |
 | Random exits | Round room, both mazes, desert, “xyzzy” | Keep trying |
 | Parser | Its refusals are random, so a wrong word and a wrong place look the same | Try twice before giving up on a phrase |
 | Faults | `detect` crashes the lesson, and `hint` is switched off | None |

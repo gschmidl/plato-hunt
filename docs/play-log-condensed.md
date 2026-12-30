@@ -1,6 +1,6 @@
 # PLATO Adventure: condensed play log
 
-Made from the full log (1,576,460 lines, 112,783 commands). Each text appears once per room; ×n = how often it came, L = line of its first occurrence in the full log.
+Made from the full log (1,576,493 lines, 112,784 commands). Each text appears once per room; ×n = how often it came, L = line of its first occurrence in the full log.
 
 A command the game doesn't understand gets one of these replies at random: Huh? / I'm still confused. / I'm sure you can come up with something better. / Pardon me? / Please, I have a limited vocabulary. / Sorry, but I don't understand. / That's silly. / You must be kidding. Such commands are only listed by name.
 

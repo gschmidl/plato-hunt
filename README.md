@@ -57,9 +57,9 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 
 **Impediments:**
 
-- The thief robs, wounds or kills, and about 180 blows have never hurt him, not even as Grand Master or with an oiled sword. The troll dies even from afar (`kill troll with knife` outside the house or inside it, 14 times out of 14); the thief doesn't (30 tries). Press LAB, then NEXT, and he is gone (24 times out of 24), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
+- The thief robs, wounds or kills, and about 180 blows have never hurt him, not even as Grand Master or with an oiled sword. The troll dies at the first blow (315 times out of 315), even from afar (`kill troll with knife` outside the house or inside it, 14 times out of 14); the thief doesn't (30 tries). Press LAB, then NEXT, and he is gone (209 times out of 221; if not, do it again), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
 - The parser answers unknown words and wrong ideas with the same random refusals. Try everything twice.
-- The lamp lasts about 275 commands, then about 540 more after its only refill.
+- The lamp lasts 300 turns, then 500 more after its only refill. It warns you during the last 20. Filling it early wastes gas.
 - You can carry 25 units, and many exits are random.
 - `put all in case` gives no points. `take all from case` is a slip in the original: in the Small building it puts the first 17 objects of the game into your hands, wherever they are, but costs their 210 points.
 - `detect` crashes the lesson, and `hint` is switched off.
@@ -79,7 +79,7 @@ Every object scores in the trophy case, not only the treasures. All 43 of them i
 | [docs/vocabulary-check.txt](docs/vocabulary-check.txt) | Which words the parser knows |
 | [docs/best-game-commands.txt](docs/best-game-commands.txt) | Every command of the 457-point game |
 | [docs/play-log-condensed.md](docs/play-log-condensed.md) | Every command tried and its reply, by room |
-| [docs/play-log.zip](docs/play-log.zip) | The complete log, 101,000 commands. "L" numbers elsewhere are its line numbers. |
+| [docs/play-log.zip](docs/play-log.zip) | The complete log, 112,000 commands. "L" numbers elsewhere are its line numbers. |
 | [pterm-6.0.4-win64.zip](pterm-6.0.4-win64.zip) | Modified Pterm for 64-bit Windows 10 and 11 |
 | [pterm-6.0.4-win7-32.zip](pterm-6.0.4-win7-32.zip) | The same for 32-bit Windows 7 and later |
 | [pterm](pterm) | The 64-bit Pterm again, unzipped |
