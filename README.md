@@ -46,7 +46,7 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 - Jeweled coffin (Egyptian tomb): can't be moved or opened
 - "The unknown implementors are godlike" (ancient book on the Altar): does nothing anywhere
 - Foreign inscriptions and chanting from above (Temple)
-- Elevator full of fumes (Dingy box room): kills on the eleventh try
+- Elevator full of fumes (Dingy box room): kills on the twelfth try in a row
 - Yellow and brown button (Maintenance room)
 - Falling house (Top of rainbow): changes nothing
 - Scrap of paper (Paper room): it warns "BEWARE - if yo ucontinue, you will be cursed!!", but nothing noticeable happens if you go on

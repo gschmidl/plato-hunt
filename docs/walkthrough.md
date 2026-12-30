@@ -40,7 +40,7 @@ This route puts all 21 treasures in the trophy case for 456 points. The 22 other
 | Same place | `move rug`, `open trap door` | The rug hides the way down to the Cellar. |
 | down, east (or north from the Chasm) to the Troll room | `kill troll with sword` | Only if he is still alive. He lets nobody leave, but one blow kills him. |
 | north, up, west, north to the Maintenance room | `take gas can` | It refills the lamp once. |
-| Same place | `push red button` | It has to come before blue; it also floods the room, so leave within six turns. |
+| Same place | `push red button` | It has to come before blue; it also floods the room, so be out within a minute. |
 | Same place | `push blue button` | It frees the bolt on the dam, and the green bubble there starts to glow. |
 | south, east to the Dam | `turn bolt with wrench` | It drains the dam and opens the way down from the Deep ravine, even if you have no wrench. |
 | down, south, west, south, south to the Curtain of light | `drop bell`, `drop gas can`, `drop crown`, `drop ruby`, `drop mirror` | Everything is safe from the thief here. |
@@ -235,7 +235,7 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 | Jeweled coffin | Egyptian tomb | It can’t be moved or opened. |
 | “The unknown implementors are godlike” | Ancient book on the Altar | Saying it does nothing anywhere. |
 | Foreign inscriptions, chanting from above | Temple | They can’t be read, and nothing leads up. |
-| Elevator in the corner | Dingy box room | Fumes drive you out, and the eleventh try kills. |
+| Elevator in the corner | Dingy box room | Fumes drive you out, and the twelfth try in a row kills. |
 | Yellow and brown button | Maintenance room | A slight hum, and nothing at all. |
 | Falling house | Top of rainbow | It falls about ten seconds after you arrive, and no room changes. |
 | Warning on the scrap of paper: “BEWARE - if yo ucontinue, you will be cursed!!” | Paper room | Nothing noticeable happens if you go on, in 91 games. |
@@ -264,11 +264,11 @@ Ten small changes were each followed by a full tour of the rooms, and no page wa
 | Impediment | Effect | Way around it |
 | --- | --- | --- |
 | Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (19%) or kills (15%) | LAB, then NEXT, or leave at once; about 180 blows have never hurt him, not even as Grand Master or with an oiled sword. After a robbery, look through the nearby rooms: now and then he drops a stolen piece |
-| Darkness | Without light a grue can kill on any move, and even after a look at the damage or inventory page | Keep the lamp lit: 300 turns, then 500 after the refill |
+| Darkness | Without light a grue kills on about one dark page in seven, whether you walked in or only closed the damage or inventory page | Keep the lamp lit: 300 turns, then 500 after the refill |
 | Weight limit | 25 units, too little for all the treasures at once | Several short trips home through the Cellar |
 | Troll | Blocks every exit of his room | `kill troll with knife` from afar, or the sword on the spot |
 | Dam buttons | Each works once; blue before red locks the dam and the dome for the whole game | Red first, then blue |
-| Flood in the Maintenance room | Drowns you about six turns after the red button | Leave quickly |
+| Flood in the Maintenance room | The water rises about every eight seconds while you are inside, and drowns you after a good minute | Leave quickly |
 | Waterfall | Kills about one time in eight and puts out the lamp | Relight at once |
 | Train | Kills in real time in the corridor | Go right after it has left |
 | Tomb area | One way in; the way out kills without the bell | Carry the bell |
