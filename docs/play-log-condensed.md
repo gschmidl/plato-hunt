@@ -1,6 +1,6 @@
 # PLATO Adventure: condensed play log
 
-Made from the full log (1,576,493 lines, 112,784 commands). Each text appears once per room; ×n = how often it came, L = line of its first occurrence in the full log.
+Made from the full log (1,576,969 lines, 112,843 commands). Each text appears once per room; ×n = how often it came, L = line of its first occurrence in the full log.
 
 A command the game doesn't understand gets one of these replies at random: Huh? / I'm still confused. / I'm sure you can come up with something better. / Pardon me? / Please, I have a limited vocabulary. / Sorry, but I don't understand. / That's silly. / You must be kidding. Such commands are only listed by name.
 
@@ -893,7 +893,7 @@ You are in the wine cellar below the house. There is a open trap door in the cei
 **Moves:**
 
 - `down`: You can't go that way! (×2, L241309)
-- `east`: -> Troll room (×939, L544) / -> (in the dark) (×2, L122938)
+- `east`: -> Troll room (×940, L544) / -> (in the dark) (×2, L122938)
 - `north`: You can't go that way! (×6, L44083)
 - `score`: -> Troll room (L1469)
 - `south`: -> North-south passage (×753, L10150) / -> (in the dark) (×3, L241870)
@@ -1861,7 +1861,7 @@ You are on top of flood control dam #3. To the west is an exit to what appears t
 - `north`: You can't go that way! (×8, L112661) / -> Maintenance room (L789074)
 - `south`: -> Cave below mountain (×23, L18208)
 - `up`: You can't go that way! (×5, L112859)
-- `west`: -> Waiting room (×267, L7178) / -> (in the dark) (×2, L44215)
+- `west`: -> Waiting room (×268, L7178) / -> (in the dark) (×2, L44215)
 
 **Commands with a real reply:**
 
@@ -2093,7 +2093,7 @@ You are in a deep ravine at the base of a dam. There are pathways going up, sout
 - `i see the light`: -> Troll room (L1074330)
 - `north`: You can't go that way! (×6, L112397) / -> Deep canyon (L782161)
 - `south`: -> Troll room (×541, L9952)
-- `up`: -> Dam (×238, L44182) / -> Deep ravine (L356524)
+- `up`: -> Dam (×239, L44182) / -> Deep ravine (L356524)
 - `west`: -> Round room (×1131, L8399) / we (L782157) / -> (in the dark) (L818524) / we [typed, not yet sent] we (L917941)
 
 **Commands with a real reply:**
@@ -4247,15 +4247,20 @@ You are in what appears to have been the maintenance room for the dam, judging b
 - `drop can`: There is a small gas can sitting here. (×3, L1535341)
 - `drop card`: You don't have the computer card! (L387109)
 - `drop gas can`: There is a small gas can sitting here. (L1330245)
+- `fill burned-out lantern`: Fill a burned-out lantern? (L1576800)
 - `fill can`: Fill a gas can? (×4, L136700)
 - `fill cup`: Fill a tin cup? (×3, L134602) / The water level is now up to your ankles. p Fill a tin cup? (L385302)
 - `fill gas can`: The water level is now up to your neck. (L178841) / Fill a gas can? (L179469) / The water level is now up to your shins. (L179601)
 - `fill gas can with water`: The water level is now up to your shins. (L136667)
-- `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×5, L83841)
+- `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×6, L83841) / You don't have a gas can. (L1576711) / The gas can is empty. (L1576903)
+- `fill lantern`: Fill a burned-out lantern? (×4, L1576706)
 - `i see the light`: Good for you! (L1079616)
-- `inventory`: (inventory page) (L136733)
+- `inventory`: (inventory page) (×5, L136733)
 - `light candle`: You don't have the candle! (L1014659)
+- `light lantern`: Turn on a burned-out lantern? (×4, L1576810)
+- `light matches`: Done. (L1576820)
 - `load gas can`: The water level is now high in your lungs. (L178907)
+- `load lantern`: Fill a burned-out lantern? (L1576790)
 - `look in sphere`: The message reads: Westinghouse Sealed Beam Headlight (L300472)
 - `move chests`: Move what? (L441613)
 - `open chests`: Open what? (L441617)
@@ -4268,16 +4273,20 @@ You are in what appears to have been the maintenance room for the dam, judging b
 - `read bible`: You don't have the bible! (L1070848)
 - `read card`: You don't have the computer card! (L387104)
 - `replenish gas can`: I'm afraid you have downed yourself. You have died! Please press NEXT (L178940)
+- `replenish lantern`: Fill a burned-out lantern? (L1576795)
 - `rub mirror`: You must be kidding. The water level is now up to your chest. (L488506)
 - `take`: But there is nothing to take! (L1330241)
-- `take gas can`: Taken! (×212, L7244)
+- `take gas can`: Taken! (×213, L7244)
+- `turn off lamp`: Your gas lamp is now ! (L1576838)
+- `turn on lamp`: Done. (L1576848)
+- `turn on lantern`: Turn on a burned-out lantern? (×2, L1576815)
 - `type`: But there is nothing to take! (L387134)
 - `type card`: But there is nothing to take! (L387138)
 - `water`: The water level is now up to your neck. (L136833)
 - `wave rod`: Waving the rusty rod does nothing. (L496289)
 - `y`: The water level is now up to your ankles. (L178445)
 
-**Not understood or no reply:** break wall, climb, climb chests, climb panel, climb tool chest, close door, crawl, cross, dig, dig hole, dive, drink water, enter, enter chests, enter panel, enter tool chest, exorcise, exorcise ghost, exorcise the unknown implementors, feed card, fill cup with water ×3, give card, in, insert card, insert computer card, knock, knock on door, lie, listen, lower rope, move panel, move tool chest, ne, north-east, north-west, northeast, northwest, nw, open door, open panel, open tool chest, play violin, plover, pray, pray to the unknown implementors, push bubble, push card, push lever, push wall, put card in panel, put card in slot, put computer card in slot, put cup in water, read between the lines, read panel, read sign, read wall, read writing, ring bell, se, set fire, show card, sit, slide, slot, south-east, south-west, squeeze, sw, swim, take bodies, take water, the unknown implementors are godlike, tie rope, touch bubble, touch wall, unknown implementors, unlock door with keys, xyzzq ×3, yes ×2
+**Not understood or no reply:** break wall, climb, climb chests, climb panel, climb tool chest, close door, crawl, cross, dig, dig hole, dive, drink water, enter, enter chests, enter panel, enter tool chest, exorcise, exorcise ghost, exorcise the unknown implementors, feed card, fill cup with water ×3, fill lantern with gas, fill lantern with gas can, give card, in, insert card, insert computer card, knock, knock on door, lie, light lantern with matches, listen, lower rope, move panel, move tool chest, ne, north-east, north-west, northeast, northwest, nw, open door, open panel, open tool chest, play violin, plover, pour gas in lantern, pray, pray to the unknown implementors, push bubble, push card, push lever, push wall, put card in panel, put card in slot, put computer card in slot, put cup in water, put gas in lantern, read between the lines, read panel, read sign, read wall, read writing, refill lantern, ring bell, se, set fire, show card, sit, slide, slot, south-east, south-west, squeeze, sw, swim, take bodies, take water, the unknown implementors are godlike, tie rope, touch bubble, touch wall, unknown implementors, unlock door with keys, xyzzq ×3, yes ×2
 
 ## Manhole
 
@@ -5750,7 +5759,7 @@ You are inside the small building. You discover that this is a one room house. T
 **Moves:**
 
 - `cough`: -> South forest (L1326046)
-- `down`: -> Cellar (×254, L511) / You can't go that way! (×3, L423058) / -> Small building (L36086) / -> South forest (L413938) / -> North forest (L419552)
+- `down`: -> Cellar (×255, L511) / You can't go that way! (×3, L423058) / -> Small building (L36086) / -> South forest (L413938) / -> North forest (L419552)
 - `ears`: -> East forest (L1326301)
 - `east`: -> East forest (×364, L227710) / -> Small building (×12, L715578)
 - `exist`: -> Outside building (L1326361)
@@ -5762,13 +5771,13 @@ You are inside the small building. You discover that this is a one room house. T
 - `look`: -> Small building (×3, L1328996)
 - `mouth`: -> South forest (L1327447)
 - `north`: -> North forest (×18, L228106) / Press SHIFT/HELP to quit this game, NEXT to continue (L418099) / > n -> Small building (L424887) / South forest You are in a dense forest. You have tried to continue onward, but there doesn't seem to be anyway you can continue. I would suggest going back where you came ! -------------------- screen erased -------------------- (L424887) / -> Small building (L424950) / North forest You are in a dense forest. You have tried to continue onward, but there doesn't seem to be anyway you can continue. I would suggest going back where you came ! -------------------- screen erased -------------------- (L424950)
-- `open trap door`: The trap door is open! (×233, L378) / The trap door is already open! (×2, L657644) / -> South forest (L413806) / -> North forest (L419420) / door (L1142120)
+- `open trap door`: The trap door is open! (×234, L378) / The trap door is already open! (×2, L657644) / -> South forest (L413806) / -> North forest (L419420) / door (L1142120)
 - `out`: -> Outside building (×3, L437698)
 - `return`: -> Outside building (L1163878)
 - `rotten`: -> Outside building (L1328016)
 - `south`: -> South forest (×47, L36086) / You can't go that way! -> Small building (×2, L414888) / -> Outside building (L417606) / Press SHIFT/HELP to quit this game, NEXT to continue fie (L418033) / -> North forest (L420800) / You can't go that way! (L423025) / -> Small building (L423155) / (inventory page) (L424798)
 - `take sword`: But there is nothing to take! (L777572) / e swo (L777721) / -> East forest (L785590) / Taken! (L1455735)
-- `turn on lamp`: There is a rug heaped in the corner, and an open trap door in the middle of the floor. (×57, L26329) / Done. (×53, L36086) / Done. -> Small building (×50, L296394) / Your gas lamp is already lit! (×5, L1393691) / -> Small building (L1074546)
+- `turn on lamp`: There is a rug heaped in the corner, and an open trap door in the middle of the floor. (×57, L26329) / Done. (×54, L36086) / Done. -> Small building (×50, L296394) / Your gas lamp is already lit! (×5, L1393691) / -> Small building (L1074546)
 - `up`: You can't go that way! (×3, L228370) / You can't go that way! [typed, not yet sent] n (L411142) / -> North forest (L419816)
 - `west`: -> Outside building (×361, L6287) / -> South forest (L407331) / -> North forest (L414268)
 - `wet`: -> Outside building (L1328839)
@@ -5803,6 +5812,8 @@ You are inside the small building. You discover that this is a one room house. T
 - `drop`: Drop what? (L1329224)
 - `drop all`: There is a small pocket knife laying here. There is a large gas lamp. There is no faint map here. (L1242552) / There is a small pocket knife laying here. There is a large gas lamp. All taken. (L1242618) / There is a small pocket knife laying here. There is a large sword here. There is a ring of skeleton keys. There is a large gas lamp. There is a book of matches. There is a faint map. There is a coil of rope. There is an exquisite jade figurine here. There is an enormous diamond (perfectly cut) here. There is a burned out lantern here. There is an old leather bag bulging with coins here. There is a large platinum bar here. There is a pearl necklace here. There is a hand-held mirror covered with diamonds. There is a ruby lying here. Neptune's own crystal trident is here. There is an ivory torch here. (L1410261)
 - `drop atomizer`: There is an atomizer on the ground here. (L1489923)
+- `drop bag`: There is an old leather bag bulging with coins here. (L1576527)
+- `drop bar`: There is a large platinum bar here. (L1576531)
 - `drop bell`: There is a small brass bell here. (×3, L1042340) / You don't have the bell! (L1043645)
 - `drop below`: You don't have the bell! (L1210833)
 - `drop boots`: A pair of boots are laying here. (×4, L714482)
@@ -5818,25 +5829,31 @@ You are inside the small building. You discover that this is a one room house. T
 - `drop catch`: You don't have the matches! (L1219993)
 - `drop cup`: There is a small tin cup sitting here. (×3, L1042344) / You don't have the tin cup! (L1043650)
 - `drop daemon`: You don't have the huge diamond! (L1241639)
+- `drop diamond`: There is an enormous diamond (perfectly cut) here. (L1576523)
 - `drop egg`: There is a jewel-encrusted egg here. (L1351590)
 - `drop everything`: There is a small pocket knife laying here. (L1222146) / There is a small pocket knife laying here. There is a large gas lamp. All taken. (L1242420) / There is a small pocket knife laying here. There is a large gas lamp. There is no faint map here. (L1242519)
+- `drop figurine`: There is an exquisite jade figurine here. (L1576519)
 - `drop gild`: You don't have the pot of gold! (L1242217)
-- `drop keys`: There is a ring of skeleton keys. (×7, L714486)
+- `drop keys`: There is a ring of skeleton keys. (×8, L714486)
 - `drop kindle`: You don't have the candle! (L1210715)
 - `drop knife`: There is a small pocket knife laying here. (×5, L1042348) / You don't have the pocket knife! (L1043655)
 - `drop lamp`: There is a large gas lamp. (L1329058)
 - `drop latin`: You don't have the burned-out lantern! (L1210117)
+- `drop map`: There is a faint map. (L1576555)
 - `drop march`: You don't have the matches! (L1210107)
 - `drop mattress`: You don't have the matches! (L1221928)
+- `drop mirror`: There is a hand-held mirror covered with diamonds. (L1576539)
 - `drop murmur`: You don't have the hand mirror! (L1241788)
-- `drop necklace`: There is a pearl necklace here. (L1352134)
+- `drop necklace`: There is a pearl necklace here. (×2, L1352134)
 - `drop nest`: There is a small birds nest here. (L1352142)
 - `drop news`: You don't have the birds nest! (L1225100)
 - `drop paddle`: You don't have the candle! (L1210720)
 - `drop pinnacle`: You don't have the pearl necklace! (L1221639)
 - `drop robot`: You don't have the ruby! (L1219870)
 - `drop rod`: There is a rusty rod laying here with a star on it. (×2, L705363)
+- `drop rope`: There is a coil of rope. (L1576559)
 - `drop rosary`: You don't have the clockwork canary! (L1210194)
+- `drop ruby`: There is a ruby lying here. (L1576543)
 - `drop sand`: You don't have the computer card! (L1220462)
 - `drop sceptre`: You don't have the crystal sphere! (L1219875)
 - `drop shovel`: There is a large shovel here. (×6, L706276)
@@ -5844,8 +5861,8 @@ You are inside the small building. You discover that this is a one room house. T
 - `drop statue`: There is a beautiful statue here. (L1374966)
 - `drop statuette`: You don't have the statue! (L1222141)
 - `drop text book`: There is a text book on the floor here. (×2, L714478)
-- `drop torch`: You don't have the torch! (L1210102)
-- `drop trident`: Neptune's own crystal trident is here. (L1352138)
+- `drop torch`: You don't have the torch! (L1210102) / There is an ivory torch here. (L1576547)
+- `drop trident`: Neptune's own crystal trident is here. (×2, L1352138)
 - `drop wrench`: There is a wrench here. (×3, L1042336) / You don't have the wrench! (L1043640)
 - `dry`: Drop what? (L1326281)
 - `dull`: Drop what? (L1326289)
@@ -7112,7 +7129,7 @@ You are inside the small building. You discover that this is a one room house. T
 - `move route`: Move what? (L1238105)
 - `move rubber`: Move what? (L1236165)
 - `move rubble rudder`: Move what? (L1236169)
-- `move rug`: With a great effort, you move the rug into the corner of the room. You now see a trap door that was hidden by the rug. (×235, L345)
+- `move rug`: With a great effort, you move the rug into the corner of the room. You now see a trap door that was hidden by the rug. (×236, L345)
 - `move ruin`: Move what? (L1240355)
 - `move ruler rumor`: Move what? (L1238113)
 - `move rumble`: Move what? (L1236181)
@@ -7650,7 +7667,7 @@ You are inside the small building. You discover that this is a one room house. T
 - `stab sword`: Fight who? (L777635)
 - `take`: But there is nothing to take! (×4, L1329012) / That what? (×2, L1329066) / Taken! (L1328983)
 - `take all`: All taken. (×2, L1242387)
-- `take all from case`: You have all you can carry! (×20, L1385041)
+- `take all from case`: You have all you can carry! (×21, L1385041)
 - `take bell`: There is a small pocket knife laying here. There is a ring of skeleton keys. There is a book of matches. There is a faint map. There is a wrench here. And more! Taken! (L1126536) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a wrench here. There is a large shovel here. There is a small tin cup sitting here. And more! Taken! (L1142029) / There is a small pocket knife laying here. There is a large sword here. There is a large gas lamp. There is a faint map. There is a burned out lantern here. And more! Taken! (L1374970)
 - `take bell from case`: Done! (×2, L1372178)
 - `take bible`: There is a small pocket knife laying here. There is a ring of skeleton keys. There is a book of matches. There is a faint map. There is a wrench here. And more! Taken! (L1126546) / There is no bible here. (L1142039) / There is a small pocket knife laying here. There is a large sword here. There is a large gas lamp. There is a faint map. There is a burned out lantern here. And more! Taken! (L1374984)
@@ -8369,7 +8386,7 @@ You are in a room with passages leading in all directions. There are large scrat
 - `down`: You can't go that way! (×6, L10051)
 - `east`: -> Cave below mountain (×88, L9985) / The troll is blocking your path! The troll seems to be afraid to come near you. (L55045)
 - `fie`: -> Deep ravine (L354692)
-- `north`: -> Deep ravine (×699, L9919)
+- `north`: -> Deep ravine (×700, L9919)
 - `south`: -> Chasm (×312, L14211) / The troll is blocking your path! The axe gets you right in the side. Ouch! (L643) / The troll is blocking your path! The troll's axe swings down hard and gashes your leg. (L55012)
 - `up`: You can't go that way! (×10, L10084) / The troll is blocking your path! The axe gets you right in the side. Ouch! up You have died! Please press NEXT (L55111)
 - `west`: -> Cellar (×755, L974) / The troll is blocking your path! The troll's swing almost knocks you over as you barely parry in time. (L610) / The troll is blocking your path! The troll seems to be afraid to come near you. (L55078) / The troll is blocking your path! The troll lands a killing blow. You are dead. west You have died! Please press NEXT (L111619)
@@ -8565,7 +8582,7 @@ This room appears to have been the waiting room for groups touring the dam. Ther
 
 - `down`: You can't go that way! (×37, L113255)
 - `east`: -> Dam (×266, L7442)
-- `north`: -> Maintenance room (×268, L7211) / The room is flooded with water. You can't enter. (×2, L490953)
+- `north`: -> Maintenance room (×269, L7211) / The room is flooded with water. You can't enter. (×2, L490953)
 - `south`: You can't go that way! (×38, L113090)
 - `up`: You can't go that way! (×38, L113222)
 - `west`: You can't go that way! (×38, L113189)
@@ -9008,13 +9025,13 @@ You are in a very windy passage. The force of the wind almost knocks you over. E
 
 ## Failure replies in all rooms
 
-- Please, I have a limited vocabulary. ×1550
+- Please, I have a limited vocabulary. ×1552
 - Sorry, but I don't understand. ×1505
-- That's silly. ×1494
+- That's silly. ×1495
+- Huh? ×1490
 - Pardon me? ×1490
-- Huh? ×1489
-- You must be kidding. ×1478
-- I'm sure you can come up with something better. ×1458
+- You must be kidding. ×1479
+- I'm sure you can come up with something better. ×1459
 - I'm still confused. ×1440
 
 ## Pages outside the rooms
@@ -11061,7 +11078,7 @@ Novice Adventurer.
 The troll seems to be afraid to come near you.
 ```
 
-L806968, ×14:
+L806968, ×15:
 
 ```
 You have killed him! His body disappears in a puff
@@ -12256,7 +12273,7 @@ bottom of the pit. It just barely reaches the edge
 of the pit.
 ```
 
-L1384801, ×51:
+L1384801, ×52:
 
 ```
 You have a score of -33 points (in 21 turns). This

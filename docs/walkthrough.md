@@ -10,7 +10,7 @@ This route puts all 21 treasures in the trophy case for 456 points. The 22 other
 
 - **The store** is the Curtain of light. The thief steals what you carry, but he never enters this lit room. “Store it” below means: walk back there and drop it. It is only a halfway stop; objects score in the trophy case alone.
 - **Way back to the store:** reach the Troll room (north from the Chasm, south from the Deep ravine, west from the Cave below mountain), then go west, south, south.
-- **Troll:** `kill troll with knife` kills him from afar, before you have met him. It worked 14 times out of 14, outside the house and inside it, for the usual 46 to 55 points. Do it right at the start.
+- **Troll:** `kill troll with knife` kills him from afar, before you have met him. It worked 15 times out of 15, outside the house and inside it, for the usual 46 to 55 points. Do it right at the start.
 - **Thief:** if he is in the room, press LAB, then NEXT. The room is drawn again, nearly always without him: it worked 209 times out of 221. If he is still there, do it again. Leaving works too, but anything else you type gives him a turn.
 - **Round room:** every exit is random: one try in three leads to the Deep canyon, one in six to each of the other four rooms. If you land in the wrong place, step back in and try again: east from the Deep canyon, west from the Deep ravine, south from the Chasm or the Mine entrance, north from the Temple.
 - **Lamp:** it burns for 300 turns. From turn 280 on, the page warns you that it is getting dim; type `fill lamp` then. The gas can is good for one refill, which lasts 500 turns however much was left, so don’t fill it early.
@@ -206,7 +206,7 @@ Everything known adds up to about 855 points. As the troll’s share varies, the
 
 | Item | Found in | What is known |
 | --- | --- | --- |
-| Burned-out lantern | Cellar | It can’t be lit, filled or repaired, not even with oil, but it scores 20 points in the trophy case. |
+| Burned-out lantern | Cellar | It can’t be filled, lit or repaired, neither with the full gas can nor with oil, but it scores 20 points in the trophy case. |
 | Bible | End of canyon | It is “written in an unfamiliar language”, and nothing makes it readable. |
 | Candle | Shed | It gives light like the lamp, but burns out after about 55 commands. |
 | Matches | Dark-room | They only light the candle. |

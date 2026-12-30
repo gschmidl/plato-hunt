@@ -129,7 +129,7 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 
 ## Cellar
 - abandon every hope -> *DEATH* (1)
-- east -> Troll room (946)
+- east -> Troll room (947)
 - kill me -> *DEATH* (1)
 - score -> Troll room (1)
 - south -> North-south passage (759), *DEATH: grue* (1)
@@ -249,7 +249,7 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 - down -> Deep ravine (243)
 - jump -> *DEATH: fall* (1)
 - south -> Cave below mountain (23)
-- west -> Waiting room (279)
+- west -> Waiting room (280)
 - blocked: east, north, up
 
 ## Dark-room
@@ -286,7 +286,7 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 - kill thief with sword -> *DEATH: thief* (2)
 - score -> Outside building (1)
 - south -> Troll room (544)
-- up -> Dam (242), Deep ravine (1) ?
+- up -> Dam (243), Deep ravine (1) ?
 - west -> Round room (1145)
 - blocked: east, north
 
@@ -735,7 +735,7 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 - abandon every hope -> *DEATH* (2)
 - commit suicide -> *DEATH* (1)
 - cough -> South forest (1)
-- down -> Cellar (327), South forest (1) ?, North forest (1) ?
+- down -> Cellar (328), South forest (1) ?, North forest (1) ?
 - ears -> East forest (1)
 - east -> East forest (380), Small building (19)
 - exist -> Outside building (1)
@@ -866,7 +866,7 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 - abandon every hope -> *DEATH* (1)
 - east -> Cave below mountain (88), Troll room (1) ?
 - fie -> Deep ravine (1)
-- north -> Deep ravine (702)
+- north -> Deep ravine (703)
 - south -> Chasm (317), Troll room (2) ?
 - up -> *DEATH: troll* (1)
 - west -> Cellar (756), Troll room (2) ?, *DEATH: troll* (1)
@@ -901,7 +901,7 @@ or twice next to a dominant destination: screen lag, or a rare random exit.
 
 ## Waiting room
 - east -> Dam (277)
-- north -> Maintenance room (277)
+- north -> Maintenance room (278)
 - blocked: down, south, up, west
 
 ## Warm walls

@@ -403,7 +403,7 @@
     "*DEATH*": 1
    },
    "east": {
-    "Troll room": 946
+    "Troll room": 947
    },
    "kill me": {
     "*DEATH*": 1
@@ -792,7 +792,7 @@
     "Cave below mountain": 23
    },
    "west": {
-    "Waiting room": 279
+    "Waiting room": 280
    }
   }
  },
@@ -910,7 +910,7 @@
     "Troll room": 544
    },
    "up": {
-    "Dam": 242,
+    "Dam": 243,
     "Deep ravine": 1
    },
    "west": {
@@ -2372,7 +2372,7 @@
     "South forest": 1
    },
    "down": {
-    "Cellar": 327,
+    "Cellar": 328,
     "North forest": 1,
     "South forest": 1
    },
@@ -2800,7 +2800,7 @@
     "Deep ravine": 1
    },
    "north": {
-    "Deep ravine": 702
+    "Deep ravine": 703
    },
    "south": {
     "Chasm": 317,
@@ -2912,7 +2912,7 @@
     "Dam": 277
    },
    "north": {
-    "Maintenance room": 277
+    "Maintenance room": 278
    }
   }
  },
