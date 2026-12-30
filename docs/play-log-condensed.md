@@ -1,6 +1,6 @@
 # PLATO Adventure: condensed play log
 
-Made from the full log (1,471,576 lines, 105,990 commands). Each text appears once per room; ×n = how often it came, L = line of its first occurrence in the full log.
+Made from the full log (1,481,242 lines, 106,590 commands). Each text appears once per room; ×n = how often it came, L = line of its first occurrence in the full log.
 
 A command the game doesn't understand gets one of these replies at random: Huh? / I'm still confused. / I'm sure you can come up with something better. / Pardon me? / Please, I have a limited vocabulary. / Sorry, but I don't understand. / That's silly. / You must be kidding. Such commands are only listed by name.
 
@@ -219,9 +219,9 @@ You are in a series of twisty tiny passages that all look alike. (L15070)
 
 **Also seen in its text:**
 
-- There is a ring of skeleton keys. (×198, L15235)
-- There is a sinister looking individual leaning against the wall nearby. (×160, L15697)
-- He doesn't look friendly! (×160, L15697)
+- There is a ring of skeleton keys. (×200, L15235)
+- There is a sinister looking individual leaning against the wall nearby. (×162, L15697)
+- He doesn't look friendly! (×162, L15697)
 - There is a small pocket knife laying here. (×94, L272999)
 - There is a burned out lantern here. (×94, L272999)
 - There is a candle here. (×92, L272999)
@@ -235,23 +235,23 @@ You are in a series of twisty tiny passages that all look alike. (L15070)
 
 **Moves:**
 
-- `d`: -> Alike maze (×384, L540432) / -> Deep canyon (×18, L549956) / Alike maze You are in a series of twisty tiny passages that all look alike. d -------------------- screen erased -------------------- (L782358)
+- `d`: -> Alike maze (×392, L540432) / -> Deep canyon (×18, L549956) / Alike maze You are in a series of twisty tiny passages that all look alike. d -------------------- screen erased -------------------- (L782358)
 - `down`: -> Alike maze (×50, L276889) / There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×6, L54682) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! (×5, L267422) / There is a ring of skeleton keys. (×4, L54484) / -> Deep canyon (×2, L278467) / There is a small pocket knife laying here. (L263277) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. (L266498) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (L270722) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is almost out! (L275078) / -> (in the dark) (L275144) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is quite dim. (L283471)
-- `e`: -> Alike maze (×441, L508560) / -> Deep canyon (×13, L583060)
+- `e`: -> Alike maze (×450, L508560) / -> Deep canyon (×13, L583060)
 - `east`: -> Alike maze (×56, L276830) / -> Deep canyon (×11, L16358) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! (×9, L268676) / There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×5, L16061) / There is a ring of skeleton keys. (×2, L15433) / There is a small pocket knife laying here. (L262914) / There is a small pocket knife laying here. Your lamp is getting dimmer. (L263706)
-- `n`: -> Alike maze (×387, L508549) / -> Deep canyon (×15, L509054)
+- `n`: -> Alike maze (×394, L508549) / -> Deep canyon (×16, L509054)
 - `north`: -> Alike maze (×61, L276664) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! (×16, L266630) / -> Deep canyon (×13, L97077) / There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×3, L18935) / There is a ring of skeleton keys. (L15103) / There is a small pocket knife laying here. Your lamp is quite dim. (L263937) / There is a small pocket knife laying here. There is a ring of skeleton keys. (L265805) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. (L266069) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is almost out! (L283504) / Since you have no light, itis very hard to distinguish what is in the area. (L283702)
-- `s`: -> Alike maze (×440, L508582) / -> Deep canyon (×17, L559236)
-- `south`: -> Alike maze (×164, L276721) / There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×6, L15962) / -> Deep canyon (×6, L23027) / There is a ring of skeleton keys. (×4, L18506) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! (×3, L269171) / There is a small pocket knife laying here. (×2, L262551) / There is a small pocket knife laying here. There is a ring of skeleton keys. (L265838) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is almost out! (L283537)
-- `u`: -> Alike maze (×411, L508571) / -> Deep canyon (×20, L541821)
+- `s`: -> Alike maze (×447, L508582) / -> Deep canyon (×18, L559236)
+- `south`: -> Alike maze (×165, L276721) / There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×6, L15962) / -> Deep canyon (×6, L23027) / There is a ring of skeleton keys. (×4, L18506) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! (×3, L269171) / There is a small pocket knife laying here. (×2, L262551) / There is a small pocket knife laying here. There is a ring of skeleton keys. (L265838) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is almost out! (L283537)
+- `u`: -> Alike maze (×418, L508571) / -> Deep canyon (×21, L541821)
 - `up`: -> Alike maze (×57, L276901) / -> Deep canyon (×8, L20684) / There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×7, L19463) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! (×3, L268346) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is getting dimmer. (×2, L274682) / There is a ring of skeleton keys. (L96780) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (L273824) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is quite dim. (L274847)
-- `w`: -> Alike maze (×430, L508593) / -> Deep canyon (×16, L572784)
+- `w`: -> Alike maze (×438, L508593) / -> Deep canyon (×17, L572784)
 - `west`: -> Alike maze (×60, L276865) / -> Deep canyon (×8, L15202) / There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (×7, L19661) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! (×6, L267257) / There is a ring of skeleton keys. There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (L54715) / There is a small pocket knife laying here. Your lamp is quite dim. (L263871) / -> (in the dark) (L264168) / There is a small pocket knife laying here. There is a ring of skeleton keys. There is a burned out lantern here. There is a candle here. There is a wrench here. And more! Your lamp is getting dimmer. (L283273)
 
 **Commands with a real reply:**
 
 - `[data]`: (inventory page) (×2, L15763)
-- `[lab]`: You have no damage. Press NEXT (×9, L1362493)
+- `[lab]`: You have no damage. Press NEXT (×11, L1362493)
 - `drop brick`: There is a small brick made of clay here. The thief, being as descrete as possible, takes everything of value you have and leaves. There is a sinister looking individual leaning against the wall nearby. He doesn't look friendly! (L266564) / There is a small brick made of clay here. (L276782)
 - `drop candle`: There is a candle here. (×2, L265970)
 - `drop gas can`: There is a small gas can sitting here. (L276842)
@@ -263,7 +263,7 @@ You are in a series of twisty tiny passages that all look alike. (L15070)
 - `inventory`: (inventory page) (L262418)
 - `out`: Which way? (L505596)
 - `take`: But there is nothing to take! (L1331089)
-- `take keys`: Taken! (×88, L15830) / But there is nothing to take! (L15301) / But there is nothing to take! The thief, being as descrete as possible, takes everything of value you have and leaves. (L15730)
+- `take keys`: Taken! (×90, L15830) / But there is nothing to take! (L15301) / But there is nothing to take! The thief, being as descrete as possible, takes everything of value you have and leaves. (L15730)
 - `turn on lamp`: Your gas lamp is already lit! (×3, L1390826)
 - `xyzzy`: Nothing happens. (×2, L223806) / There is a ring of skeleton keys. Nothing happens. (L224004)
 
@@ -358,9 +358,9 @@ There are bones of many animals here but all are partially buried in the dirt. T
 - `down`: You can't go that way! (L616158)
 - `east`: You can't go that way! With a lightning throw right to the heart, the thief finishes you off. You have died! Please press NEXT (L581159)
 - `north`: You can't go that way! (L581127)
-- `south`: -> Clay hall (×30, L581131)
+- `south`: -> Clay hall (×31, L581131)
 - `up`: You can't go that way! (L616154)
-- `west`: -> Brick hall (×38, L616130)
+- `west`: -> Brick hall (×39, L616130)
 
 **Commands with a real reply:**
 
@@ -429,14 +429,14 @@ There are rusted items in the walls all around the room. Heavy lead objects lie 
 
 **Also seen in its text:**
 
-- A pair of boots are laying here. (×209, L580583)
+- A pair of boots are laying here. (×211, L580583)
 - There is a sinister looking individual leaning against the wall nearby. (×16, L794962)
 - He doesn't look friendly! (×16, L794962)
 
 **Moves:**
 
 - `down`: You can't go that way! (L580649)
-- `east`: -> Skeleton room (×122, L580605)
+- `east`: -> Skeleton room (×124, L580605)
 - `light candle`: You don't have the candle! (L1044215) / -> Armory (L1447166)
 - `north`: You can't go that way! (L580597)
 - `south`: You can't go that way! (L580601)
@@ -464,7 +464,7 @@ There are rusted items in the walls all around the room. Heavy lead objects lie 
 - `read boots`: You can't read a pair of boots! (L580906)
 - `take`: But there is nothing to take! (L1334826)
 - `take all`: All taken. (L580894)
-- `take boots`: Taken! (×33, L615823)
+- `take boots`: Taken! (×35, L615823)
 - `take brick`: But there is nothing to take! (L795090)
 - `take gunpowder`: Taken! (L795042)
 - `take items`: But there is nothing to take! (L795082)
@@ -482,23 +482,30 @@ There are rusted items in the walls all around the room. Heavy lead objects lie 
 
 The room is filled with an aura of light of unknown origin. A door is in the east wall and there is a hole in the west. (L580318)
 
+**Also seen in its text:**
+
+- A pair of boots are laying here. (×2, L1473755)
+
 **Moves:**
 
 - `down`: You can't go that way! (L580739)
-- `east`: -> Computer room (×13, L580338)
+- `east`: -> Computer room (×18, L580338)
 - `north`: You can't go that way! (L580330)
 - `south`: You can't go that way! (L580334)
 - `up`: You can't go that way! (L580735)
-- `west`: -> Hissing room (×63, L580390)
+- `west`: -> Hissing room (×64, L580390)
 
 **Commands with a real reply:**
 
-- `i see the light`: It's about time! And you have healed yourself! (×3, L1103604)
+- `[lab]`: You have no damage. Press NEXT (×2, L1472935) / You are damaged 69%. (You will heal one point for each turn.) Press NEXT (L1472864)
+- `drop boots`: A pair of boots are laying here. (L1473587)
+- `i see the light`: It's about time! And you have healed yourself! (×6, L1103604)
 - `light candle`: You don't have the candle! (L1043849)
 - `light matches`: Done. (L795305)
 - `out`: Which way? (L1262474)
 - `read bible`: The bible in written in an unfamiliar language. (L795301)
 - `take`: But there is nothing to take! (L1334908)
+- `take boots`: Taken! (L1473801)
 - `turn off lamp`: Your gas lamp is now ! (L795350)
 - `turn on lamp`: Done. (L795355)
 - `wave rod`: Waving the rusty rod does nothing. (L795313)
@@ -561,7 +568,7 @@ There are many furry creatures flying around in this room. Piles of a smelly sub
 - `north`: -> Computer room (×13, L580366)
 - `south`: You can't go that way! (L580533)
 - `up`: You can't go that way! (L580691)
-- `west`: -> Flashing room (×7, L580541)
+- `west`: -> Flashing room (×9, L580541)
 
 **Commands with a real reply:**
 
@@ -666,11 +673,11 @@ You are in a hallway of brick which runs east to west. (L581094)
 **Moves:**
 
 - `down`: You can't go that way! (×2, L616108)
-- `east`: -> Animal room (×34, L581113)
+- `east`: -> Animal room (×35, L581113)
 - `north`: You can't go that way! (L581105)
 - `south`: You can't go that way! (L581109)
 - `up`: You can't go that way! (L616104)
-- `west`: -> Carpet room (×39, L616082)
+- `west`: -> Carpet room (×40, L616082)
 
 **Commands with a real reply:**
 
@@ -783,8 +790,8 @@ You are in a room with carpeting on all of the walls. There are exits in all fou
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×7, L674607)
-- He doesn't look friendly! (×7, L674607)
+- There is a sinister looking individual leaning against the wall nearby. (×9, L674607)
+- He doesn't look friendly! (×9, L674607)
 - There is a small gas can sitting here. (×4, L713024)
 - Your lamp is quite dim. (L706413)
 - Your lamp is getting dimmer. (L797042)
@@ -793,15 +800,15 @@ You are in a room with carpeting on all of the walls. There are exits in all fou
 **Moves:**
 
 - `down`: You can't go that way! (L615961)
-- `east`: -> Brick hall (×36, L581094)
-- `north`: -> River room (×34, L581049)
+- `east`: -> Brick hall (×37, L581094)
+- `north`: -> River room (×36, L581049)
 - `south`: -> Glass hall (×33, L581072)
 - `up`: You can't go that way! (L615957)
-- `west`: -> Stone all (×35, L615902)
+- `west`: -> Stone all (×37, L615902)
 
 **Commands with a real reply:**
 
-- `[lab]`: You have no damage. Press NEXT (×2, L1369282)
+- `[lab]`: You have no damage. Press NEXT (×5, L1369282)
 - `fill lamp`: You don't have a gas can. You dodge as the thief comes in low. (L706428) / The gas can is empty. (L797154)
 - `i see the light`: Good for you! (L1104185)
 - `light candle`: You don't have the candle! (L1044381)
@@ -822,7 +829,7 @@ You are in a cave strewn with the bones of many previous unlucky visitors. The p
 
 **Also seen in its text:**
 
-- The door to the cave slams shut behind you as you enter. (×19, L7112)
+- The door to the cave slams shut behind you as you enter. (×20, L7112)
 - There is a sinister looking individual leaning against the wall nearby. (×4, L86382)
 - He doesn't look friendly! (×4, L86382)
 - There is light coming from an opening ave you. (×4, L714862)
@@ -835,7 +842,7 @@ You are in a cave strewn with the bones of many previous unlucky visitors. The p
 - `put card in case`: -> Outside building (L1296583)
 - `south`: You can't go that way! (×5, L86250)
 - `up`: You can't go that way! (×4, L145355) / You can't go that way! You dodge as the thief comes in low. (L86415)
-- `west`: -> Troll room (×23, L10018)
+- `west`: -> Troll room (×24, L10018)
 
 **Commands with a real reply:**
 
@@ -853,7 +860,7 @@ You are in a cave strewn with the bones of many previous unlucky visitors. The p
 - `score`: You have a score of 6 points (in 7 turns). This ranks you as a Novice Adventurer. (L1296542)
 - `take`: But there is nothing to take! (L1335630)
 - `turn off candle`: Your candle is now ! (L1219406)
-- `turn on lamp`: Your gas lamp is already lit! (L439407)
+- `turn on lamp`: Your gas lamp is already lit! (×2, L439407)
 - `wave rod`: Waving the rusty rod does nothing. (×3, L175193)
 
 **Not understood or no reply:** break wall, bury bodies, bury bones, bury dead, bury skeleton, bury skeletons, climb, climb bones, climb door, close door, crawl, cross, dig, dig grave, dig hole, dig with shovel, enter, enter bones, enter door, enter passage, exorcise bodies, exorcise ghost, exorcise implementors, exorcise skeleton, exorcise the unknown implementors ×2, exorcise ×2, follow thief, in, jump, knock, knock on door, lie, listen, look at bodies, look at skeleton, lower rope, move bones, move door, move door with rod, ne, north-east, north-west, northeast, northwest, nw, open bones, open door with rod, open door ×2, play violin, plover, pray to the unknown implementors, pray ×2, push button, push lever, push wall, read between the lines ×2, read bible in greek, read greek, read sign, read wall ×2, read writing ×2, ring bell ×4, rub mirror, se, set fire, sit, slide, south-east, south-west, squeeze, sw, swim, take bodies, take bones, take skeleton, the unknown implementors are godlike, tie rope, touch wall, turn bolt with wrench ×2, unknown implementors, unlock door, unlock door with keys, xyzzq
@@ -864,10 +871,10 @@ You are in the wine cellar below the house. There is a open trap door in the cei
 
 **Also seen in its text:**
 
-- You are in what looks like a wine cellar below some building. (×554, L70141)
-- There is a closed trap door in the ceiling, and it looks as though it locks from above. (×554, L70141)
-- There are exits south and east. (×554, L70141)
-- There is a open trap door in the ceiling, and it is just barely in reach! (×91, L1369730)
+- You are in what looks like a wine cellar below some building. (×555, L70141)
+- There is a closed trap door in the ceiling, and it looks as though it locks from above. (×555, L70141)
+- There are exits south and east. (×555, L70141)
+- There is a open trap door in the ceiling, and it is just barely in reach! (×98, L1369730)
 - Your lamp is getting dimmer. (×12, L241210)
 - Your lamp is getting dim. (×6, L496831)
 - Your candle is quite short. (×4, L764566)
@@ -879,11 +886,11 @@ You are in the wine cellar below the house. There is a open trap door in the cei
 **Moves:**
 
 - `down`: You can't go that way! (×2, L241309)
-- `east`: -> Troll room (×904, L544) / -> (in the dark) (×2, L122938)
+- `east`: -> Troll room (×906, L544) / -> (in the dark) (×2, L122938)
 - `north`: You can't go that way! (×6, L44083)
 - `score`: -> Troll room (L1469)
-- `south`: -> North-south passage (×722, L10150) / -> (in the dark) (×2, L241870)
-- `up`: You can't go that way! (×6, L144893)
+- `south`: -> North-south passage (×724, L10150) / -> (in the dark) (×2, L241870)
+- `up`: You can't go that way! (×8, L144893)
 - `west`: You can't go that way! (×4, L241243)
 
 **Commands with a real reply:**
@@ -918,7 +925,7 @@ You are in the wine cellar below the house. There is a open trap door in the cei
 - `take`: But there is nothing to take! (L1330353)
 - `take knife`: There is a burned out lantern here. Taken! (L513991)
 - `take lamp`: There is a small pocket knife laying here. There is a burned out lantern here. Taken! (L513985) / There is a small pocket knife laying here. There is a large sword here. There is a burned out lantern here. Taken! (L514223)
-- `take lantern`: Taken! (×15, L145058) / There is a small pocket knife laying here. There is a large gas lamp. Taken! (L513955)
+- `take lantern`: Taken! (×17, L145058) / There is a small pocket knife laying here. There is a large gas lamp. Taken! (L513955)
 - `take sphere`: Taken! (L428179)
 - `throw brick`: You don't have the brick! (L514557)
 - `throw sword`: You don't have the large sword! (L514218)
@@ -930,7 +937,7 @@ You are in the wine cellar below the house. There is a open trap door in the cei
 - `wave rod`: Waving the rusty rod does nothing. (×2, L173807)
 - `xyzzy`: Nothing happens. (×5, L296463)
 
-**Not understood or no reply:** break wall, burn rug, climb, climb barrel, climb brick, climb on brick, climb trap door, climb up ×2, climb wine, close door, close trap door, crawl, cross, dig dirt, dig hole, dig with shovel ×2, dig ×2, enter, enter barrel, enter trap door, enter wine, exorcise, exorcise ghost, exorcise the unknown implementors, fix lantern ×2, in, insert sphere, jump on brick, jump on lantern, jump to trap door, jump up ×2, knock, knock on door, lie, light candle with lamp, light candle with lantern, light rug, listen, lower rope, move trap door, move wine, ne, north-east, north-west, northeast, northwest, nw, open trap door ×3, open wine, play violin, plover, plugh, pray, pray to the unknown implementors, push button, push lever, push wall, put brick on lantern, put sphere in lantern, read between the lines, read sign, read wall, read writing, repair lantern, ring bell, rub mirror, se, set fire, shovel, shovel debris, shovel dirt, shovel mud, shovel refuse, shovel rocks, shovel sand, shovel trap door, sit, slide, south-east, south-west, squeeze, sw, swim, take bodies, the unknown implementors are godlike, throw brick at trap door, throw rope at trap door, tie rope, touch wall, unknown implementors, unlock door with keys, use shovel, xyzzq
+**Not understood or no reply:** break wall, burn rug, climb, climb barrel, climb brick, climb on brick, climb trap door, climb up ×2, climb wine, close door, close trap door, crawl, cross, dig dirt, dig hole, dig with shovel ×2, dig ×2, enter, enter barrel, enter trap door, enter wine, exorcise, exorcise ghost, exorcise the unknown implementors, fix lantern ×2, in, insert sphere, jump on brick, jump on lantern, jump to trap door, jump up ×2, knock, knock on door, lie, light candle with lamp, light candle with lantern, light rug, listen, lower rope, move trap door, move wine, ne, north-east, north-west, northeast, northwest, nw, open trap door ×4, open wine, play violin, plover, plugh, pray, pray to the unknown implementors, push button, push lever, push wall, put brick on lantern, put sphere in lantern, read between the lines, read sign, read wall, read writing, repair lantern, ring bell, rub mirror, se, set fire, shovel, shovel debris, shovel dirt, shovel mud, shovel refuse, shovel rocks, shovel sand, shovel trap door, sit, slide, south-east, south-west, squeeze, sw, swim, take bodies, the unknown implementors are godlike, throw brick at trap door, throw rope at trap door, tie rope, touch wall, unknown implementors, unlock door with keys, use shovel, xyzzq
 
 ## Chasm
 
@@ -938,8 +945,8 @@ You are on the west edge of a great chasm. Below is the sound of running water. 
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×89, L97473)
-- He doesn't look friendly! (×89, L97473)
+- There is a sinister looking individual leaning against the wall nearby. (×90, L97473)
+- He doesn't look friendly! (×90, L97473)
 - Your lamp is getting dimmer. (×15, L241144)
 - Your lamp is getting dim. (×15, L622006)
 - Your lamp is quite dim. (×6, L43951)
@@ -952,7 +959,7 @@ You are on the west edge of a great chasm. Below is the sound of running water. 
 
 - `down`: You can't go that way! (×3, L87141)
 - `east`: You can't go that way! (×7, L87009)
-- `north`: -> Troll room (×318, L9753) / rt (L790920)
+- `north`: -> Troll room (×320, L9753) / rt (L790920)
 - `south`: -> Round room (×1114, L14244)
 - `up`: You can't go that way! (×6, L86811)
 - `west`: -> Large steel door (×322, L16457) / -> Cellar (L790928)
@@ -961,7 +968,7 @@ You are on the west edge of a great chasm. Below is the sound of running water. 
 
 - `(between commands)`: You are in a room with passages leading in all directions. There are large scratches in the walls. (L790924) / You have no damage. You are on the west edge of a great chasm. Below is the sound of running water. The opposite side of the chasm is not visible. There are pathways leading north, south and west. (L1302225)
 - `[data]`: (inventory page) (L54186)
-- `[lab]`: You have no damage. Press NEXT (×4, L1302158) / You are damaged 47%. (You will heal one point for each turn.) Press NEXT (L1377125) / You are damaged 27%. (You will heal one point for each turn.) Press NEXT (L1377452)
+- `[lab]`: You have no damage. Press NEXT (×5, L1302158) / You are damaged 47%. (You will heal one point for each turn.) Press NEXT (L1377125) / You are damaged 27%. (You will heal one point for each turn.) Press NEXT (L1377452)
 - `fill can`: Fill a gas can? (L137427)
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (L346263) / You don't have a gas can. (L492555) / You don't have a gas can. With a lightning throw right to the heart, the thief finishes you off. You have died! Please press NEXT (L897477)
 - `i see the light`: Good for you! (L1079691)
@@ -1092,8 +1099,8 @@ You are in a hallway of clay running north to south. (L616162)
 
 - `down`: You can't go that way! (L616219)
 - `east`: You can't go that way! (L616207)
-- `north`: -> Animal room (×35, L581143)
-- `south`: -> Library (×26, L616172) / -> (in the dark) (L706497)
+- `north`: -> Animal room (×36, L581143)
+- `south`: -> Library (×27, L616172) / -> (in the dark) (L706497)
 - `up`: You can't go that way! (L616215)
 - `west`: You can't go that way! (L616211)
 
@@ -1158,36 +1165,37 @@ There is a large machine here with a slot and a viewing screen. You can see door
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (L1044071)
-- He doesn't look friendly! (L1044071)
+- There is a sinister looking individual leaning against the wall nearby. (×3, L1044071)
+- He doesn't look friendly! (×3, L1044071)
 
 **Moves:**
 
 - `down`: You can't go that way! (L580719)
-- `east`: -> Aura room (×20, L580378)
+- `east`: -> Aura room (×23, L580378)
 - `north`: You can't go that way! (L580350)
-- `south`: -> Bat room (×6, L580354)
+- `south`: -> Bat room (×8, L580354)
 - `up`: You can't go that way! (L580715)
 - `west`: You can't go that way! (×3, L580711)
 
 **Commands with a real reply:**
 
+- `[lab]`: You have no damage. Press NEXT (×3, L1473615)
 - `i see the light`: Good for you! (L1103668)
 - `light candle`: You don't have the candle! (L1043906)
 - `light matches`: Done. (L795375)
 - `out`: Which way? (L1262429)
-- `put card in slot`: The card disappears into the slot. (×7, L616885)
+- `put card in slot`: The card disappears into the slot. (×8, L616885)
 - `read bible`: The bible in written in an unfamiliar language. (L795371)
 - `read machine`: Read what? (L616901)
-- `read screen`: The screen says: Every adventurer should have boots. (×12, L616889) / The screen is blank. (×2, L616881)
+- `read screen`: The screen says: Every adventurer should have boots. (×16, L616889) / The screen is blank. (×5, L616881) / The screen says: Every adventurer should have boots. The thief tries to sneak past your guard, but you twist away at the last second. (L1473682)
 - `read text book`: The page is blank. (L616937)
 - `take`: But there is nothing to take! (L1334892)
-- `take card`: But there is nothing to take! (L616897)
+- `take card`: But there is nothing to take! (×2, L616897)
 - `turn page`: Done. (L616933)
 - `wave rod`: Waving the rusty rod does nothing. (L795383)
 - `xyzzy`: Nothing happens. (L795396)
 
-**Not understood or no reply:** break wall, climb, close door, cross, dig with shovel, enter, exorcise ghost, exorcise the unknown implementors, in, knock on door, lie, listen, lower rope, ne, north-east, north-west, nw, open door, play violin, plover, pray, push button, push lever, push wall, read sign, read slot, read wall, ring bell, rub mirror, se, set fire, slide, south-east, south-west, spray atomizer, sw, swim, tie rope, touch wall, unlock door with keys, woof
+**Not understood or no reply:** break wall, climb, close door, cross, dig with shovel, enter, exorcise ghost, exorcise the unknown implementors, in, knock on door, lie, listen, lower rope, ne, north-east, north-west, nw, open door, play violin, plover, pray, push button, push lever, push wall, put boots in slot, put knife in slot, put lamp in slot, put sword in slot, read sign, read slot, read wall, ring bell, rub mirror, se, set fire, slide, south-east, south-west, spray atomizer, sw, swim, tie rope, touch wall, unlock door with keys, woof
 
 ## Corridor room 0
 
@@ -1732,8 +1740,8 @@ You are in an elongated room with a curtain of light covering the west wall. The
 - `down`: You can't go that way! (×4, L114971)
 - `drop cup`: There is a small tin cup sitting here. (×57, L649700) / You don't have the tin cup! (×3, L736433) / -> Curtain of light (L1341818)
 - `east`: You can't go that way! (×7, L114872)
-- `north`: -> North-south passage (×597, L21773) / -> (in the dark) (×3, L241804) / -> Curtain of light (×2, L428081) / Since you have no light, itis very hard to distinguish what is in the area. (L122872) / -> Cellar (L122905)
-- `south`: -> Riddle room (×272, L16721) / -> (in the dark) (×2, L122509) / Light what? (L1168808)
+- `north`: -> North-south passage (×598, L21773) / -> (in the dark) (×3, L241804) / -> Curtain of light (×2, L428081) / Since you have no light, itis very hard to distinguish what is in the area. (L122872) / -> Cellar (L122905)
+- `south`: -> Riddle room (×274, L16721) / -> (in the dark) (×2, L122509) / Light what? (L1168808)
 - `up`: You can't go that way! (×5, L114938)
 - `walk through curtain`: -> Featureless room (×139, L10216) / urtai -> Featureless room (L778972) / h curta -> Featureless room (L1117089)
 - `walk through light`: -> Featureless room (L442145)
@@ -1989,9 +1997,9 @@ You are on the south edge of a deep canyon. Passages lead off to the east, south
 - `down`: You can't go that way! (×6, L60375)
 - `east`: -> Round room (×2173, L8532) / -> (in the dark) (L867058)
 - `north`: You can't go that way! (×15, L21971) / -> Chasm (L491178) / -> Deep ravine (L1371831)
-- `south`: -> Alike maze (×149, L15070)
+- `south`: -> Alike maze (×153, L15070)
 - `up`: You can't go that way! (×6, L96648)
-- `west`: -> East-west passage (×331, L9588) / -> (in the dark) (L1373376)
+- `west`: -> East-west passage (×333, L9588) / -> (in the dark) (L1373376)
 
 **Commands with a real reply:**
 
@@ -2075,7 +2083,7 @@ You are in a deep ravine at the base of a dam. There are pathways going up, sout
 - `north`: You can't go that way! (×6, L112397) / -> Deep canyon (L782161)
 - `south`: -> Troll room (×522, L9952)
 - `up`: -> Dam (×235, L44182) / -> Deep ravine (L356524)
-- `west`: -> Round room (×1106, L8399) / we (L782157) / -> (in the dark) (L818524) / we [typed, not yet sent] we (L917941)
+- `west`: -> Round room (×1111, L8399) / we (L782157) / -> (in the dark) (L818524) / we [typed, not yet sent] we (L917941)
 
 **Commands with a real reply:**
 
@@ -2115,7 +2123,7 @@ There seems to be no road to follow except one to the north. There are some bone
 
 - `down`: You can't go that way! (×31, L162747)
 - `east`: You can't go that way! (×34, L5077) / -> Fork in road (L408189)
-- `north`: -> Fork in road (×131, L5143)
+- `north`: -> Fork in road (×134, L5143)
 - `out`: -> Fork in road (L438073)
 - `south`: You can't go that way! (×33, L5044) / -> Desert (×2, L408506) / -> Fork in road (L410727)
 - `up`: You can't go that way! (L162714)
@@ -2123,8 +2131,9 @@ There seems to be no road to follow except one to the north. There are some bone
 
 **Commands with a real reply:**
 
+- `[lab]`: You have no damage. Press NEXT (L1471707) / You are damaged 9%. (You will heal one point for each turn.) Press NEXT (L1471779)
 - `drop brick`: There is a small brick made of clay here. (×2, L437426)
-- `eat cactus`: Congratulations! You have succeeded in cutting your mouth on the sharp spines on the cactus. (L303324)
+- `eat cactus`: Congratulations! You have succeeded in cutting your mouth on the sharp spines on the cactus. (×2, L303324)
 - `fie`: Press SHIFT/HELP to quit this game, NEXT to continue fie (L388726)
 - `fill lamp`: You don't have the gas lamp! -> Desert (L408405)
 - `i see the light`: Good for you! (×2, L1102401)
@@ -2134,7 +2143,7 @@ There seems to be no road to follow except one to the north. There are some bone
 - `read brick`: You can't read a brick! (L437413)
 - `take`: But there is nothing to take! (L1335559)
 - `take bones`: The bones seem to be cemented into the sand! (×3, L80951)
-- `take brick`: Taken! (×40, L4945)
+- `take brick`: Taken! (×42, L4945)
 - `take sand`: There is no computer card here. (L303355)
 - `turn off lamp`: Your gas lamp is already out! (×4, L702914)
 - `walk through curtain`: Pardon me? -> Desert (L408706)
@@ -2473,11 +2482,11 @@ There is light coming in from a grate above your head. In front of you is a larg
 **Moves:**
 
 - `down`: You can't go that way! (L580484) / -> (in the dark) (L797202)
-- `east`: -> Hissing room (×112, L580246)
+- `east`: -> Hissing room (×115, L580246)
 - `north`: You can't go that way! (L580238)
 - `south`: You can't go that way! (×2, L580242)
-- `up`: -> Stream grate (×34, L580457)
-- `west`: -> River room (×43, L580417) / -> Dining room (L772745) / A pendulum just swept by and cut you in half. What a shame! You have died! Please press NEXT (L772850)
+- `up`: -> Stream grate (×36, L580457)
+- `west`: -> River room (×46, L580417) / -> Dining room (L772745) / A pendulum just swept by and cut you in half. What a shame! You have died! Please press NEXT (L772850)
 
 **Commands with a real reply:**
 
@@ -2764,7 +2773,7 @@ You are in a dense forest. You have tried to continue onward, but there doesn't 
 - `north`: You can't go that way! (×4, L227809)
 - `south`: You can't go that way! (×4, L227842) / You don't have the gas lamp! (L420278) / You can't go that way! You can't go that way! (L420437)
 - `up`: You can't go that way! (L227974)
-- `west`: -> Small building (×358, L227908)
+- `west`: -> Small building (×360, L227908)
 
 **Commands with a real reply:**
 
@@ -2777,7 +2786,7 @@ You are in a dense forest. You have tried to continue onward, but there doesn't 
 - `out`: Which way? (L437769)
 - `take`: But there is nothing to take! (L1329630)
 - `take lamp`: You can't go that way! (L419090)
-- `take sword`: Taken! (×349, L227743) / You can't go that way! (L419222) / ta [typed, not yet sent] ta (L1249439)
+- `take sword`: Taken! (×351, L227743) / You can't go that way! (L419222) / ta [typed, not yet sent] ta (L1249439)
 - `turn on lamp`: You can't go that way! You don't have the gas lamp! (L420311)
 - `wave rod`: Waving the rusty rod does nothing. (L1041637)
 
@@ -2822,29 +2831,38 @@ You are at the bottom of the eastern pit. There is a tiny little plant in the pi
 
 **Also seen in its text:**
 
-- There is a gigantic beanstalk stretching all the way up to the edge of the pit bellowing "Water, water ..." (×3, L1470677)
-- There is a large angry looking plant here which promptly throws you out of the pit. (×3, L1471268)
-- Press NEXT (×2, L1471268)
+- There is a large angry looking plant here which promptly throws you out of the pit. (×38, L1471268)
+- There is a gigantic beanstalk stretching all the way up to the edge of the pit bellowing "Water, water ..." (×8, L1470677)
+- There is a large sword here. (×8, L1476217)
+- There is a small pocket knife laying here. (×7, L1476288)
+- Press NEXT (×5, L1471268)
+- There is a shriveled up plant here in the pit. (×2, L1471212)
+- There is a bottle of water here. (×2, L1476497)
 - Done. (L386245)
 - W (L1091377)
-- There is a shriveled up plant here in the pit. (L1471212)
 - You have died! (L1471366)
 - Please press NEXT (L1471366)
+- There is a six foot plant in the put asking for water. (L1474129)
+- There is a sinister looking individual leaning against the wall nearby. (L1474281)
+- He doesn't look friendly! (L1474281)
 
 **Moves:**
 
-- `climb plant`: The plant isn't tall enough. (×8, L80240) / -> Two pit room east (L1471163)
-- `down`: You can't go that way! (×2, L80438)
+- `climb plant`: The plant isn't tall enough. (×10, L80240) / -> Two pit room east (×3, L1471163)
+- `down`: You can't go that way! (×3, L80438)
 - `east`: You can't go that way! (×5, L80141)
-- `north`: You can't go that way! (×3, L80075)
+- `north`: You can't go that way! (×4, L80075)
 - `south`: You can't go that way! (×2, L80108)
-- `up`: -> Two pit room east (×17, L625113) / You can't go that way! (×14, L80207)
-- `west`: You can't go that way! (×3, L80174)
+- `up`: -> Two pit room east (×18, L625113) / You can't go that way! (×16, L80207)
+- `west`: You can't go that way! (×4, L80174)
 
 **Commands with a real reply:**
 
-- `drop bottle`: There is a bottle of water here. (×2, L674929)
-- `drop grail`: There is an extremely valuable grail here. (L1341931)
+- `[lab]`: You have no damage. Press NEXT (×31, L1474095)
+- `drop all`: There is a large gas lamp. There is a bottle of water here. (L1476742)
+- `drop bottle`: There is a bottle of water here. (×3, L674929)
+- `drop grail`: There is an extremely valuable grail here. (×2, L1341931)
+- `drop knife`: There is a small pocket knife laying here. (L1476250)
 - `fie`: Press SHIFT/HELP to quit this game, NEXT to continue fie (×3, L80471)
 - `fill bottle`: Fill a bottle of water? (L625068)
 - `fill cup`: Fill a tin cup? (L385497)
@@ -2853,23 +2871,26 @@ You are at the bottom of the eastern pit. There is a tiny little plant in the pi
 - `inventory`: (inventory page) (L385506)
 - `kill troll with sword`: There is no troll here! (L385915)
 - `light candle`: The candle is lit. (L625081)
-- `out`: Which way? (L506243)
+- `out`: Which way? (×2, L506243)
 - `pour grail`: Fill a grail? (L385492)
 - `read bible`: The bible in written in an unfamiliar language. (L625089)
 - `take`: But there is nothing to take! (L1341927)
+- `take beanstalk`: But there is nothing to take! (L1474363)
+- `take bottle`: There is a small pocket knife laying here. There is a large sword here. There is an extremely valuable grail here. Taken! (L1476597)
 - `take gas can`: But there is nothing to take! (L386080)
-- `take grail`: Taken! (×20, L80042)
+- `take grail`: Taken! (×22, L80042)
 - `take lamp`: But there is nothing to take! (L385618)
+- `take plant`: The plant is firmly attached to the ground. Nothing will move it -- it must have deep roots. (×2, L1474179)
 - `take rope`: There is an extremely valuable grail here. Taken! (L1063227)
 - `take sword`: But there is nothing to take! (L385684)
 - `throw rope`: hits the fall and falls to the floor. There is a coil of rope. (L1063218)
 - `turn off lamp`: Your gas lamp is now ! (L386179)
-- `turn on lamp`: Your gas lamp is already lit! (L385816) / Done. (L386212)
-- `water plant`: The plant spurts into furious growth for a fiew seconds to a height of six feet. (×16, L625041) / The plant grows explosively, almost filling the bottom of the pit. It just barely reaches the edge of the pit. (×16, L625058) / Put you don't have any water! (×3, L80273) / You have over watered the plant! It's shriveling up, it's, it's,... *sigh* (L1471192) / Don't you think you've done enough damage? (L1471249)
+- `turn on lamp`: Your gas lamp is already lit! (×2, L385816) / Done. (L386212)
+- `water plant`: The plant spurts into furious growth for a fiew seconds to a height of six feet. (×18, L625041) / The plant grows explosively, almost filling the bottom of the pit. It just barely reaches the edge of the pit. (×18, L625058) / Don't you think you've done enough damage? (×9, L1471249) / Put you don't have any water! (×3, L80273) / You have over watered the plant! It's shriveling up, it's, it's,... *sigh* (×2, L1471192)
 - `wave rod`: You don't have the rusty rod! (L1052565)
-- `xyzzy`: Nothing happens. (×2, L80339)
+- `xyzzy`: Nothing happens. (×3, L80339)
 
-**Not understood or no reply:** break wall, climb, climb beanstalk, climb rope, climb up rope, close door, crawl, cross, dig, dig with shovel, dive, drink, echo, enter, exorcise the unknown implementors, exorcise ×2, fill bottle with water, in, jump, knock, knock on door, leap, lie, listen, look, look up, lower rope, move rug, ne, north-east, north-west, northeast, northwest, nw, oil plant, open door, open trap door, play violin, plover ×2, pour water on plant, pray ×3, push button, push lever, push wall, read sign, read wall, ring bell, rub mirror, se, search, set fire, slide, south-east, south-west, squeeze, sw, swim, talk to plant, throw rope up, tie rope to plant, tie rope ×2, touch wall, unlock door with keys, water plant with oil, woof
+**Not understood or no reply:** break wall, climb, climb beanstalk, climb out, climb rope, climb up rope, close door, crawl, cross, dig, dig with shovel, dive, drink, eat plant, echo, enter, exorcise the unknown implementors, exorcise ×2, fill bottle with water, in, jump ×2, kill plant with sword ×2, knock, knock on door, leap, lie, listen, look up, look ×2, lower rope, move rug, ne, north-east, north-west, northeast, northwest, nw, oil plant, open door, open trap door, play violin, plover ×2, pour water on plant, pray ×3, push button, push lever, push wall, read sign, read wall, ring bell, rub mirror, se, search, set fire, slide, south-east, south-west, squeeze, sw, swim, talk to plant, throw rope up, tie rope to plant, tie rope ×2, touch wall, unlock door with keys, untie plant, water plant with oil, woof
 
 ## East-west passage
 
@@ -2885,7 +2906,7 @@ You are in a narrow passage leading east and west. There is a small hole in the 
 **Moves:**
 
 - `crawl into hole`: -> Chasm (L441799)
-- `down`: -> Chasm (×24, L9687)
+- `down`: -> Chasm (×26, L9687)
 - `east`: -> Deep canyon (×362, L18274) / rawl into. east -> Deep canyon (L1308651)
 - `look`: -> Chasm (L1324850)
 - `north`: You can't go that way! (×5, L86547) / You can't go that way! Raking his stilletto across your arm, the thief draws blood. (L239461)
@@ -2915,7 +2936,7 @@ You are in a large room with a ceiling which cannot be detected from the ground.
 
 **Also seen in its text:**
 
-- In fact, it is impossible to hear yourself think. (×178, L16787)
+- In fact, it is impossible to hear yourself think. (×180, L16787)
 - There is a sinister looking individual leaning against the wall nearby. (×23, L24215)
 - He doesn't look friendly! (×23, L24215)
 - Your lamp is getting dimmer. (×3, L542611)
@@ -2924,16 +2945,16 @@ You are in a large room with a ceiling which cannot be detected from the ground.
 **Moves:**
 
 - `down`: You can't go that way! (L117182)
-- `east`: -> Riddle room (×181, L17183) / ea [typed, not yet sent] ea (L1343432)
+- `east`: -> Riddle room (×182, L17183) / ea [typed, not yet sent] ea (L1343432)
 - `north`: -> Two pit room east (×7, L16853) / north (L174137)
-- `south`: -> Two pit room west (×192, L17249) / south (×5, L174203)
+- `south`: -> Two pit room west (×194, L17249) / south (×5, L174203)
 - `up`: You can't go that way! (L117149)
 - `west`: You can't go that way! (L117116)
 
 **Commands with a real reply:**
 
 - `climb`: climb (L307603)
-- `echo`: The acoustics of the room changes sharply. (×153, L16820)
+- `echo`: The acoustics of the room changes sharply. (×155, L16820)
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (L1084630)
 - `i see the light`: Good for you! (L1084640)
 - `jump`: jump (L307595)
@@ -3286,8 +3307,8 @@ The room is filled with brilliant flashing lights. If is hard to see the opening
 
 - `down`: You can't go that way! (L580561)
 - `east`: -> Bat room (×14, L580521)
-- `north`: -> Skeleton room (×88, L580271) / -> (in the dark) (L964886)
-- `south`: -> Hissing room (×78, L580301) / -> (in the dark) (L980366)
+- `north`: -> Skeleton room (×90, L580271) / -> (in the dark) (L964886)
+- `south`: -> Hissing room (×80, L580301) / -> (in the dark) (L980366)
 - `up`: You can't go that way! (L580557)
 - `west`: You can't go that way! (L580553)
 
@@ -3384,9 +3405,9 @@ The road comes to a fork with roads going north, south, and east. There is a sig
 **Moves:**
 
 - `down`: You can't go that way! (L229129) / You can't go that way! -> Fork in road (L408456)
-- `east`: -> Outside building (×298, L5308)
-- `north`: -> Orchard (×289, L4284) / -> Fork in road (L778438)
-- `south`: -> Desert (×67, L4912) / You can't go that way! -> Fork in road (L408656) / -> Fork in road (L408921)
+- `east`: -> Outside building (×300, L5308)
+- `north`: -> Orchard (×290, L4284) / -> Fork in road (L778438)
+- `south`: -> Desert (×70, L4912) / You can't go that way! -> Fork in road (L408656) / -> Fork in road (L408921)
 - `take gas can`: -> Orchard (L408057)
 - `turn off lamp`: -> Desert (L408255)
 - `up`: You can't go that way! (L229096) / You can't go that way! [typed, not yet sent] n (L408921)
@@ -3544,10 +3565,11 @@ You are in a small chamber, which appears to have been part of a coal mine. On t
 
 ## Hissing room
 
-There is a groove running from one end of this room to the other. There are exits to the north, east, and to the west. Yuo can hear a loud hissing sound that seems to come closer and then back away. There is a jewel-encrusted egg here. (L931927)
+There is a groove running from one end of this room to the other. There are exits to the north, east, and to the west. Yuo can hear a loud hissing sound that seems to come closer and then back away. (L580246)
 
 **Also seen in its text:**
 
+- There is a jewel-encrusted egg here. (×128, L931927)
 - Your lamp is getting dim. (×2, L964770)
 - Your lamp is getting dimmer. (L964849)
 - north-e (L1279857)
@@ -3557,11 +3579,11 @@ There is a groove running from one end of this room to the other. There are exit
 **Moves:**
 
 - `down`: You can't go that way! (L580505)
-- `east`: -> Aura room (×58, L580318)
+- `east`: -> Aura room (×61, L580318)
 - `north`: -> Flashing room (×92, L580259)
 - `south`: You can't go that way! (L580314)
 - `up`: You can't go that way! (L580501)
-- `west`: -> Dining room (×102, L580403) / A pendulum just swept by and cut you in half. What a shame! You have died! Please press NEXT (L1279857)
+- `west`: -> Dining room (×105, L580403) / A pendulum just swept by and cut you in half. What a shame! You have died! Please press NEXT (L1279857)
 
 **Commands with a real reply:**
 
@@ -3587,7 +3609,7 @@ There is a hose which emerges from the center of this room. There are exits to t
 
 - `down`: You can't go that way! (L616429)
 - `east`: You can't go that way! (L616417)
-- `north`: -> Padded room (×25, L616355)
+- `north`: -> Padded room (×27, L616355)
 - `south`: -> Spiral room (×15, L616395)
 - `up`: You can't go that way! (L616425)
 - `west`: You can't go that way! (L616421)
@@ -3605,7 +3627,7 @@ There is a hose which emerges from the center of this room. There are exits to t
 - `out`: Which way? (L1263087)
 - `read bible`: The bible in written in an unfamiliar language. (L795838)
 - `take`: But there is nothing to take! (L1335232)
-- `take bottle`: Taken! (×22, L616351)
+- `take bottle`: Taken! (×24, L616351)
 - `take hose`: Do you always take hose? (L795879)
 - `turn on hose`: Do you always turn on hose? (L795884)
 - `wave rod`: Waving the rusty rod does nothing. (L795850)
@@ -3706,10 +3728,10 @@ Oops, a grue just walked up and ate you. Shucks. You have died! Please press NEX
 - The water has put your light source out. (×129, L53889)
 - You can't see a thing. (×115, L1569)
 - I would be very careful if I were you. (×115, L1569)
-- It has been said that grues love adventurers. (×62, L53889)
-- I would find a light fast if I were you. (×62, L53889)
-- It is now pitch dard. (×58, L3748)
-- If you proceed, you will likely be eaten by a grue. (×58, L3748)
+- It has been said that grues love adventurers. (×63, L53889)
+- I would find a light fast if I were you. (×63, L53889)
+- It is now pitch dard. (×60, L3748)
+- If you proceed, you will likely be eaten by a grue. (×60, L3748)
 - Don't you know that grues like the dark? (×54, L43654)
 - Don't be surprised if you meet up with one. (×54, L43654)
 - There is a sinister looking individual leaning against the wall nearby. (L927424)
@@ -3729,7 +3751,7 @@ Oops, a grue just walked up and ate you. Shucks. You have died! Please press NEX
 **Commands with a real reply:**
 
 - `(between commands)`: Underground reservoir You are at the edge of a large underground reservoir. An opaque cloud of white mist fills the room and rises rapidly upward. The lake is fed by a stream, which tumbles out of a hole in the wall about 10 feet overhead and splashes noisely into the water somewhere in the mist. The only passage goes (×3, L1386588) / gas lamp is now ! You can't see a thing. I would be very careful if I It has been said that grues love adventurers. I would find a light fast if I were you. (L654151)
-- `[lab]`: You have no damage. Press NEXT (×6, L3714)
+- `[lab]`: You have no damage. Press NEXT (×8, L3714)
 - `[next]`: Since you have no light, itis very hard to distinguish what is in the area. (L1447427)
 - `dig with shovel`: As soon as you start digging, the wall caves in exposing a low sloping passage to the east. (L1375256)
 - `drop knife`: There is a small pocket knife laying here. Taken! (×29, L1800) / There is a small pocket knife laying here. (L1602) / There is a small pocket knife laying here. You have a score of 58 points (in 28 turns). This ranks you as a Novice Adventurer. (L1734)
@@ -3748,7 +3770,7 @@ Oops, a grue just walked up and ate you. Shucks. You have died! Please press NEX
 - `take can`: But there is nothing to take! (L44545)
 - `take gas can`: But there is nothing to take! (L44281)
 - `take knife`: Taken! (×31, L1668)
-- `take lamp`: But there is nothing to take! (L805711)
+- `take lamp`: But there is nothing to take! (×2, L805711)
 - `take torch`: Since you have no light, itis very hard to distinguish what is in the area. But there is nothing to take! (L123235)
 
 **Not understood or no reply:** fill lamp with gas, follow stream
@@ -3818,7 +3840,7 @@ You have entered what appears to be a library. There are stacks of books laying 
 
 - `down`: -> Under drain (×3, L796449) / You can't go that way! (L616254)
 - `east`: You can't go that way! (L616242)
-- `north`: -> Clay hall (×32, L616197)
+- `north`: -> Clay hall (×33, L616197)
 - `south`: You can't go that way! (L616238)
 - `up`: You can't go that way! (L616250)
 - `west`: You can't go that way! (L616246)
@@ -3845,7 +3867,7 @@ You have entered what appears to be a library. There are stacks of books laying 
 - `read text book`: The page is blank. (×4, L616725) / The book is closed. (L616709)
 - `take`: But there is nothing to take! (L1335116)
 - `take books`: There is no pair of boots here. (L796432)
-- `take card`: There is a text book on the floor here. Taken! (×8, L616188) / Taken! (×6, L1335112)
+- `take card`: There is a text book on the floor here. Taken! (×9, L616188) / Taken! (×6, L1335112)
 - `take text`: There is a computer card sitting here. Taken! (×9, L713226) / There is a large shovel here. Taken! (L616695)
 - `take text book`: There is no text book here. (L616700) / There is a computer card sitting here. Taken! (L1335107)
 - `turn page`: Done. (×4, L616729)
@@ -4275,7 +4297,7 @@ You are standing at the entrance of what might have been a coal mine. To the nor
 - `down`: You can't go that way! (×2, L98892)
 - `east`: You can't go that way! (×4, L8697) / -> Mine entrance (L1302903)
 - `north`: -> Mine shaft (×178, L8730)
-- `south`: -> Round room (×1065, L9522)
+- `south`: -> Round room (×1066, L9522)
 - `up`: You can't go that way! (L248934)
 - `west`: -> Mine room (×18, L23126)
 
@@ -4412,7 +4434,7 @@ You are standing on the slope of a very steep mountain. To the west you see a gr
 
 **Moves:**
 
-- `down`: -> Cave below mountain (×16, L7112) / -> (in the dark) (×2, L135875)
+- `down`: -> Cave below mountain (×17, L7112) / -> (in the dark) (×2, L135875)
 - `east`: You can't go that way! (×38, L4582)
 - `enter`: -> (in the dark) (L1296431) / -> Cave below mountain (L1296527)
 - `in`: -> (in the dark) (L438605)
@@ -4447,11 +4469,11 @@ The stream gets narrower here. To the west the stream turns into a thin line of 
 **Moves:**
 
 - `down`: You can't go that way! (×2, L383360)
-- `east`: -> Stream divide (×44, L6881)
+- `east`: -> Stream divide (×46, L6881)
 - `north`: You can't go that way! (×13, L303824)
 - `south`: You can't go that way! (L383352)
 - `up`: You can't go that way! (L383356)
-- `west`: -> Stream grate (×71, L6782)
+- `west`: -> Stream grate (×73, L6782)
 
 **Commands with a real reply:**
 
@@ -4527,8 +4549,8 @@ You are standing in a north-south passage. The floor is covered with small rocks
 
 - `down`: You can't go that way! (×4, L114641)
 - `east`: You can't go that way! (×7, L114542) / -> Troll room (L763004)
-- `north`: -> Cellar (×650, L21806)
-- `south`: -> Curtain of light (×724, L10183)
+- `north`: -> Cellar (×651, L21806)
+- `south`: -> Curtain of light (×726, L10183)
 - `up`: You can't go that way! (×4, L114608)
 - `west`: You can't go that way! (×5, L114575)
 
@@ -4602,7 +4624,7 @@ You have entered an orchard of trees. The trees have some strange type of fruit 
 - `d`: You can't go that way! (×17, L1249808)
 - `down`: You can't go that way! (×2, L229492)
 - `e`: -> Mountain (×17, L1249816)
-- `east`: -> Mountain (×36, L4449)
+- `east`: -> Mountain (×37, L4449)
 - `enter`: -> Shed (L438181)
 - `in`: -> Shed (L438149)
 - `n`: You can't go that way! (×17, L1249804)
@@ -4722,17 +4744,17 @@ You are standing west of a small building in a forest. There is a small stream f
 **Moves:**
 
 - `down`: You can't go that way! (×3, L5506) / -> South forest (L407595)
-- `east`: -> Small building (×303, L44910) / -> South forest (×3, L407067) / -> East forest (L437735)
+- `east`: -> Small building (×307, L44910) / -> South forest (×3, L407067) / -> East forest (L437735)
 - `enter`: -> Small building (L437845)
 - `enter building`: -> Small building (×10, L246)
-- `follow stream`: -> Wide stream (×323, L5539) / r (L786484)
+- `follow stream`: -> Wide stream (×325, L5539) / r (L786484)
 - `in`: -> Small building (L437811)
 - `kill troll with sword`: -> South forest (L407727)
 - `north`: -> North forest (×37, L5341) / -> Fork in road (×2, L535401) / -> South forest (L414334) / -> Foggy mist (L786491) / Stream divide The river divides here and flows from the south to the north and west. The current picks up in the river traveling to the north. The river to the west seems to get smaller. north -------------------- screen erased -------------------- (L786491)
 - `open trap door`: -> South forest (L407463)
 - `south`: -> South forest (×40, L5440) / -> Small building (L411109) / -> Fork in road (L411142) / You can't go that way! -> Outside building (L415002) / -> North forest (L415251) / But there is nothing to take! (L417476)
-- `up`: -> Small building (×39, L1372037) / You can't go that way! (L228733)
-- `west`: -> Fork in road (×270, L4251) / -> Orchard (L407925) / -> South forest (L413674) / -> North forest (L419288)
+- `up`: -> Small building (×42, L1372037) / You can't go that way! (L228733)
+- `west`: -> Fork in road (×273, L4251) / -> Orchard (L407925) / -> South forest (L413674) / -> North forest (L419288)
 
 **Commands with a real reply:**
 
@@ -5003,8 +5025,8 @@ This room has a soft padding on all of the walls evidently to keep the adventure
 
 - `down`: You can't go that way! (L616380)
 - `east`: You can't go that way! (L616368)
-- `north`: -> Stone all (×26, L615935)
-- `south`: -> Hose room (×36, L616339)
+- `north`: -> Stone all (×28, L615935)
+- `south`: -> Hose room (×38, L616339)
 - `up`: You can't go that way! (L616376)
 - `west`: You can't go that way! (L616372)
 
@@ -5249,12 +5271,12 @@ You are in a square room with exits to the south and north. On one wall is an in
 
 **Also seen in its text:**
 
-- In the west wall is a wooden door which is locked. (×238, L16721)
-- On one wall is an inscription that reads: No one may pass through this door unless they can solve this riddle: What goes over land & sea with equal swiftness, carries no rider, and leaves no trace of its path? (×152, L16721)
-- On one wall is an inscription that reads: No one may pass through this door unless they can solve this riddle: The beginning of eternity, The end of time and space, The beginning of every end, And the end of every race. (×139, L79547)
+- In the west wall is a wooden door which is locked. (×240, L16721)
+- On one wall is an inscription that reads: No one may pass through this door unless they can solve this riddle: What goes over land & sea with equal swiftness, carries no rider, and leaves no trace of its path? (×153, L16721)
+- On one wall is an inscription that reads: No one may pass through this door unless they can solve this riddle: The beginning of eternity, The end of time and space, The beginning of every end, And the end of every race. (×142, L79547)
 - On one wall is an inscription that reads: No one may pass through this door unless they can solve this riddle: What is as deep as a house is tall, round as a bowl, and all the kings horses couldn't draw it up? (×121, L45570)
-- There is a sinister looking individual leaning against the wall nearby. (×24, L41111)
-- He doesn't look friendly! (×24, L41111)
+- There is a sinister looking individual leaning against the wall nearby. (×25, L41111)
+- He doesn't look friendly! (×25, L41111)
 - Your lamp is getting dim. (×3, L496780)
 - Your lamp is getting dimmer. (×2, L542579)
 
@@ -5263,14 +5285,14 @@ You are in a square room with exits to the south and north. On one wall is an in
 - `down`: You can't go that way! (×3, L115367)
 - `e`: You can't go that way! (L289913)
 - `east`: You can't go that way! (×3, L115235)
-- `north`: -> Curtain of light (×231, L21740)
+- `north`: -> Curtain of light (×232, L21740)
 - `south`: -> Magnificant cavern (×80, L21014)
 - `up`: You can't go that way! (×3, L115334)
-- `west`: -> Echo room (×86, L16787) / You can't go that way! (×11, L45636) / You can't go that way! You parry a lightning thrust, and the thief salutes you with a grim nod. (L898582) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (L898588)
+- `west`: -> Echo room (×88, L16787) / You can't go that way! (×11, L45636) / You can't go that way! You parry a lightning thrust, and the thief salutes you with a grim nod. (L898582) / You can't go that way! The thief, being as descrete as possible, takes everything of value you have and leaves. (L898588)
 
 **Commands with a real reply:**
 
-- `[lab]`: You have no damage. Press NEXT (×2, L1389489)
+- `[lab]`: You have no damage. Press NEXT (×2, L1389489) / You are damaged 82%. (You will heal one point for each turn.) Press NEXT (L1480888)
 - `answer`: That is not the answer to the riddle. (L289888)
 - `answer cow`: That is not the answer to the riddle. (L289848)
 - `break door with sword`: That is not the answer to the riddle. (L289873)
@@ -5293,7 +5315,7 @@ You are in a square room with exits to the south and north. On one wall is an in
 - `kill door with sword`: That is not the answer to the riddle. (L289878)
 - `knock`: That is not the answer to the riddle. (L453197)
 - `knock on door`: That is not the answer to the riddle. (L289858)
-- `letter e`: With a clap of thunder, the door opens. (×14, L79580)
+- `letter e`: With a clap of thunder, the door opens. (×15, L79580)
 - `lie`: That is not the answer to the riddle. (L489255)
 - `listen`: That is not the answer to the riddle. (L453193)
 - `move door`: That is not the answer to the riddle. (L455706)
@@ -5312,7 +5334,7 @@ You are in a square room with exits to the south and north. On one wall is an in
 - `rub mirror`: That is not the answer to the riddle. (L489239)
 - `say shadow`: That is not the answer to the riddle. (L289883)
 - `se`: That is not the answer to the riddle. (L440019)
-- `shadow`: With a clap of thunder, the door opens. (×16, L16754) / The door is already open! Raking his stilletto across your arm, the thief draws blood. (L41144) / That is not the answer to the riddle. (L45603)
+- `shadow`: With a clap of thunder, the door opens. (×17, L16754) / The door is already open! Raking his stilletto across your arm, the thief draws blood. (L41144) / That is not the answer to the riddle. (L45603)
 - `sit`: That is not the answer to the riddle. (L489251)
 - `slide`: That is not the answer to the riddle. (L489259)
 - `squeeze`: That is not the answer to the riddle. (L453185)
@@ -5333,23 +5355,24 @@ There is a shallow river in the center of the room which blocks any exit other t
 
 **Also seen in its text:**
 
+- There is a sinister looking individual leaning against the wall nearby. (×3, L1090674)
+- He doesn't look friendly! (×3, L1090674)
 - Your lamp is almost out! (×2, L797123)
 - Your lamp is quite dim. (L706390)
 - Your lamp is getting dimmer. (L797055)
-- There is a sinister looking individual leaning against the wall nearby. (L1090674)
-- He doesn't look friendly! (L1090674)
 
 **Moves:**
 
 - `down`: As you start to cross the river, you notice that your legs are beginning to freeze off! You quickly scramble back to the bank, but not before you get some damage. (L580796) / -> Carpet room (L975025)
-- `east`: -> Dining room (×31, L580443)
+- `east`: -> Dining room (×34, L580443)
 - `north`: -> Dining room (×3, L797069) / As you start to cross the river, you notice that your legs are beginning to freeze off! You quickly scramble back to the bank, but not before you get some damage. (L580429)
-- `south`: As you start to cross the river, you notice that your legs are beginning to freeze off! You quickly scramble back to the bank, but not before you get some damage. (L580436) / -> Carpet room (L797141)
+- `south`: As you start to cross the river, you notice that your legs are beginning to freeze off! You quickly scramble back to the bank, but not before you get some damage. (×3, L580436) / -> Carpet room (L797141)
 - `up`: As you start to cross the river, you notice that your legs are beginning to freeze off! You quickly scramble back to the bank, but not before you get some damage. (L580789) / -> Dining room (L797176)
-- `west`: -> Carpet room (×40, L581033) / As you start to cross the river, you notice that your legs are beginning to freeze off! You quickly scramble back to the bank, but not before you get some damage. (L580782)
+- `west`: -> Carpet room (×42, L581033) / As you start to cross the river, you notice that your legs are beginning to freeze off! You quickly scramble back to the bank, but not before you get some damage. (×2, L580782)
 
 **Commands with a real reply:**
 
+- `[lab]`: You have no damage. Press NEXT (×2, L1473143) / You are damaged 24%. (You will heal one point for each turn.) Press NEXT (L1472610) / You are damaged 48%. (You will heal one point for each turn.) Press NEXT (L1472684) / You are damaged 72%. (You will heal one point for each turn.) Press NEXT (L1472758)
 - `fill lamp`: The gas can is empty. (×2, L797137) / You don't have a gas can. (L706404)
 - `i see the light`: Good for you! (L1104122)
 - `light candle`: The candle is lit. (L581025)
@@ -5383,8 +5406,8 @@ You are in a round room where your compass doesn't seem to work properly. There 
 
 - `down`: -> Mine entrance (×2, L350203) / -> Chasm (×2, L431100) / -> Temple (L97242) / -> Deep canyon (L431154)
 - `east`: -> Deep canyon (×746, L54286) / -> Temple (×410, L14277) / -> Chasm (×402, L24017) / -> Mine entrance (×390, L38532) / -> Deep ravine (×375, L23588) / e (L792840)
-- `north`: -> Deep canyon (×428, L8499) / -> Deep ravine (×231, L38598) / -> Chasm (×231, L60606) / -> Mine entrance (×222, L62718) / -> Temple (×210, L61827) / north [typed, not yet sent] north (L1039118)
-- `south`: -> Deep canyon (×326, L15037) / -> Mine entrance (×166, L8664) / -> Deep ravine (×153, L91068) / -> Temple (×147, L8565) / -> Chasm (×144, L60738) / -> Dinosaur room (L766293) / -> Alike maze (L792844) / Deep canyon You are on the south edge of a deep canyon. Passages lead off to the east, south and west. You can hear the sound of flowing water below. south -------------------- screen erased -------------------- (L792844) / south [typed, not yet sent] south (L1243784)
+- `north`: -> Deep canyon (×430, L8499) / -> Deep ravine (×233, L38598) / -> Chasm (×231, L60606) / -> Mine entrance (×222, L62718) / -> Temple (×210, L61827) / north [typed, not yet sent] north (L1039118)
+- `south`: -> Deep canyon (×326, L15037) / -> Mine entrance (×167, L8664) / -> Deep ravine (×154, L91068) / -> Temple (×147, L8565) / -> Chasm (×144, L60738) / -> Dinosaur room (L766293) / -> Alike maze (L792844) / Deep canyon You are on the south edge of a deep canyon. Passages lead off to the east, south and west. You can hear the sound of flowing water below. south -------------------- screen erased -------------------- (L792844) / south [typed, not yet sent] south (L1243784)
 - `up`: -> Deep ravine (×2, L431052) / -> Temple (L356306) / -> Mine entrance (L431000) / -> Deep canyon (L431026)
 - `west`: -> Deep canyon (×669, L9555) / -> Temple (×338, L60804) / -> Deep ravine (×329, L60540) / -> Mine entrance (×313, L23093) / -> Chasm (×313, L99849) / -> (in the dark) (×2, L822845) / west [typed, not yet sent] west (×2, L917105)
 
@@ -5568,9 +5591,9 @@ There are skeletons embeded in the walls of this room. It seems that they have b
 - `down`: You can't go that way! (L580623)
 - `east`: You can't go that way! (L580579) / -> Skeleton room (L964818)
 - `north`: You can't go that way! (L580285)
-- `south`: -> Flashing room (×83, L580289)
+- `south`: -> Flashing room (×85, L580289)
 - `up`: You can't go that way! (L580619)
-- `west`: -> Armory (×127, L580583)
+- `west`: -> Armory (×129, L580583)
 
 **Commands with a real reply:**
 
@@ -5643,7 +5666,7 @@ You are inside the small building. You discover that this is a one room house. T
 
 **Also seen in its text:**
 
-- There is a rug heaped in the corner, and an open trap door in the middle of the floor. (×205, L36086)
+- There is a rug heaped in the corner, and an open trap door in the middle of the floor. (×210, L36086)
 - There is a large sword here. (×35, L1374190)
 - There is a ring of skeleton keys. (×27, L617392)
 - There is a small pocket knife laying here. (×25, L617047)
@@ -5656,8 +5679,8 @@ You are inside the small building. You discover that this is a one room house. T
 - There is a large shovel here. (×10, L624875)
 - There is a burned out lantern here. (×8, L1374190)
 - There is a book of matches. (×7, L617392)
+- There is a rug heaped in the corner, and a closed trap door in the middle of the floor. (×6, L437456)
 - There is a small tin cup sitting here. (×6, L617047)
-- There is a rug heaped in the corner, and a closed trap door in the middle of the floor. (×5, L437456)
 - You can't go that way! (×3, L411109)
 - There is a rusty rod laying here with a star on it. (×2, L705367)
 - There is a hand-held mirror covered with diamonds. (×2, L1374190)
@@ -5672,9 +5695,9 @@ You are inside the small building. You discover that this is a one room house. T
 **Moves:**
 
 - `cough`: -> South forest (L1326046)
-- `down`: -> Cellar (×246, L511) / You can't go that way! (×2, L423058) / -> Small building (L36086) / -> South forest (L413938) / -> North forest (L419552)
+- `down`: -> Cellar (×246, L511) / You can't go that way! (×3, L423058) / -> Small building (L36086) / -> South forest (L413938) / -> North forest (L419552)
 - `ears`: -> East forest (L1326301)
-- `east`: -> East forest (×360, L227710) / -> Small building (×12, L715578)
+- `east`: -> East forest (×362, L227710) / -> Small building (×12, L715578)
 - `exist`: -> Outside building (L1326361)
 - `exit flimble`: -> Outside building (L448999)
 - `exits`: -> Outside building (L1326391)
@@ -5692,7 +5715,7 @@ You are inside the small building. You discover that this is a one room house. T
 - `take sword`: But there is nothing to take! (L777572) / e swo (L777721) / -> East forest (L785590) / Taken! (L1455735)
 - `turn on lamp`: There is a rug heaped in the corner, and an open trap door in the middle of the floor. (×57, L26329) / Done. (×49, L36086) / Done. -> Small building (×49, L296394) / Your gas lamp is already lit! (×5, L1393691) / -> Small building (L1074546)
 - `up`: You can't go that way! (×3, L228370) / You can't go that way! [typed, not yet sent] n (L411142) / -> North forest (L419816)
-- `west`: -> Outside building (×334, L6287) / -> South forest (L407331) / -> North forest (L414268)
+- `west`: -> Outside building (×337, L6287) / -> South forest (L407331) / -> North forest (L414268)
 - `wet`: -> Outside building (L1328839)
 - `why me lord?`: -> South forest (L424666)
 
@@ -7504,10 +7527,10 @@ You are inside the small building. You discover that this is a one room house. T
 - `put bar in case`: Done! (×17, L674150)
 - `put bell in case`: Done! (×7, L1374980)
 - `put bible in case`: Done! (×5, L1374994)
-- `put boots in case`: Done! (×4, L1393181)
+- `put boots in case`: Done! (×6, L1393181)
 - `put bottle in case`: Done! (×4, L1393626)
 - `put bracelet in case`: Done! (×39, L535492) / You don't have the sapphire bracelet! (×18, L580015)
-- `put brick in case`: Done! (×7, L1376120)
+- `put brick in case`: Done! (×9, L1376120)
 - `put bulb in lantern`: Taken! put b I'm still confused. (L425131)
 - `put canary in case`: Done! (×17, L617070)
 - `put candle in case`: Done! (×6, L1385744)
@@ -7521,11 +7544,11 @@ You are inside the small building. You discover that this is a one room house. T
 - `put figurine in case`: Done! (×20, L674142)
 - `put gas can in case`: Done! (×4, L1393634)
 - `put gold in case`: Done! (×19, L674158)
-- `put grail in case`: Done! (×9, L702964)
-- `put keys in case`: Done! (×5, L1393205)
+- `put grail in case`: Done! (×10, L702964)
+- `put keys in case`: Done! (×7, L1393205)
 - `put knife in case`: Done! (×7, L1385736)
 - `put lamp in case`: Done! (×3, L777261)
-- `put lantern in case`: Done! (×5, L1389753)
+- `put lantern in case`: Done! (×7, L1389753)
 - `put map in case`: Done! (×5, L1390419)
 - `put matches in case`: Done! (×6, L1373638)
 - `put mirror in case`: Done! (×26, L59187)
@@ -7583,7 +7606,7 @@ You are inside the small building. You discover that this is a one room house. T
 - `take keys`: There is a large shovel here. There is a rusty rod laying here with a star on it. A pair of boots are laying here. Taken! (L706280)
 - `take keys from case`: Done! (×3, L1403768)
 - `take knife from case`: Done! (×2, L1374265)
-- `take lamp`: Taken! (×451, L312) / Taken! move r (L36086) / But there is nothing to take! (L777277) / There is a small pocket knife laying here. Taken! (L1242453)
+- `take lamp`: Taken! (×453, L312) / Taken! move r (L36086) / But there is nothing to take! (L777277) / There is a small pocket knife laying here. Taken! (L1242453)
 - `take lamp from case`: Done! (×9, L777281)
 - `take lantern`: There is no burned-out lantern here. -> North forest (L424981)
 - `take map`: There is a small pocket knife laying here. There is no faint map here. (L1242486)
@@ -7896,9 +7919,9 @@ You are in a hallway of stone which exits to the east and south. (L615902)
 **Moves:**
 
 - `down`: You can't go that way! (L616322)
-- `east`: -> Carpet room (×24, L615946)
+- `east`: -> Carpet room (×26, L615946)
 - `north`: You can't go that way! (L615913)
-- `south`: -> Padded room (×37, L615917)
+- `south`: -> Padded room (×39, L615917)
 - `up`: You can't go that way! (L616318)
 - `west`: You can't go that way! (L616314)
 
@@ -7925,9 +7948,9 @@ The river divides here and flows from the south to the north and west. The curre
 - `down`: You can't go that way! (L383337)
 - `east`: You can't go that way! (L383329) / -> Stream divide (L1464683)
 - `north`: -> Foggy mist (×253, L5638)
-- `south`: -> Wide stream (×44, L6914)
+- `south`: -> Wide stream (×46, L6914)
 - `up`: You can't go that way! (L383333)
-- `west`: -> Narrows (×70, L6749)
+- `west`: -> Narrows (×72, L6749)
 
 **Commands with a real reply:**
 
@@ -7951,14 +7974,14 @@ There is a grating in the dirt here that the water flows into. The area is surro
 
 **Also seen in its text:**
 
-- The grate is locked. (×64, L6782)
+- The grate is locked. (×67, L6782)
 - Your lamp is getting dimmer. (L706359)
 - Your lamp is quite dim. (L797093)
 
 **Moves:**
 
-- `down`: -> Dining room (×55, L580224) / Done. -> Stream grate (×5, L589557) / You can't go that way! (×3, L59484)
-- `east`: -> Narrows (×49, L6848)
+- `down`: -> Dining room (×57, L580224) / Done. -> Stream grate (×5, L589557) / You can't go that way! (×3, L59484)
+- `east`: -> Narrows (×51, L6848)
 - `north`: You can't go that way! (×10, L383376)
 - `south`: You can't go that way! (L383380)
 - `up`: You can't go that way! (×10, L383384)
@@ -7972,9 +7995,9 @@ There is a grating in the dirt here that the water flows into. The area is surro
 - `open sword`: The book is now open. (L777481)
 - `out`: Which way? (L438488)
 - `take`: But there is nothing to take! (L1334687)
-- `turn off lamp`: Your gas lamp is now ! (×16, L674658)
-- `turn on lamp`: Done. -> Stream grate (×34, L580211) / Done. (×13, L1262008) / Your gas lamp is already lit! (L615747)
-- `unlock grate`: The grate is unlocked and open. (×47, L580203) / You don't have the skeleton keys! (×3, L295911) / The grate is already open. (×3, L706355)
+- `turn off lamp`: Your gas lamp is now ! (×18, L674658)
+- `turn on lamp`: Done. -> Stream grate (×35, L580211) / Done. (×14, L1262008) / Your gas lamp is already lit! (L615747)
+- `unlock grate`: The grate is unlocked and open. (×49, L580203) / You don't have the skeleton keys! (×3, L295911) / The grate is already open. (×3, L706355)
 - `unlock grate with lamp`: You can't unlock a gate with a gas lamp! (L777452)
 - `unlock grate with sword`: You can't unlock a gate with a large sword! (L777447)
 - `unlock grate with wrench`: You can't unlock a gate with a wrench! (L295917)
@@ -8256,7 +8279,7 @@ You are in a room with passages leading in all directions. There are large scrat
 
 **Also seen in its text:**
 
-- A nasty-looking troll, brandishing a bloody axe, blocks all passages out of this room. (×301, L544)
+- A nasty-looking troll, brandishing a bloody axe, blocks all passages out of this room. (×303, L544)
 - Your lamp is getting dim. (×9, L496847)
 - Your lamp is getting dimmer. (×8, L241177)
 - Your lamp is quite dim. (×2, L43984)
@@ -8273,14 +8296,14 @@ You are in a room with passages leading in all directions. There are large scrat
 - `down`: You can't go that way! (×6, L10051)
 - `east`: -> Cave below mountain (×77, L9985) / The troll is blocking your path! The troll seems to be afraid to come near you. (L55045)
 - `fie`: -> Deep ravine (L354692)
-- `north`: -> Deep ravine (×673, L9919)
+- `north`: -> Deep ravine (×675, L9919)
 - `south`: -> Chasm (×293, L14211) / The troll is blocking your path! The axe gets you right in the side. Ouch! (L643) / The troll is blocking your path! The troll's axe swings down hard and gashes your leg. (L55012)
 - `up`: You can't go that way! (×10, L10084) / The troll is blocking your path! The axe gets you right in the side. Ouch! up You have died! Please press NEXT (L55111)
-- `west`: -> Cellar (×725, L974) / The troll is blocking your path! The troll's swing almost knocks you over as you barely parry in time. (L610) / The troll is blocking your path! The troll seems to be afraid to come near you. (L55078) / The troll is blocking your path! The troll lands a killing blow. You are dead. west You have died! Please press NEXT (L111619)
+- `west`: -> Cellar (×728, L974) / The troll is blocking your path! The troll's swing almost knocks you over as you barely parry in time. (L610) / The troll is blocking your path! The troll seems to be afraid to come near you. (L55078) / The troll is blocking your path! The troll lands a killing blow. You are dead. west You have died! Please press NEXT (L111619)
 
 **Commands with a real reply:**
 
-- `[lab]`: You have no damage. Press NEXT (×2, L9819) / You are damaged 78%. (You will heal one point for each turn.) Press NEXT (L709) / You are damaged 58%. (You will heal one point for each turn.) Press NEXT (L1535)
+- `[lab]`: You have no damage. Press NEXT (×3, L9819) / You are damaged 78%. (You will heal one point for each turn.) Press NEXT (L709) / You are damaged 58%. (You will heal one point for each turn.) Press NEXT (L1535)
 - `abandon every hope`: You have died! Please press NEXT (L1223489)
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (L1002310)
 - `hit troll with lamp`: There is no troll here! (L778253)
@@ -8288,7 +8311,7 @@ You are in a room with passages leading in all directions. There are large scrat
 - `kill troll`: Fight with what weapon? (L778249)
 - `kill troll with knife`: You have killed him! His body disappears in a puff of smoke. (×34, L9786) / You have killed him! His body disappears in a puff Tof smoke. (L676) / There is no troll here! (L163803)
 - `kill troll with lamp`: How can you fight with a gas lamp? The troll's axe barely misses your ear. (L778238)
-- `kill troll with sword`: You have killed him! His body disappears in a puff of smoke. (×260, L235368) / There is no troll here! (×15, L778277)
+- `kill troll with sword`: You have killed him! His body disappears in a puff of smoke. (×262, L235368) / There is no troll here! (×15, L778277)
 - `kill troll with wrench`: You have killed him! His body disappears in a puff of smoke. (L778244)
 - `light candle`: You don't have the candle! (L1013140)
 - `look in sphere`: The message reads: Westinghouse Sealed Beam Headlight (×40, L300604) / The message reads: 100 Watt Soft White (×2, L301099) / The message reads: ACME Jawbreaker Company (L300901)
@@ -8311,24 +8334,24 @@ You are at the east end of a two pit room. Below you is a deep pit. If you climb
 
 **Also seen in its text:**
 
-- You can just see the top of a plant at the edge of the pit. (×24, L625113)
-- There is a sinister looking individual leaning against the wall nearby. (×11, L51515)
-- He doesn't look friendly! (×11, L51515)
+- You can just see the top of a plant at the edge of the pit. (×27, L625113)
+- There is a sinister looking individual leaning against the wall nearby. (×12, L51515)
+- He doesn't look friendly! (×12, L51515)
 - Your lamp is out! (L542709)
 - Your lamp is getting dim. (L1471333)
 
 **Moves:**
 
-- `down`: -> East pit (×28, L80009)
+- `down`: -> East pit (×35, L80009)
 - `east`: -> Circular chamber (×12, L17051) / -> (in the dark) (L542735)
 - `north`: You can't go that way! (×20, L21443)
 - `south`: -> Echo room (×180, L17150)
 - `up`: You can't go that way! (L383185) / You can't go that way! You dodge as the thief comes in low. (L1179717)
-- `west`: -> Two pit room west (×9, L16886)
+- `west`: -> Two pit room west (×40, L16886)
 
 **Commands with a real reply:**
 
-- `[lab]`: You have no damage. Press NEXT (×3, L1369842)
+- `[lab]`: You are damaged 37%. (You will heal one point for each turn.) Press NEXT (×4, L1479440) / You have no damage. Press NEXT (×3, L1369842) / You are damaged 85%. (You will heal one point for each turn.) Press NEXT (×3, L1479618) / You are damaged 49%. (You will heal one point for each turn.) Press NEXT (×2, L1479077) / You are damaged 39%. (You will heal one point for each turn.) Press NEXT (×2, L1479346) / You are damaged 59%. (You will heal one point for each turn.) Press NEXT (L1480172)
 - `[next]`: (inventory page) (L1091452)
 - `attack thief with rod`: The thief stabs nonchalantly with his stilletto and misses. (L501330)
 - `dive`: Darn, you broke your neck when you hit the bottom. What a shame. You have died! Please press NEXT (L1070584)
@@ -8353,8 +8376,8 @@ You are in the west end of a two pit room. Below you is a small pit which you sh
 
 **Also seen in its text:**
 
-- There is a sinister looking individual leaning against the wall nearby. (×22, L17249)
-- He doesn't look friendly! (×22, L17249)
+- There is a sinister looking individual leaning against the wall nearby. (×23, L17249)
+- He doesn't look friendly! (×23, L17249)
 - Your lamp is quite dim. (×2, L542631)
 - Your lamp is getting dimmer. (×2, L768953)
 - Your lamp is getting dim. (L102454)
@@ -8362,8 +8385,8 @@ You are in the west end of a two pit room. Below you is a small pit which you sh
 
 **Moves:**
 
-- `down`: -> West pit (×149, L16919)
-- `east`: -> Two pit room east (×181, L17117)
+- `down`: -> West pit (×150, L16919)
+- `east`: -> Two pit room east (×214, L17117)
 - `north`: You can't go that way! (×12, L21377)
 - `south`: You can't go that way! (×3, L116192)
 - `up`: You can't go that way! (×3, L116357)
@@ -8372,7 +8395,7 @@ You are in the west end of a two pit room. Below you is a small pit which you sh
 **Commands with a real reply:**
 
 - `[data]`: (inventory page) (L40247)
-- `[lab]`: You have no damage. Press NEXT (L1471063)
+- `[lab]`: You have no damage. Press NEXT (L1471063) / You are damaged 70%. (You will heal one point for each turn.) Press NEXT (L1479956)
 - `fill lamp`: You don't have a gas can. (L542646) / You don't have a gas can. The thief, being as descrete as possible, takes everything of value you have and leaves. (L542698) / Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (L860308)
 - `i see the light`: Good for you! (L1135081)
 - `jump`: Darn, you broke your neck when you hit the bottom. What a shame. You have died! Please press NEXT (L307628)
@@ -8687,6 +8710,7 @@ You are in the bottom of the west pit of the two pit room. In one corner, there 
 - Your lamp is quite dim. (×2, L542655)
 - Your lamp is getting dim. (L102487)
 - Your lamp is getting dimmer. (L860275)
+- There is a large sword here. (L1478840)
 
 **Moves:**
 
@@ -8694,26 +8718,29 @@ You are in the bottom of the west pit of the two pit room. In one corner, there 
 - `east`: You can't go that way! (L236689)
 - `north`: You can't go that way! (L236623)
 - `south`: You can't go that way! (L236656)
-- `up`: -> Two pit room west (×146, L16952)
+- `up`: -> Two pit room west (×147, L16952)
 - `west`: You can't go that way! (L236722)
 
 **Commands with a real reply:**
 
-- `[lab]`: You have no damage. Press NEXT (×3, L1393834)
+- `[lab]`: You have no damage. Press NEXT (×4, L1393834)
 - `dip gas can in oil`: Good... Now the gas can is covered with oil. (L24446)
 - `dip rod in oil`: Good... Now the rusty rod is covered with oil. (L24347)
+- `drop sword`: There is a large sword here. (L1478802)
 - `fill can`: You don't have the gas can! T (L21311)
 - `fill cup`: Fill a tin cup? (L41772)
 - `fill cup with oil`: The cup is now full of oil. (×130, L41739) / The cup is now full of oil. The thief, being as descrete as possible, takes everything of value you have and leaves. (×2, L710824) / The cup is now full of oil. You dodge as the thief comes in low. (L1233056)
 - `fill gas can with oil`: Good... Now the gas can is covered with oil. The thief, being as descrete as possible, takes everything of value you have and leaves. (L21278) / Good... Now the gas can is covered with oil. (L46760)
 - `fill lamp`: Your gas lamp is now full. Unfortunately, you spilled the remaining gas on the ground. (×3, L46727) / You don't have a gas can. (L542668)
 - `fill lamp with oil`: Good... Now the gas lamp is covered with oil. (L776868)
-- `fill sword with oil`: Good... Now the large sword is covered with oil. (L776863)
+- `fill sword with oil`: Good... Now the large sword is covered with oil. (×2, L776863)
 - `fill wrench`: Fill a wrench? (L776873)
 - `i see the light`: Good for you! (L1135189)
+- `inventory`: (inventory page) (L1478758)
 - `light candle`: You don't have the candle! (L1012956)
 - `out`: Which way? (L462398)
 - `take`: But there is nothing to take! (L1332228)
+- `take sword`: Taken! (L1478873)
 - `turn on lamp`: Your gas lamp is already lit! (×2, L542672)
 - `wave rod`: Waving the rusty rod does nothing. (L174863) / Waving the rusty rod does nothing. The thief tries to sneak past your guard, but you twist away at the last second. (L495693)
 
@@ -8759,8 +8786,8 @@ The stream widens here to a shallow river and continues northward. It is banked 
 
 - `down`: You can't go that way! (L383312)
 - `east`: You can't go that way! (×2, L5572)
-- `north`: -> Stream divide (×323, L5605)
-- `south`: -> Outside building (×44, L6947)
+- `north`: -> Stream divide (×325, L5605)
+- `south`: -> Outside building (×46, L6947)
 - `up`: You can't go that way! (L383308)
 - `west`: You can't go that way! (L383304)
 
@@ -8840,14 +8867,14 @@ You are in a very windy passage. The force of the wind almost knocks you over. E
 
 ## Failure replies in all rooms
 
-- Please, I have a limited vocabulary. ×1546
+- Please, I have a limited vocabulary. ×1548
 - Sorry, but I don't understand. ×1505
 - That's silly. ×1492
+- Pardon me? ×1488
 - Huh? ×1487
-- Pardon me? ×1485
-- You must be kidding. ×1476
-- I'm sure you can come up with something better. ×1457
-- I'm still confused. ×1436
+- You must be kidding. ×1477
+- I'm sure you can come up with something better. ×1458
+- I'm still confused. ×1437
 
 ## Pages outside the rooms
 
@@ -9469,7 +9496,7 @@ ht
 I'm sure you can come up with something better.
 ```
 
-L312426, ×647:
+L312426, ×653:
 
 ```
 You have a score of 134 points (in 178 turns). This
@@ -9767,7 +9794,7 @@ L447277, ×72:
 I'm still confused.
 ```
 
-L447289, ×74:
+L447289, ×75:
 
 ```
 That's silly.
@@ -9779,7 +9806,7 @@ L447305, ×86:
 Please, I have a limited vocabulary.
 ```
 
-L447333, ×56:
+L447333, ×57:
 
 ```
 I'm sure you can come up with something better.
@@ -9885,13 +9912,13 @@ L448746, ×9:
 Well, I never!
 ```
 
-L448966, ×101:
+L448966, ×103:
 
 ```
 You can't go that way!
 ```
 
-L464246, ×358:
+L464246, ×371:
 
 ```
 You have a score of 167 points (in 185 turns). This
@@ -9969,7 +9996,7 @@ Waving the
 rusty rod does nothing.
 ```
 
-L504839, ×2:
+L504839, ×3:
 
 ```
 You are damaged 25%.
@@ -10368,14 +10395,14 @@ pair of boots
 Press NEXT
 ```
 
-L635282, ×14:
+L635282, ×19:
 
 ```
 You have no damage.
 Press NEXT
 ```
 
-L651137, ×33:
+L651137, ×35:
 
 ```
 With a great effort, you move the rug into the
@@ -10383,7 +10410,7 @@ corner of the room. You now see a trap door that
 was hidden by the rug.
 ```
 
-L651143, ×33:
+L651143, ×35:
 
 ```
 The trap door is open!
@@ -10413,7 +10440,7 @@ And more!
 Taken!
 ```
 
-L657725, ×24:
+L657725, ×25:
 
 ```
 There is a large sword here.
@@ -12236,7 +12263,7 @@ atomizer
 Press NEXT
 ```
 
-L1396635, ×5:
+L1396635, ×7:
 
 ```
 Your
@@ -12314,4 +12341,48 @@ If not, then press SHIFT/NEXT to continue anyway.
 Lesson
 Block score ok
 Common not found
+```
+
+L1474406, ×1:
+
+```
+You have over watered the plant! It's shriveling
+up, it's, it's,... *sigh*
+```
+
+L1474488, ×2:
+
+```
+The plant isn't tall enough.
+```
+
+L1474492, ×2:
+
+```
+The plant is firmly attached to the ground. Nothing
+will move it -- it must have deep roots.
+```
+
+L1474505, ×3:
+
+```
+Don't you think you've done enough damage?
+```
+
+L1474536, ×1:
+
+```
+You are carrying:
+pocket knife
+large sword
+gas lamp
+grail
+bottle of water
+Press NEXT
+```
+
+L1481020, ×1:
+
+```
+The trap door is closed.
 ```

@@ -155,7 +155,7 @@ Desert hints: trees to the west, go west or east (either works about every secon
 | --- | --- | --- |
 | With lamp and bottle, in the Small building | `move rug`, `open trap door` | Needed if you haven’t come this way before. |
 | down, south, south, south, west, north, down to the East pit | `take grail` | Treasure. |
-| Same place | `water plant`, `water plant` | It grows until you can climb out; the rope doesn’t help here. Don’t water it a third time, although it asks for more: it shrivels, and you are stuck. |
+| Same place | `water plant`, `water plant` | It grows until you can climb out; the rope doesn’t help here. Don’t water it a third time, although it asks for more: it shrivels, and you are stuck. If it happens, water it once more, and it throws you out at the price of half your health. |
 | up, south, east, north to the store | `take crown`, `take ruby`, `take mirror`, `take violin` | The last treasures in the store. |
 | north, north, up to the Small building (without the brick: over the dome and through the desert again) | `put grail in case`, and so on | All 21 treasures are home, and nothing more happens. |
 
@@ -268,10 +268,10 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 | Waterfall | Can kill at random and puts out the lamp | Relight at once |
 | Train | Kills in real time in the corridor | Go right after it has left |
 | Tomb area | One way in; the way out kills without the bell | Carry the bell |
-| Freezing river | Damages your legs | Carry the boots |
+| Freezing river | Does 25 percent damage at every try | Carry the boots |
 | Pendulum in the Hissing room | Kills after about ten seconds | Walk straight through |
 | Desert heat | Kills at step 50 | Follow the tree hints |
-| Deadly spots | Lava (Slippery room, east), whirlpool (Magnificant cavern, down), cold (Ice room), jumping off any edge, a rainbow sprayed long ago, the East pit once the plant has been watered four times | Avoid them |
+| Deadly spots | Lava (Slippery room, east), whirlpool (Magnificant cavern, down), cold (Ice room), jumping off any edge, a rainbow sprayed long ago, the East pit once the plant has been watered four times (half your health at every visit) | Avoid them |
 | Random exits | Round room, both mazes, desert, “xyzzy” | Keep trying |
 | Parser | Its refusals are random, so a wrong word and a wrong place look the same | Try twice before giving up on a phrase |
 | Faults | `detect` crashes the lesson, and `hint` is switched off | None |
