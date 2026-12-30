@@ -52,19 +52,19 @@ Download Pterm for your Windows and unzip it. There is nothing to install.
 - Scrap of paper (Paper room): it warns "BEWARE - if yo ucontinue, you will be cursed!!", but nothing noticeable happens if you go on
 - Shadowy figure and hanging mirror (Low window, 25 foot n/s canyon)
 - Coal gas and old gunpowder (Coal room, Armory): fire sets off neither
-- Slimy east exit (Slippery room): lava, 22 times out of 22
+- Slimy east exit (Slippery room): lava, 24 times out of 24, whatever you carry (every object has been tried)
 - Blocked openings: Small pit, Underground reservoir, Outer edge cavern, Debris room, Circular chamber, End of canyon
 
 **Impediments:**
 
-- The thief robs, wounds or kills, and about 170 blows have never hurt him, not even as Grand Master. The troll dies even from afar (`kill troll with knife` outside the house or inside it, four times out of four); the thief doesn't (30 tries). Press LAB, then NEXT, and he is gone (24 times out of 24), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
+- The thief robs, wounds or kills, and about 180 blows have never hurt him, not even as Grand Master or with an oiled sword. The troll dies even from afar (`kill troll with knife` outside the house or inside it, 14 times out of 14); the thief doesn't (30 tries). Press LAB, then NEXT, and he is gone (24 times out of 24), or just leave the room. Now and then a stolen piece turns up again in one of the next rooms.
 - The parser answers unknown words and wrong ideas with the same random refusals. Try everything twice.
 - The lamp lasts about 275 commands, then about 540 more after its only refill.
 - You can carry 25 units, and many exits are random.
 - `put all in case` gives no points. `take all from case` is a slip in the original: in the Small building it puts the first 17 objects of the game into your hands, wherever they are, but costs their 210 points.
 - `detect` crashes the lesson, and `hint` is switched off.
 
-Every object scores in the trophy case, not only the treasures. All 43 of them in the case at once change nothing (all 142 known rooms were visited with 38 to 43 of them in the case, and it made no difference in any), and neither do all 21 treasures at the Curtain of light. Carrying them by hand doesn't help either: 98% of all pairs of object and room have been seen, and only the grail (cave), the bell (Draft-up), the boots (river) and the size of the load (tight squeeze) make a difference.
+Every object scores in the trophy case, not only the treasures. All 43 of them in the case at once change nothing (all 142 known rooms were visited with 38 to 43 of them in the case, and it made no difference in any), and neither do all 21 treasures at the Curtain of light. Carrying them by hand doesn't help either: 98% of all pairs of object and room have been seen, and only the grail (cave), the bell (Draft-up), the boots (river) and the size of the load (tight squeeze) make a difference. Ten small changes (altar prayer, drain, manhole, curse sign, overwatered plant and others) were followed by a full tour as well, and no page was different.
 
 ## What is here
 

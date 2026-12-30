@@ -10,7 +10,7 @@ This route puts all 21 treasures in the trophy case for 456 points. The 22 other
 
 - **The store** is the Curtain of light. The thief steals what you carry, but he never enters this lit room. “Store it” below means: walk back there and drop it. It is only a halfway stop; objects score in the trophy case alone.
 - **Way back to the store:** reach the Troll room (north from the Chasm, south from the Deep ravine, west from the Cave below mountain), then go west, south, south.
-- **Troll:** `kill troll with knife` kills him from afar, before you have met him. It worked four times out of four, outside the house and inside it, for the usual 46 to 55 points. Do it right at the start.
+- **Troll:** `kill troll with knife` kills him from afar, before you have met him. It worked 14 times out of 14, outside the house and inside it, for the usual 46 to 55 points. Do it right at the start.
 - **Thief:** if he is in the room, press LAB, then NEXT. The room is drawn again without him; it worked 24 times out of 24. Leaving works too, but anything else you type gives him a turn.
 - **Round room:** every exit is random: one try in three leads to the Deep canyon, one in six to each of the other four rooms. If you land in the wrong place, step back in and try again: east from the Deep canyon, west from the Deep ravine, south from the Chasm or the Mine entrance, north from the Temple.
 - **Lamp:** type `fill lamp` when it gets dim. The gas can is good for one refill.
@@ -241,7 +241,8 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 | Warning on the scrap of paper: “BEWARE - if yo ucontinue, you will be cursed!!” | Paper room | Nothing noticeable happens if you go on, in 82 games. |
 | Shadowy figure, high windows, hanging mirror | Low window, 25 foot n/s canyon | The figure mimics you and is probably your reflection. |
 | Coal gas and old gunpowder | Coal room, Armory | An open flame sets off neither. |
-| Slimy east exit | Slippery room | It ended in lava 22 times out of 22. |
+| Slimy east exit | Slippery room | It ended in lava 24 times out of 24, and each of the 43 objects has been in hand at least once. |
+| Oil on anything but the cup | West pit | “Good... Now the … is covered with oil” for all 33 objects tried, without any effect. |
 | Blocked openings | Small pit (crack), Underground reservoir (hole overhead), Outer edge cavern (ceiling fissure), Debris room (plugged passage), Circular chamber and End of canyon (boulders) | No way through has been found. |
 
 ### Scenery that never reacts usefully
@@ -260,7 +261,7 @@ Bell, bible, candle and matches are what Zork’s ritual at the gate of Hades ne
 
 | Impediment | Effect | Way around it |
 | --- | --- | --- |
-| Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (17%) or kills (16%) | LAB, then NEXT, or leave at once; about 170 blows have never hurt him, not even as Grand Master. After a robbery, look through the nearby rooms: now and then he drops a stolen piece |
+| Thief | He is there in 1 of 20 room entries; each turn beside him he robs (42%), wounds (17%) or kills (16%) | LAB, then NEXT, or leave at once; about 180 blows have never hurt him, not even as Grand Master or with an oiled sword. After a robbery, look through the nearby rooms: now and then he drops a stolen piece |
 | Darkness | Without light a grue can kill on any move, and even after a look at the damage or inventory page | Keep the lamp lit: about 275 commands, then about 540 after the refill |
 | Weight limit | 25 units, too little for all the treasures at once | Several short trips home through the Cellar |
 | Troll | Blocks every exit of his room | `kill troll with knife` from afar, or the sword on the spot |
